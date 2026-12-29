@@ -1,0 +1,30 @@
+name: Nagrania ElevenLabs
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Ile pierwszych słów nagrać (0 = wszystkie)"
+        default: "5"
+permissions:
+  contents: write
+jobs:
+  nagraj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Nagraj
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          LIMIT: ${{ inputs.limit }}
+        run: python3 tools/nagraj.py
+      - name: Zapisz nagrania w repozytorium
+        if: always()
+        run: |
+          [ -d audio ] || exit 0
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add audio
+          git diff --cached --quiet && exit 0
+          git commit -m "Nagrania ElevenLabs"
+          git pull --rebase
+          git push
