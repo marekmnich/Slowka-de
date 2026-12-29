@@ -1,0 +1,10 @@
+// Przy każdej nowej wersji aplikacji zmień numer w nazwie pamięci.
+const CACHE='slowka-v8';
+const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('slowka-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+// Najpierw z pamięci (działa offline), w tle pobiera świeższą wersję.
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
+e.respondWith(caches.open(CACHE).then(async c=>{const hit=await c.match(e.request,{ignoreSearch:true});
+const net=fetch(e.request).then(r=>{if(r.ok||r.type==='opaque')c.put(e.request,r.clone());return r});
+if(hit){e.waitUntil(net.catch(()=>{}));return hit}return net}))});
