@@ -2662,7 +2662,7 @@ const SC=[{"n": "Markiza na balkon", "t": "Guten Tag! Ich brauche eine Markise. 
 const app=document.getElementById('app'),KEY='slowka-de-v1',f=FSRS.fsrs({request_retention:0.9,enable_short_term:true});
 let S={c:{},day:'',n:0};try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const perDay=m=>(m==='c'?S.nc:S.nm)||8;const auto=()=>S.auto!==false;let Q=[],total=0;
+const who=()=>S.name??'Marek';const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const perDay=m=>(m==='c'?S.nc:S.nm)||8;const auto=()=>S.auto!==false;let Q=[],total=0;
 let player=null;
 function tts(t,r){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=r;speechSynthesis.speak(u)}
 const AC='slowka-audio';let ticket=0,turn=0,voice='m',offline='';
@@ -2704,8 +2704,8 @@ const OPT=[['nc','Nowe słowa dziennie: Rozumiem',[[3,'3'],[5,'5'],[8,'8'],[12,'
 ['auto','Autoodtwarzanie',[[true,'Włączone'],[false,'Wyłączone']],true]];
 function settings(){const cur=S.v||'';
 const opts=OPT.map(([k,t,v,d])=>`<p class="m">${t}</p><div class="row" style="grid-template-columns:repeat(${v.length},minmax(0,1fr))">${v.map(([val,l],i)=>{const sel=(S[k]??d)===val;return `<button id="o_${k}${i}" class="${sel?'p':''}" aria-pressed="${sel}">${l}</button>`}).join('')}</div>`).join('');
-el(`<h1>Ustawienia</h1><p class="m">Głos</p><div class="row">${[['','Na zmianę'],['m','Męski'],['f','Damski']].map(([v,t],i)=>`<button id="v${i}" class="${cur===v?'p':''}" aria-pressed="${cur===v}">${t}</button>`).join('')}</div><p class="m" id="off">${offline}</p>${opts}<p class="m">Kopia postępu: skopiuj i zachowaj, np. w notatkach. Przyda się przy zmianie telefonu.</p><button id="ex">Kopiuj postęp</button><button id="im">Wklej postęp</button><div class="gap"></div><p class="m">Głosy: ElevenLabs. Scenki bez nagrania ElevenLabs czyta Thorsten. Wersja 21.</p><button class="p" id="h">Wróć</button>`);
-['','m','f'].forEach((v,i)=>on('v'+i,()=>{S.v=v;save();settings();voice=v||'m';say('s1',D[0][4])}));OPT.forEach(([k,t,v])=>v.forEach(([val],i)=>on('o_'+k+i,()=>{S[k]=val;save();const y=scrollY;settings();scrollTo(0,y)})));on('ex',exportP);on('im',importP);on('h',home)}
+el(`<h1>Ustawienia</h1><label class="m" for="nm">Twoje imię</label><input id="nm" type="text" maxlength="20" autocomplete="off" value="${esc(who())}" style="font:800 17px Nunito,system-ui,sans-serif;min-height:52px;flex-shrink:0;box-sizing:border-box;width:100%;padding:0 20px;border-radius:26px;border:1px solid var(--track);background:var(--solid);color:var(--fg)"><p class="m">Głos</p><div class="row">${[['','Na zmianę'],['m','Męski'],['f','Damski']].map(([v,t],i)=>`<button id="v${i}" class="${cur===v?'p':''}" aria-pressed="${cur===v}">${t}</button>`).join('')}</div><p class="m" id="off">${offline}</p>${opts}<p class="m">Kopia postępu: skopiuj i zachowaj, np. w notatkach. Przyda się przy zmianie telefonu.</p><button id="ex">Kopiuj postęp</button><button id="im">Wklej postęp</button><div class="gap"></div><p class="m">Głosy: ElevenLabs. Scenki bez nagrania ElevenLabs czyta Thorsten. Wersja 22.</p><button class="p" id="h">Wróć</button>`);
+['','m','f'].forEach((v,i)=>on('v'+i,()=>{S.v=v;save();settings();voice=v||'m';say('s1',D[0][4])}));OPT.forEach(([k,t,v])=>v.forEach(([val],i)=>on('o_'+k+i,()=>{S[k]=val;save();const y=scrollY;settings();scrollTo(0,y)})));document.getElementById('nm').oninput=e=>{S.name=e.target.value.trim();save()};on('ex',exportP);on('im',importP);on('h',home)}
 function exportP(){const t=JSON.stringify(S);el(`<h1>Twój postęp</h1><p class="m" id="info">Kopiuję…</p><textarea id="box" readonly>${t}</textarea><button class="p" id="h">Wróć</button>`);on('h',settings);
 const box=document.getElementById('box'),info=document.getElementById('info'),no=()=>{box.select();info.textContent='Zaznacz cały tekst i skopiuj ręcznie.'};
 try{navigator.clipboard.writeText(t).then(()=>info.textContent='Skopiowane. Wklej w nowej aplikacji przez „Wklej postęp”.',no)}catch(e){no()}}
@@ -2716,7 +2716,7 @@ const num=p=>p.due.length+p.nw.length;
 const tile=(id,cls,t,d,p)=>`<button class="tile ${cls}" id="${id}"${num(p)?'':' disabled'}><span><b>${t}</b><small>${d}</small><small>${p.due.length} powtórek · ${p.nw.length} nowych</small></span><i>${num(p)}</i></button>`;
 const topic=(t,i)=>{const all=D.filter(x=>x[1]===t),n=all.filter(x=>S.c[x[0]]).length;return `<button class="topic k${i}${T===t?' on':''}" id="t${i}" aria-pressed="${T===t}"><span>${t}</span><small>${n} / ${all.length}</small><span class="mini"><span style="width:${100*n/all.length}%"></span></span></button>`};
 const names=['Podstawy','Sklep','Wakacje'];
-el(`<div class="hd"><div><h1>Cześć, Marek</h1><p class="m">${T?'Ćwiczysz temat: '+T:'Ćwiczysz wszystkie tematy'}</p></div><button id="set" aria-label="Ustawienia">${GEAR}</button></div>
+el(`<div class="hd"><div><h1 style="overflow-wrap:anywhere">${who()?'Cześć, '+esc(who()):'Cześć!'}</h1><p class="m">${T?'Ćwiczysz temat: '+T:'Ćwiczysz wszystkie tematy'}</p></div><button id="set" aria-label="Ustawienia">${GEAR}</button></div>
 <div class="ring"><svg viewBox="0 0 250 250" role="img" aria-label="Poznane ${k} z ${D.length} słów"><circle cx="125" cy="125" r="108" class="bg"/>${k?`<circle cx="125" cy="125" r="108" class="fg" stroke-dasharray="${678.6*k/D.length} 679" transform="rotate(-90 125 125)"/>`:''}</svg><div><b>${k}</b><span class="m">z ${D.length} słów</span></div></div>
 <div class="row">${names.map(topic).join('')}</div>
 ${tile('go','t1','Rozumiem','słucham po niemiecku',c)}${c.nw.length||!c.left?'':'<button id="more">Jeszcze 5 nowych do słuchania</button>'}
