@@ -2362,7 +2362,7 @@ const SC=[{"n": "Markiza na balkon", "t": "Guten Tag! Ich brauche eine Markise. 
 const app=document.getElementById('app'),KEY='slowka-de-v1',f=FSRS.fsrs({request_retention:0.9,enable_short_term:true});
 let S={c:{},day:'',n:0};try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const NEW=8;let Q=[],total=0;
+const perDay=m=>(m==='c'?S.nc:S.nm)||8;const auto=()=>S.auto!==false;let Q=[],total=0;
 let player=null;
 function tts(t,r){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=r;speechSynthesis.speak(u)}
 const AC='slowka-audio';let ticket=0,turn=0,voice='m',offline='';
@@ -2391,14 +2391,21 @@ function el(h){app.innerHTML=h}
 const on=(id,fn)=>document.getElementById(id).onclick=fn;
 let M='c',T='';
 const cnt=()=>M==='c'?'n':'nr';
-function plan(m){const now=Date.now(),d=new Date().toDateString();S.r=S.r||{};if(S.day!==d){S.day=d;S.n=0;S.nr=0}
+function plan(m){const now=Date.now(),d=new Date().toDateString();S.r=S.r||{};if(S.day!==d){S.day=d;S.n=0;S.nr=0;S.done={c:[],r:[]}}S.done=S.done||{c:[],r:[]};
 const st=S[m],base=D.filter(x=>(!T||x[1]===T)&&(m==='c'||S.c[x[0]])),n=(m==='c'?S.n:S.nr)||0;
-const due=base.filter(x=>st[x[0]]&&new Date(st[x[0]].due)<=now),rest=base.filter(x=>!st[x[0]]);return{due,nw:rest.slice(0,Math.max(0,NEW-n)),left:rest.length}}
+const all=base.filter(x=>st[x[0]]&&new Date(st[x[0]].due)<=now).sort((a,b)=>new Date(st[a[0]].due)-new Date(st[b[0]].due));
+// limit dotyczy powtórek; słowa w trakcie nauki (stan inny niż 2) zawsze wracają
+let free=S.max?Math.max(0,S.max-S.done[m].length):Infinity;const due=all.filter(x=>st[x[0]].state!==2||free-->0),rest=base.filter(x=>!st[x[0]]);return{due,nw:rest.slice(0,Math.max(0,perDay(m)-n)),left:rest.length}}
 function start(m){M=m;const p=plan(m);Q=[...p.due,...p.nw];total=Q.length;next()}
 const GEAR='<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
+const OPT=[['nc','Nowe słowa dziennie: Rozumiem',[[3,'3'],[5,'5'],[8,'8'],[12,'12']],8],
+['nm','Nowe słowa dziennie: Mówię',[[3,'3'],[5,'5'],[8,'8'],[12,'12']],8],
+['max','Limit powtórek dziennie (w każdym trybie)',[[20,'20'],[50,'50'],[100,'100'],[0,'Brak']],0],
+['auto','Autoodtwarzanie',[[true,'Włączone'],[false,'Wyłączone']],true]];
 function settings(){const cur=S.v||'';
-el(`<h1>Ustawienia</h1><p class="m">Głos</p><div class="row">${[['','Na zmianę'],['m','Męski'],['f','Damski']].map(([v,t],i)=>`<button id="v${i}" class="${cur===v?'p':''}" aria-pressed="${cur===v}">${t}</button>`).join('')}</div><p class="m" id="off">${offline}</p><p class="m">Kopia postępu: skopiuj i zachowaj, np. w notatkach. Przyda się przy zmianie telefonu.</p><button id="ex">Kopiuj postęp</button><button id="im">Wklej postęp</button><div class="gap"></div><p class="m">Głosy: ElevenLabs. Scenki bez nagrania ElevenLabs czyta Thorsten. Wersja 16.</p><button class="p" id="h">Wróć</button>`);
-['','m','f'].forEach((v,i)=>on('v'+i,()=>{S.v=v;save();settings();voice=v||'m';say('s1',D[0][4])}));on('ex',exportP);on('im',importP);on('h',home)}
+const opts=OPT.map(([k,t,v,d])=>`<p class="m">${t}</p><div class="row" style="grid-template-columns:repeat(${v.length},minmax(0,1fr))">${v.map(([val,l],i)=>{const sel=(S[k]??d)===val;return `<button id="o_${k}${i}" class="${sel?'p':''}" aria-pressed="${sel}">${l}</button>`}).join('')}</div>`).join('');
+el(`<h1>Ustawienia</h1><p class="m">Głos</p><div class="row">${[['','Na zmianę'],['m','Męski'],['f','Damski']].map(([v,t],i)=>`<button id="v${i}" class="${cur===v?'p':''}" aria-pressed="${cur===v}">${t}</button>`).join('')}</div><p class="m" id="off">${offline}</p>${opts}<p class="m">Kopia postępu: skopiuj i zachowaj, np. w notatkach. Przyda się przy zmianie telefonu.</p><button id="ex">Kopiuj postęp</button><button id="im">Wklej postęp</button><div class="gap"></div><p class="m">Głosy: ElevenLabs. Scenki bez nagrania ElevenLabs czyta Thorsten. Wersja 17.</p><button class="p" id="h">Wróć</button>`);
+['','m','f'].forEach((v,i)=>on('v'+i,()=>{S.v=v;save();settings();voice=v||'m';say('s1',D[0][4])}));OPT.forEach(([k,t,v])=>v.forEach(([val],i)=>on('o_'+k+i,()=>{S[k]=val;save();const y=scrollY;settings();scrollTo(0,y)})));on('ex',exportP);on('im',importP);on('h',home)}
 function exportP(){const t=JSON.stringify(S);el(`<h1>Twój postęp</h1><p class="m" id="info">Kopiuję…</p><textarea id="box" readonly>${t}</textarea><button class="p" id="h">Wróć</button>`);on('h',settings);
 const box=document.getElementById('box'),info=document.getElementById('info'),no=()=>{box.select();info.textContent='Zaznacz cały tekst i skopiuj ręcznie.'};
 try{navigator.clipboard.writeText(t).then(()=>info.textContent='Skopiowane. Wklej w nowej aplikacji przez „Wklej postęp”.',no)}catch(e){no()}}
@@ -2416,7 +2423,7 @@ ${tile('go','t1','Rozumiem','słucham po niemiecku',c)}${c.nw.length||!c.left?''
 ${tile('rv','t2','Mówię','z polskiego na niemiecki',r)}${k?'':'<p class="m">Tryb „Mówię” odblokuje się po pierwszej lekcji słuchania.</p>'}${k&&!r.nw.length&&r.left?'<button id="more2">Jeszcze 5 nowych do mówienia</button>':''}
 <button class="tile t3" id="sc"><span><b>Scenki</b><small>zaliczone: ${Object.values(S.sc||{}).filter(v=>v===3).length} z ${SC.length}</small></span><i>▶</i></button>`);
 on('go',()=>start('c'));on('set',settings);on('rv',()=>start('r'));on('sc',scenes);names.forEach((t,i)=>on('t'+i,()=>{T=T===t?'':t;home()}));
-if(document.getElementById('more'))on('more',()=>{S.n-=5;save();home()});if(document.getElementById('more2'))on('more2',()=>{S.nr=(S.nr||0)-5;save();home()})}
+if(document.getElementById('more'))on('more',()=>{S.n=perDay('c')-5;save();home()});if(document.getElementById('more2'))on('more2',()=>{S.nr=perDay('r')-5;save();home()})}
 const SPK='<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg>';
 const G={der:'męski',die:'żeński',das:'nijaki'};
 const art=x=>{const a=x[2].split(' ')[0];return G[a]?a:''};
@@ -2426,11 +2433,12 @@ function next(){if(!Q.length){el(`<div class="c"><div class="w">Gotowe</div><p>T
 pickVoice();const x=Q[0],isNew=!S[M][x[0]];let shown=false;
 const bar=()=>`<div class="top"><span>${x[1]} · ${total-new Set(Q.map(q=>q[0])).size+1} z ${total}${isNew?' · nowe':''}</span><button id="h">Przerwij</button></div><div class="bar"><div style="width:${100*(total-new Set(Q.map(q=>q[0])).size)/total}%"></div></div>`;
 const audio=()=>{on('a',()=>say('w'+x[0],x[2].split(',')[0]));on('b',()=>say('s'+x[0],x[4]));on('bs',()=>say('s'+x[0],x[4],true));on('h',home)};
-const front=()=>{el(`${bar()}<div class="c ${shown?art(x):''}">${shown?head(x)+`<div class="s" lang="de">${x[4]}</div>`:'<div class="w">Posłuchaj</div><p class="m">Co to znaczy?</p>'}</div>${dock('Słowo','Wolniej')}${shown?'':'<button id="t">Pokaż tekst</button>'}<button class="p" id="r">Pokaż znaczenie</button>`);audio();if(!shown)on('t',()=>{shown=true;front()});on('r',back)};
+const front=()=>{el(`${bar()}<div class="c ${shown?art(x):''}">${shown?head(x)+`<div class="s" lang="de">${x[4]}</div>`:`<div class="w">Posłuchaj</div><p class="m">${auto()?'':'Dotknij „Słowo”. '}Co to znaczy?</p>`}</div>${dock('Słowo','Wolniej')}${shown?'':'<button id="t">Pokaż tekst</button>'}<button class="p" id="r">Pokaż znaczenie</button>`);audio();if(!shown)on('t',()=>{shown=true;front()});on('r',back)};
 const back=()=>{el(`${bar()}<div class="c ${art(x)}">${head(x)}<div class="pl">${x[3]}</div><div class="s" lang="de">${x[4]}</div><div class="m">${x[5]}</div><p class="m">Powtórz zdanie na głos.</p></div><div class="${art(x)}">${dock('Słowo','Wolniej')}</div><div class="row"><button id="g1">Nie wiem</button><button id="g2">Z trudem</button><button id="g3">Wiem</button></div>`);audio();[1,2,3].forEach(g=>on('g'+g,()=>grade(x,g)))};
-if(M==='r'){stop();el(`${bar()}<div class="c"><p class="m">Powiedz to na głos po niemiecku</p><div class="w">${x[3]}</div><div class="s">${x[5]}</div>${art(x)?'<p class="m">Pamiętaj o rodzajniku: der, die czy das?</p>':''}</div><button class="p" id="r">Pokaż odpowiedź</button>`);on('h',home);on('r',()=>{back();say('s'+x[0],x[4])});return}
-front();say('w'+x[0],x[2].split(',')[0])}
+if(M==='r'){stop();el(`${bar()}<div class="c"><p class="m">Powiedz to na głos po niemiecku</p><div class="w">${x[3]}</div><div class="s">${x[5]}</div>${art(x)?'<p class="m">Pamiętaj o rodzajniku: der, die czy das?</p>':''}</div><button class="p" id="r">Pokaż odpowiedź</button>`);on('h',home);on('r',()=>{back();if(auto())say('s'+x[0],x[4])});return}
+front();if(auto())say('w'+x[0],x[2].split(',')[0])}
 function grade(x,g){const now=new Date();let c=S[M][x[0]];if(!c){c=FSRS.createEmptyCard(now);S[cnt()]=(S[cnt()]||0)+1}
+else if(c.state===2){S.done=S.done||{c:[],r:[]};if(!S.done[M].includes(x[0]))S.done[M].push(x[0])}
 S[M][x[0]]=f.next(c,now,g).card;save();Q.shift();if(g===1){Q.splice(Math.min(3,Q.length),0,x)}next()}
 const mix=a=>a.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(p=>p[1]);
 const CATS=[['Sklep','klienci i praca','t1'],['Wakacje','hotel, restauracja, pociąg','t2'],['Codzienne','miasto, apteka','t3']];
@@ -2446,7 +2454,7 @@ function scene(n){const c=SC[n],qs=mix(c.q);let i=0,ok=0,bad=[];pickVoice();cons
 const ask=()=>{const q=qs[i];if(!q){stop();S.sc=S.sc||{};S.sc[n]=Math.max(ok,S.sc[n]||0);save();
 el(`<div class="c"><div class="w">${ok} / ${qs.length}</div>${bad.map(b=>`<p class="m">${b}</p>`).join('')}<p class="s" lang="de">${c.t}</p><button id="p">▶ Posłuchaj z tekstem</button></div><button class="p" id="l">Inne scenki</button><button id="h">Na start</button>`);on('p',()=>play());on('l',()=>sceneList(c.k));on('h',home);scrollTo(0,0);return}
 el(`<div class="c"><p class="m">${c.n} · pytanie ${i+1} z ${qs.length}</p><div class="two"><button class="p" id="p">▶ Posłuchaj</button><button id="ps">Wolniej</button></div><p>${q[0]}</p>${mix(q[1].map((o,j)=>[o,j])).map(([o,j])=>`<button id="o${j}">${o}</button>`).join('')}</div><button id="h">Wróć</button>`);
-on('p',()=>play());on('ps',()=>play(true));on('h',()=>sceneList(c.k));q[1].forEach((o,j)=>on('o'+j,()=>{if(j===q[2])ok++;else bad.push(q[0]+' '+q[1][q[2]]);i++;ask()}))};ask();play()}
+on('p',()=>play());on('ps',()=>play(true));on('h',()=>sceneList(c.k));q[1].forEach((o,j)=>on('o'+j,()=>{if(j===q[2])ok++;else bad.push(q[0]+' '+q[1][q[2]]);i++;ask()}))};ask();if(auto())play()}
 home();preload();
 </script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body></html>
