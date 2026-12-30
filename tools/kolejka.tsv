@@ -1,0 +1,6001 @@
+nr	słowo	wystąpienia
+1	der	8933943
+2	zu	1424706
+3	Mit / mit	1014541
+4	auf	881418
+5	für	735252
+6	von	706490
+7	an	627600
+8	Tun / tun	564426
+9	sich	533395
+10	als	440490
+11	aus	425184
+12	um	417759
+13	im	403737
+14	nach	326208
+15	oh	284455
+16	Bei / bei	277087
+17	also	276548
+18	Vor / vor	247840
+19	Los / los	242543
+20	zum	216201
+21	Über / über	196855
+22	okay	196683
+23	am	170913
+24	sicher	153253
+25	damit	150635
+26	Kennen / kennen	148557
+27	Gott / gott	143713
+28	nun	143552
+29	lieben	142948
+30	Erst / erst	142341
+31	bis	142166
+32	Leid / leid	140714
+33	zurück	133326
+34	klar	117730
+35	passieren	115606
+36	zur	115474
+37	versuchen	115289
+38	Jung / jung	109989
+39	Leute / leute	109956
+40	ab	104853
+41	Gerade / gerade	104459
+42	Wohl / wohl	101498
+43	durch	97587
+44	ob	97001
+45	raus	95012
+46	Mensch / mensch	94724
+47	Töten / töten	94692
+48	euer	94507
+49	Paar / paar	93898
+50	kriegen	92589
+51	Sterben / sterben	92194
+52	wieso	92191
+53	lieb	92051
+54	Stimmen / stimmen	90314
+55	Selbst / selbst	90135
+56	bekommen	89906
+57	ohne	88934
+58	Recht / recht	88546
+59	her	87571
+60	holen	86905
+61	beide	85224
+62	tot	84717
+63	Herr / herr	84588
+64	Treffen / treffen	83430
+65	ach	82252
+66	gar	82082
+67	fallen	79747
+68	Weiter / weiter	79598
+69	vom	76597
+70	davon	75947
+71	Verdammen / verdammen	75497
+72	dafür	75302
+73	Mädchen / mädchen	74196
+74	sorgen	72396
+75	hin	72272
+76	Meinen / meinen	71748
+77	rein	71426
+78	fühlen	69046
+79	Welt / welt	68706
+80	Schaffen / schaffen	68413
+81	Unter / unter	67548
+82	Angst / angst	67249
+83	echt	66785
+84	wahr	64508
+85	Ziehen / ziehen	63497
+86	Moment / moment	63449
+87	schauen	62658
+88	Gegen / gegen	61438
+89	sonst	60478
+90	Musik / musik	59500
+91	dabei	57923
+92	Erinnern / erinnern	57898
+93	nah	57125
+94	Nennen / nennen	56750
+95	bevor	56210
+96	toll	56148
+97	einmal	55398
+98	Halt / halt	54300
+99	schlecht	53998
+100	beim	53673
+101	einzig	53377
+102	darüber	51711
+103	dazu	50144
+104	daran	50081
+105	Baby / baby	49833
+106	Hoffen / hoffen	49549
+107	Dank / dank	49155
+108	egal	48287
+109	verlassen	47767
+110	Typen / typen	46293
+111	Schlagen / schlagen	46006
+112	schlimm	45215
+113	Letzt / letzt	45207
+114	Hi / hi	44653
+115	landen	44445
+116	glücken	44428
+117	Retten / retten	43944
+118	Ende / ende	43844
+119	darauf	43236
+120	Bedeuten / bedeuten	42915
+121	scheinen	42370
+122	Kerl / kerl	42244
+123	bereit	41925
+124	Waffe / waffe	41872
+125	Tod / tod	41855
+126	Führen / führen	41597
+127	draußen	41464
+128	ruhen	40989
+129	ruhig	40917
+130	Junge / junge	40890
+131	Versprechen / versprechen	40718
+132	kümmern	40356
+133	Arm / arm	39585
+134	Bestimmen / bestimmen	39575
+135	Eigen / eigen	39548
+136	fangen	39397
+137	Planen / planen	39366
+138	runter	39290
+139	Geschichte / geschichte	39013
+140	Hinter / hinter	38865
+141	vorbei	38763
+142	Herzen / herzen	38620
+143	ziemlich	38595
+144	dran	38593
+145	lachen	38545
+146	Grund / grund	38537
+147	darum	37424
+148	Wagen / wagen	37009
+149	drin	36941
+150	klingen	36840
+151	verloren	36839
+152	folgen	36716
+153	sogar	36650
+154	Teufel / teufel	36495
+155	je	36205
+156	woher	36061
+157	Job / job	35995
+158	verlieren	35989
+159	wünschen	35977
+160	Gefallen / gefallen	35859
+161	Gewinnen / gewinnen	35765
+162	Mama / mama	35710
+163	überhaupt	35566
+164	Seite / seite	35463
+165	Orten / orten	35337
+166	ernst	34917
+167	heiraten	34705
+168	Erwarten / erwarten	34584
+169	hassen	34383
+170	beweisen	34252
+171	Art / art	34062
+172	missen	33939
+173	endlich	33924
+174	He	33922
+175	Chance / chance	33518
+176	Lügen / lügen	33454
+177	glücklich	32987
+178	Wahrheit / wahrheit	32893
+179	eben	32819
+180	stecken	32638
+181	deshalb	32451
+182	Ändern / ändern	31878
+183	freuen	31769
+184	feuern	31533
+185	stark	31433
+186	niemals	31303
+187	Schuld / schuld	31228
+188	Schicken / schicken	30991
+189	Gesicht / gesicht	30722
+190	Benutzen / benutzen	30428
+191	schreien	30416
+192	Zwischen / zwischen	30326
+193	Vertrauen / vertrauen	30286
+194	bluten	30167
+195	Schießen / schießen	30084
+196	filmen	30078
+197	gefällt	29665
+198	Gefühl / gefühl	29620
+199	Fest / fest	29534
+200	verdienen	29337
+201	kämpfen	29320
+202	Reichen / reichen	29255
+203	anfangen	29199
+204	wiedersehen	28911
+205	ehrlich	28795
+206	verstecken	28448
+207	bloß	28282
+208	aufhören	28275
+209	funktionieren	28077
+210	Nachricht / nachricht	28051
+211	Gedenken / gedenken	28028
+212	Geschehen / geschehen	27896
+213	weinen	27742
+214	Hart / hart	27728
+215	Voll / voll	27674
+216	falls	27447
+217	unten	27259
+218	Teil / teil	27243
+219	derselbe	27176
+220	Leicht / leicht	27021
+221	dumm	26386
+222	besuchen	26267
+223	werfen	26152
+224	Zeugen / zeugen	26070
+225	Laut / laut	25987
+226	Schätzen / schätzen	25582
+227	drauf	25564
+228	irgendwie	25378
+229	König / könig	25211
+230	außer	25133
+231	kaum	25058
+232	irgendwas	24950
+233	singen	24925
+234	Erfahren / erfahren	24749
+235	Papa / papa	24707
+236	sondern	24687
+237	Telefon / telefon	24673
+238	Erledigen / erledigen	24516
+239	hübsch	24504
+240	interessieren	24431
+241	Drehen / drehen	24376
+242	wohin	24373
+243	wahrscheinlich	24315
+244	Verletzen / verletzen	24118
+245	Laden / laden	24106
+246	zuerst	24005
+247	Fällen / fällen	23910
+248	froh	23637
+249	Fehler / fehler	23593
+250	Mengen / mengen	23500
+251	willkommen	23473
+252	Dollar / dollar	23404
+253	Dame / dame	23381
+254	tanzen	23319
+255	süßen	23285
+256	hierher	23229
+257	Büro / büro	23116
+258	Klappen / klappen	23100
+259	vorstellen	23071
+260	Direkt / direkt	22993
+261	Hängen / hängen	22694
+262	Opfern / opfern	22603
+263	Perfekt / perfekt	22570
+264	großartig	22469
+265	Steigen / steigen	22445
+266	Bewegen / bewegen	22435
+267	behalten	22391
+268	Erkennen / erkennen	22379
+269	bauen	22336
+270	Sekunde / sekunde	22199
+271	Zahlen / zahlen	22163
+272	stehlen	22127
+273	Buchen / buchen	22035
+274	Zweit / zweit	22015
+275	schick	22006
+276	cool	21946
+277	Brechen / brechen	21883
+278	umbringen	21849
+279	Doktor / doktor	21846
+280	Foto / foto	21751
+281	Million / million	21748
+282	Hölle / hölle	21656
+283	Ansehen / ansehen	21592
+284	trotzdem	21476
+285	Kumpel / kumpel	21469
+286	Total / total	21467
+287	völlig	21368
+288	fehlen	21309
+289	Idiot / idiot	21191
+290	überall	21161
+291	gehören	21025
+292	Normal / normal	20997
+293	Reich / reich	20907
+294	Zerstören / zerstören	20789
+295	befehlen	20760
+296	Licht / licht	20681
+297	Melden / melden	20597
+298	deswegen	20564
+299	Ehren / ehren	20321
+300	regeln	20244
+301	Party / party	20226
+302	Person / person	20028
+303	Luft / luft	19958
+304	Samen / samen	19849
+305	angreifen	19722
+306	raten	19677
+307	sinnen	19623
+308	Morden / morden	19550
+309	Erden / erden	19549
+310	Wert / wert	19505
+311	schrecklich	19451
+312	träumen	19447
+313	Fassen / fassen	19403
+314	zwar	19381
+315	aussehen	19327
+316	Wahl / wahl	19190
+317	Onkel / onkel	19170
+318	übernehmen	19167
+319	gefährlich	19154
+320	Witz / witz	19149
+321	komisch	19062
+322	Bilden / bilden	19024
+323	läuten	19020
+324	lustig	19008
+325	stören	18969
+326	blöd	18937
+327	meist	18915
+328	Super / super	18808
+329	Erreichen / erreichen	18798
+330	Leiche / leiche	18662
+331	Treten / treten	18592
+332	Körper / körper	18490
+333	wunderbar	18489
+334	damals	18434
+335	persönlich	18317
+336	nachdem	18300
+337	unglaublich	18285
+338	Rest / rest	18201
+339	Erschießen / erschießen	18179
+340	irgendwo	18104
+341	genauso	18069
+342	Zukunft / zukunft	17963
+343	Gefängnis / gefängnis	17902
+344	Gucken / gucken	17839
+345	Pferd / pferd	17813
+346	Kraft / kraft	17774
+347	drüben	17704
+348	merken	17698
+349	herausfinden	17677
+350	Teilen / teilen	17650
+351	Beruhigen / beruhigen	17625
+352	Stolz / stolz	17556
+353	still	17502
+354	seltsam	17501
+355	besonders	17500
+356	Bein / bein	17496
+357	Agent / agent	17448
+358	verraten	17339
+359	eher	17329
+360	Team / team	17283
+361	nachdenken	17209
+362	hauen	17186
+363	vorsichtig	17159
+364	Mist / mist	17132
+365	Mr	17083
+366	außerdem	17030
+367	Rollen / rollen	17023
+368	Klasse / klasse	16978
+369	fürchten	16831
+370	nötig	16799
+371	wovon	16791
+372	sobald	16778
+373	nochmal	16749
+374	Sex / sex	16739
+375	Weh / weh	16694
+376	beeilen	16689
+377	nähen	16677
+378	Entscheiden / entscheiden	16593
+379	Stand / stand	16510
+380	Gedanke / gedanke	16482
+381	wenigstens	16418
+382	Mörder / mörder	16287
+383	irgendein	16191
+384	Sicherheit / sicherheit	16182
+385	Verändern / verändern	16129
+386	Tier / tier	16129
+387	Schluss / schluss	16118
+388	bekannt	16077
+389	bestehen	16065
+390	General / general	16022
+391	Absolut / absolut	16013
+392	Boss / boss	15983
+393	berichten	15966
+394	heilig	15963
+395	schwören	15959
+396	Mund / mund	15901
+397	interessant	15894
+398	Information / information	15825
+399	Anwalt / anwalt	15819
+400	mA	15762
+401	Überlegen / überlegen	15761
+402	erwischen	15728
+403	Irren / irren	15705
+404	Geheimnis / geheimnis	15667
+405	küssen	15657
+406	gefangen	15605
+407	stoppen	15603
+408	Geschäft / geschäft	15540
+409	Verlangen / verlangen	15479
+410	Kennenlernen / kennenlernen	15424
+411	aufhalten	15377
+412	Handeln / handeln	15375
+413	wetten	15343
+414	plötzlich	15289
+415	Bescheiden / bescheiden	15219
+416	gewiss	15206
+417	mitnehmen	15171
+418	punkten	15163
+419	Marken / marken	15041
+420	Schützen / schützen	15025
+421	traurig	15022
+422	feiern	15021
+423	Zählen / zählen	14940
+424	Liebling / liebling	14921
+425	wunderschön	14913
+426	umgebracht	14878
+427	riechen	14874
+428	hinten	14804
+429	schnappen	14787
+430	tatsächlich	14777
+431	greifen	14773
+432	Soldat / soldat	14763
+433	wundern	14701
+434	Deutsch / deutsch	14693
+435	Erhalten / erhalten	14616
+436	heraus	14613
+437	spüren	14585
+438	besitzen	14539
+439	meistern	14451
+440	Seele / seele	14419
+441	Kampf / kampf	14409
+442	Rennen / rennen	14335
+443	Präsident / präsident	14315
+444	ständig	14299
+445	beenden	14270
+446	Lady / lady	14256
+447	Überraschen / überraschen	14249
+448	Verfolgen / verfolgen	14163
+449	jemals	14154
+450	dienen	13997
+451	Springen / springen	13995
+452	Treiben / treiben	13894
+453	Verhaften / verhaften	13845
+454	aufgeben	13800
+455	obwohl	13796
+456	blicken	13796
+457	überprüfen	13793
+458	verpassen	13731
+459	Binden / binden	13701
+460	unterwegs	13693
+461	antun	13690
+462	Ärger / ärger	13682
+463	Wirken / wirken	13667
+464	Weise / weise	13648
+465	schreiten	13647
+466	Spuren / spuren	13632
+467	dagegen	13607
+468	zurückkommen	13583
+469	Packen / packen	13564
+470	wachen	13562
+471	Leiden / leiden	13552
+472	Traum / traum	13522
+473	Behandeln / behandeln	13470
+474	Besorgen / besorgen	13456
+475	Möglichkeit / möglichkeit	13435
+476	Schulden / schulden	13417
+477	zwingen	13373
+478	erlauben	13301
+479	ewig	13285
+480	fort	13175
+481	Polizist / polizist	13117
+482	Partner / partner	13116
+483	Gefahr / gefahr	13071
+484	Rum / rum	13071
+485	Ziel / ziel	13046
+486	Anfang / anfang	12968
+487	Ehe / ehe	12897
+488	Verzeihen / verzeihen	12792
+489	schwierig	12754
+490	annehmen	12737
+491	gemeinsam	12682
+492	aufnehmen	12667
+493	jagen	12655
+494	Leer / leer	12624
+495	Finger / finger	12576
+496	Daten / daten	12556
+497	furchtbar	12470
+498	Gesetz / gesetz	12453
+499	bieten	12453
+500	herum	12404
+501	Schenken / schenken	12398
+502	Geist / geist	12394
+503	Enden / enden	12370
+504	Einladen / einladen	12346
+505	Ermorden / ermorden	12330
+506	beschützen	12326
+507	Lösen / lösen	12310
+508	Wach / wach	12280
+509	weilen	12271
+510	wozu	12270
+511	rauchen	12267
+512	Raum / raum	12238
+513	Bar / bar	12229
+514	Schwein / schwein	12216
+515	Listen / listen	12205
+516	booten	12185
+517	hoffentlich	12163
+518	fressen	12159
+519	Zuhause / zuhause	12137
+520	Nutzen / nutzen	12105
+521	Beschäftigen / beschäftigen	12079
+522	Firma / firma	12075
+523	Fremd / fremd	12000
+524	sauber	11999
+525	irgendwann	11991
+526	jedenfalls	11973
+527	tollen	11960
+528	Leisten / leisten	11954
+529	hungern	11894
+530	irgendetwas	11872
+531	bisher	11864
+532	stöhnen	11822
+533	Ohr / ohr	11815
+534	Drücken / drücken	11783
+535	wofür	11771
+536	herkommen	11766
+537	Kontrolle / kontrolle	11758
+538	Trennen / trennen	11738
+539	Kamera / kamera	11735
+540	Erwähnen / erwähnen	11729
+541	Brief / brief	11720
+542	Beispiel / beispiel	11699
+543	wüten	11627
+544	Sauer / sauer	11557
+545	Beobachten / beobachten	11554
+546	Volk / volk	11548
+547	Flugzeug / flugzeug	11541
+548	Frisch / frisch	11517
+549	dahin	11442
+550	klingeln	11387
+551	zumindest	11261
+552	aufpassen	11253
+553	Übel / übel	11244
+554	Lage / lage	11222
+555	gebären	11216
+556	sowieso	11215
+557	Gericht / gericht	11170
+558	ringen	11134
+559	vermissen	11126
+560	Tante / tante	11122
+561	Bulle / bulle	11116
+562	Trauen / trauen	11022
+563	Held / held	11001
+564	genießen	10997
+565	Hoffnung / hoffnung	10972
+566	Droge / droge	10964
+567	Warnen / warnen	10953
+568	überleben	10950
+569	Frieden / frieden	10944
+570	Neben / neben	10880
+571	Dick / dick	10880
+572	Ergeben / ergeben	10842
+573	witzig	10807
+574	gesund	10780
+575	leise	10777
+576	Majestät / majestät	10751
+577	testen	10742
+578	Schaden / schaden	10723
+579	derjenige	10723
+580	vermutlich	10690
+581	starten	10690
+582	Näher / näher	10689
+583	Major / major	10686
+584	offensichtlich	10685
+585	de	10624
+586	Patient / patient	10605
+587	Professor / professor	10596
+588	Wachsen / wachsen	10589
+589	Nerven / nerven	10551
+590	menschlich	10516
+591	schuldig	10489
+592	Erleben / erleben	10476
+593	Anruf / anruf	10468
+594	Nase / nase	10443
+595	Show / show	10390
+596	parken	10389
+597	Wild / wild	10383
+598	entfernt	10369
+599	Verbinden / verbinden	10347
+600	Güte / güte	10288
+601	kleiden	10285
+602	diesmal	10282
+603	Entdecken / entdecken	10278
+604	Nicken / nicken	10265
+605	vorbereiten	10254
+606	geraten	10240
+607	Lächeln / lächeln	10219
+608	Computer / computer	10211
+609	ankommen	10211
+610	Verwenden / verwenden	10195
+611	ausgehen	10157
+612	nämlich	10147
+613	probieren	10122
+614	unterscheiden	10098
+615	Gebäude / gebäude	10096
+616	Verhalten / verhalten	10095
+617	Gold / gold	10083
+618	klopfen	10038
+619	weihnachten	10033
+620	Situation / situation	10018
+621	Befinden / befinden	10007
+622	hinterlassen	9991
+623	Unternehmen / unternehmen	9989
+624	Armee / armee	9980
+625	erwachsen	9966
+626	Sheriff / sheriff	9962
+627	FBI	9947
+628	Drink / drink	9941
+629	Kontakt / kontakt	9905
+630	klug	9873
+631	reißen	9871
+632	Stein / stein	9857
+633	Heim / heim	9843
+634	Maschine / maschine	9831
+635	fantastisch	9821
+636	Schicksal / schicksal	9808
+637	ran	9783
+638	gegenüber	9781
+639	Lust / lust	9773
+640	nervös	9769
+641	übrigens	9753
+642	willen	9752
+643	verantwortlich	9750
+644	Graben / graben	9747
+645	übrig	9722
+646	Namens / namens	9665
+647	Gespräch / gespräch	9657
+648	Gründen / gründen	9655
+649	erfolgen	9649
+650	Amerika / amerika	9646
+651	auftauchen	9631
+652	klauen	9608
+653	Geheim / geheim	9608
+654	Vergeben / vergeben	9606
+655	miteinander	9474
+656	Lied / lied	9474
+657	indem	9458
+658	Richter / richter	9453
+659	weder	9435
+660	Don / don	9431
+661	Gesellschaft / gesellschaft	9417
+662	Vergangenheit / vergangenheit	9406
+663	unterhalten	9376
+664	aussagen	9363
+665	entweder	9358
+666	abhauen	9346
+667	Gruppen / gruppen	9329
+668	Süß / süß	9308
+669	verdammt	9307
+670	Mädel / mädel	9301
+671	Glückwunsch / glückwunsch	9251
+672	grenzen	9239
+673	Buch / buch	9223
+674	besorgt	9209
+675	Flasche / flasche	9183
+676	unterschreiben	9174
+677	dringen	9168
+678	mitkommen	9141
+679	streiten	9139
+680	schwanger	9137
+681	Bord / bord	9127
+682	Blume / blume	9120
+683	kugeln	9116
+684	fliehen	9113
+685	Vergnügen / vergnügen	9090
+686	Bomben / bomben	9086
+687	Zeichen / zeichen	9068
+688	brennen	9056
+689	quatschen	9049
+690	schwach	9039
+691	Gegend / gegend	9019
+692	entkommen	9004
+693	Vertragen / vertragen	8997
+694	Gelten / gelten	8993
+695	Behaupten / behaupten	8992
+696	Konzentrieren / konzentrieren	8961
+697	allerdings	8953
+698	Fuß / fuß	8936
+699	empfangen	8934
+700	soweit	8928
+701	Gefahren / gefahren	8919
+702	Monster / monster	8917
+703	ähnlich	8910
+704	Entspannen / entspannen	8885
+705	Mission / mission	8876
+706	lauten	8869
+707	fluchen	8864
+708	Untersuchen / untersuchen	8845
+709	worauf	8837
+710	Dorf / dorf	8831
+711	lächerlich	8818
+712	Verbrennen / verbrennen	8813
+713	Warm / warm	8799
+714	dealen	8796
+715	statt	8774
+716	Interesse / interesse	8772
+717	Staat / staat	8766
+718	scherzen	8757
+719	Drucken / drucken	8748
+720	Verbrechen / verbrechen	8726
+721	betrunken	8718
+722	Position / position	8717
+723	Bemerken / bemerken	8702
+724	System / system	8691
+725	herein	8674
+726	Rose / rose	8673
+727	akzeptieren	8663
+728	ungefähr	8654
+729	jawohl	8647
+730	Befreien / befreien	8630
+731	papieren	8576
+732	Aufgabe / aufgabe	8559
+733	kontrollieren	8559
+734	drinnen	8545
+735	reinkommen	8545
+736	zuvor	8539
+737	Begleiten / begleiten	8530
+738	Richten / richten	8525
+739	Hälfte / hälfte	8515
+740	Insel / insel	8507
+741	Fern / fern	8487
+742	Ballen / ballen	8479
+743	hingehen	8471
+744	Bestätigen / bestätigen	8443
+745	Schwierigkeit / schwierigkeit	8439
+746	Respekt / respekt	8435
+747	entschieden	8408
+748	Heben / heben	8407
+749	Unsinn / unsinn	8340
+750	pro	8322
+751	Leiten / leiten	8321
+752	Prinz / prinz	8308
+753	davor	8303
+754	Feind / feind	8300
+755	Fernsehen / fernsehen	8295
+756	grüßen	8286
+757	ernsthaft	8280
+758	zufällig	8254
+759	zufrieden	8242
+760	Reiten / reiten	8215
+761	Prinzessin / prinzessin	8214
+762	zuhören	8173
+763	Planet / planet	8169
+764	Bild / bild	8168
+765	zurückkehren	8163
+766	Besprechen / besprechen	8161
+767	begreifen	8153
+768	herzlich	8145
+769	wehtun	8132
+770	verschieden	8123
+771	wechseln	8100
+772	Tor / tor	8087
+773	Verrücken / verrücken	8082
+774	stammen	8078
+775	Erscheinen / erscheinen	8075
+776	Neuigkeit / neuigkeit	8070
+777	wundervoll	8070
+778	Entwickeln / entwickeln	8053
+779	worüber	8041
+780	betrügen	8027
+781	Bereiten / bereiten	8008
+782	stechen	8004
+783	Gehirn / gehirn	8002
+784	nachts	7964
+785	riesig	7915
+786	schließlich	7900
+787	Risiko / risiko	7876
+788	Erfüllen / erfüllen	7870
+789	Auftrag / auftrag	7862
+790	siegen	7849
+791	Plan / plan	7836
+792	Freiheit / freiheit	7832
+793	Gang / gang	7829
+794	existieren	7825
+795	Stern / stern	7825
+796	Spinnen / spinnen	7812
+797	Betrachten / betrachten	7789
+798	daher	7771
+799	Schwimmen / schwimmen	7770
+800	schweigen	7760
+801	Fett / fett	7723
+802	amerikanisch	7720
+803	Hexen / hexen	7718
+804	Operation / operation	7714
+805	mitten	7708
+806	Gentleman / gentleman	7686
+807	einverstanden	7685
+808	Taxi / taxi	7673
+809	scharf	7666
+810	Energie / energie	7624
+811	Berühren / berühren	7620
+812	seufzen	7616
+813	Klären / klären	7609
+814	malen	7597
+815	überlassen	7572
+816	Gesamt / gesamt	7567
+817	entlang	7566
+818	Umgehen / umgehen	7566
+819	Brücke / brücke	7556
+820	Dämon / dämon	7540
+821	Club / club	7533
+822	Gelegenheit / gelegenheit	7529
+823	gelingen	7507
+824	Vernichten / vernichten	7502
+825	benehmen	7489
+826	unterstützen	7446
+827	Englisch / englisch	7422
+828	Grad / grad	7413
+829	fair	7404
+830	William	7404
+831	Engel / engel	7400
+832	Komplett / komplett	7387
+833	angehen	7383
+834	worum	7357
+835	Fein / fein	7352
+836	schlau	7342
+837	Oma / oma	7332
+838	Roger	7318
+839	wahnsinnig	7314
+840	Thema / thema	7313
+841	langweilig	7276
+842	einsam	7274
+843	Verhindern / verhindern	7267
+844	merkwürdig	7251
+845	Pausen / pausen	7247
+846	Schwert / schwert	7243
+847	Beantworten / beantworten	7242
+848	Lochen / lochen	7238
+849	knien	7216
+850	Blind / blind	7204
+851	beibringen	7199
+852	überzeugen	7189
+853	Zulassen / zulassen	7171
+854	französisch	7131
+855	Wiederholen / wiederholen	7113
+856	studieren	7074
+857	offenbar	7061
+858	ertragen	7060
+859	Unterrichten / unterrichten	7058
+860	Au / au	7042
+861	Gewöhnen / gewöhnen	7037
+862	freundlich	7029
+863	Heilen / heilen	7022
+864	kellern	7000
+865	mitgebracht	6997
+866	Haufen / haufen	6986
+867	Aufregen / aufregen	6975
+868	Lehrer / lehrer	6967
+869	brav	6945
+870	Flug / flug	6915
+871	informieren	6911
+872	maulen	6899
+873	mächtig	6893
+874	Hut / hut	6882
+875	berühmt	6865
+876	dankbar	6860
+877	hinaus	6848
+878	Wesen / wesen	6847
+879	Wahnsinn / wahnsinn	6846
+880	Sammeln / sammeln	6846
+881	Gast / gast	6842
+882	vorhin	6840
+883	Lord / lord	6839
+884	Stoßen / stoßen	6838
+885	anhalten	6837
+886	Verwandeln / verwandeln	6825
+887	Link / link	6812
+888	Mut / mut	6806
+889	Sparen / sparen	6787
+890	schwul	6773
+891	mies	6769
+892	Reihen / reihen	6755
+893	Formen / formen	6755
+894	Atmen / atmen	6753
+895	reagieren	6735
+896	verflucht	6715
+897	Video / video	6697
+898	Szene / szene	6689
+899	Begegnen / begegnen	6686
+900	Kehren / kehren	6683
+901	Vermuten / vermuten	6681
+902	offiziell	6678
+903	Kurs / kurs	6663
+904	beschissen	6660
+905	Einheit / einheit	6620
+906	Streichen / streichen	6616
+907	Hintern / hintern	6614
+908	betreffen	6607
+909	Pressen / pressen	6602
+910	zustehen	6598
+911	Vampir / vampir	6589
+912	dorthin	6582
+913	pfeifen	6579
+914	Nachmittag / nachmittag	6570
+915	Komplizieren / komplizieren	6566
+916	vorwärts	6562
+917	vollkommen	6537
+918	abschließen	6531
+919	Verteidigen / verteidigen	6507
+920	Begehen / begehen	6498
+921	Aufmachen / aufmachen	6495
+922	selten	6480
+923	Knast / knast	6476
+924	daraus	6456
+925	England / england	6445
+926	Tauchen / tauchen	6443
+927	Labor / labor	6440
+928	Fräulein / fräulein	6438
+929	nackt	6437
+930	Zufall / zufall	6421
+931	prima	6417
+932	Gewalt / gewalt	6401
+933	Amerikaner / amerikaner	6394
+934	Krankheit / krankheit	6394
+935	eng	6386
+936	Streit / streit	6384
+937	Steuern / steuern	6379
+938	aufatmen	6378
+939	Meile / meile	6378
+940	Runden / runden	6377
+941	Schwanz / schwanz	6369
+942	gestehen	6367
+943	absehen	6349
+944	Einsatz / einsatz	6344
+945	weitermachen	6339
+946	anklagen	6334
+947	Verwirren / verwirren	6331
+948	City / city	6328
+949	gebrauchen	6322
+950	Star / star	6316
+951	vertraut	6311
+952	Absicht / absicht	6290
+953	huren	6272
+954	EH / eh	6270
+955	Anstellen / anstellen	6264
+956	Wenden / wenden	6264
+957	Rühren / rühren	6252
+958	Privat / privat	6250
+959	festhalten	6248
+960	schämen	6242
+961	IT	6233
+962	Erfinden / erfinden	6227
+963	Natur / natur	6219
+964	Kiste / kiste	6218
+965	Räumen / räumen	6215
+966	Anzug / anzug	6209
+967	längst	6189
+968	drüber	6179
+969	loswerden	6155
+970	Versagen / versagen	6152
+971	lebendig	6149
+972	normalerweise	6143
+973	Besiegen / besiegen	6132
+974	Schieben / schieben	6111
+975	Vergehen / vergehen	6109
+976	peinlich	6100
+977	gebieten	6091
+978	van	6090
+979	Direktor / direktor	6086
+980	Stürzen / stürzen	6075
+981	Song / song	6059
+982	überfallen	6044
+983	Vogel / vogel	6042
+984	mindestens	6041
+985	angeln	6034
+986	Proben / proben	6033
+987	gemein	6025
+988	Entlassen / entlassen	6022
+989	Mond / mond	6019
+990	Fähigkeit / fähigkeit	6016
+991	Kuchen / kuchen	6004
+992	zugeben	5999
+993	Wunsch / wunsch	5993
+994	spannend	5991
+995	ROM / Rom / rom	5983
+996	übersetzen	5947
+997	seitdem	5946
+998	Einstellen / einstellen	5945
+999	hässlich	5939
+1000	Programm / programm	5933
+1001	Verurteilen / verurteilen	5928
+1002	Radio / radio	5917
+1003	leihen	5888
+1004	riskieren	5874
+1005	Jahrhundert / jahrhundert	5862
+1006	durchmachen	5845
+1007	San / san	5844
+1008	Karriere / karriere	5843
+1009	Üben / üben	5840
+1010	Bewahren / bewahren	5836
+1011	Projekt / projekt	5834
+1012	womit	5817
+1013	Prüfen / prüfen	5802
+1014	nachher	5797
+1015	Zelle / zelle	5793
+1016	irgendjemand	5785
+1017	Zigarette / zigarette	5765
+1018	Vergleichen / vergleichen	5752
+1019	Rache / rache	5751
+1020	Pistole / pistole	5751
+1021	Frankreich / frankreich	5746
+1022	Empfinden / empfinden	5737
+1023	Gewehr / gewehr	5731
+1024	schlucken	5731
+1025	übergeben	5724
+1026	Robin	5715
+1027	woran	5711
+1028	Durcheinander / durcheinander	5705
+1029	Senden / senden	5692
+1030	Mister / mister	5688
+1031	Detail / detail	5687
+1032	Opa / opa	5685
+1033	dadurch	5673
+1034	Signal / signal	5668
+1035	Verursachen / verursachen	5665
+1036	Vorhaben / vorhaben	5658
+1037	Kuh / kuh	5656
+1038	matt	5655
+1039	vernünftig	5647
+1040	Zweifel / zweifel	5643
+1041	Wund / wund	5630
+1042	Schalten / schalten	5630
+1043	Schild / schild	5629
+1044	einsperren	5619
+1045	zusehen	5606
+1046	brauen	5595
+1047	Cousin / cousin	5592
+1048	Such / such	5579
+1049	Sprache / sprache	5579
+1050	bellen	5573
+1051	zweimal	5559
+1052	Bastard / bastard	5551
+1053	Schutz / schutz	5550
+1054	Bestrafen / bestrafen	5545
+1055	Durchsuchen / durchsuchen	5544
+1056	Einsetzen / einsetzen	5514
+1057	ausgeben	5512
+1058	treu	5509
+1059	beschließen	5507
+1060	öffentlich	5507
+1061	einzeln	5503
+1062	Geräusch / geräusch	5498
+1063	Pflicht / pflicht	5489
+1064	neulich	5484
+1065	Kunst / kunst	5477
+1066	erfolgreich	5477
+1067	mühen	5473
+1068	Kohlen / kohlen	5468
+1069	zielen	5464
+1070	weshalb	5463
+1071	Identifizieren / identifizieren	5460
+1072	Ergebnis / ergebnis	5458
+1073	Dritt / dritt	5457
+1074	Kapitän / kapitän	5455
+1075	auftreten	5453
+1076	woanders	5450
+1077	Kuss / kuss	5447
+1078	Schüler / schüler	5443
+1079	eifersüchtig	5441
+1080	Ignorieren / ignorieren	5440
+1081	urteilen	5438
+1082	doppelt	5438
+1083	außerhalb	5424
+1084	selbstverständlich	5421
+1085	locker	5418
+1086	romantisch	5418
+1087	stocken	5404
+1088	russisch	5404
+1089	Gebraucht / gebraucht	5400
+1090	berufen	5385
+1091	Land / land	5359
+1092	Botschaft / botschaft	5344
+1093	hinein	5343
+1094	knapp	5343
+1095	Füllen / füllen	5339
+1096	begraben	5332
+1097	Pfund / pfund	5325
+1098	Ablehnen / ablehnen	5323
+1099	heulen	5323
+1100	Ratte / ratte	5302
+1101	Aufmerksamkeit / aufmerksamkeit	5297
+1102	Versichern / versichern	5288
+1103	umsonst	5283
+1104	trainieren	5280
+1105	Offizier / offizier	5278
+1106	aufregend	5276
+1107	Drohen / drohen	5274
+1108	nirgendwo	5268
+1109	streng	5268
+1110	Dicht / dicht	5236
+1111	Schande / schande	5235
+1112	satt	5229
+1113	Blödsinn / blödsinn	5227
+1114	weggehen	5224
+1115	gewöhnlich	5205
+1116	anlügen	5202
+1117	weglaufen	5201
+1118	desto	5200
+1119	tauschen	5188
+1120	ausmachen	5177
+1121	Riese / riese	5174
+1122	übertreiben	5160
+1123	Fordern / fordern	5158
+1124	stinken	5152
+1125	schmutzig	5152
+1126	Fahrer / fahrer	5136
+1127	Talent / talent	5130
+1128	Theater / theater	5123
+1129	schultern	5119
+1130	Knochen / knochen	5104
+1131	ebenso	5095
+1132	deutlich	5092
+1133	amüsieren	5084
+1134	dennoch	5072
+1135	Verarschen / verarschen	5066
+1136	Entfernen / entfernen	5063
+1137	Anschauen / anschauen	5061
+1138	Blasen / blasen	5058
+1139	Trotz / trotz	5054
+1140	Stärken / stärken	5053
+1141	Bauer / bauer	5052
+1142	aufbauen	5038
+1143	Scheiden / scheiden	5033
+1144	Jude / jude	5031
+1145	dreckig	5028
+1146	Hof / hof	5027
+1147	Killer / killer	5025
+1148	bewusst	5020
+1149	Beschreiben / beschreiben	5016
+1150	Anzeigen / anzeigen	5014
+1151	abnehmen	5011
+1152	Verdächtigen / verdächtigen	5007
+1153	Verabschieden / verabschieden	5007
+1154	üblich	5007
+1155	schmeißen	5002
+1156	Theorie / theorie	4995
+1157	abgeben	4992
+1158	Erheben / erheben	4982
+1159	Sünde / sünde	4973
+1160	Reif / reif	4970
+1161	Sperren / sperren	4969
+1162	anfassen	4962
+1163	Panik / panik	4961
+1164	Oliver	4957
+1165	voraus	4953
+1166	Kino / kino	4937
+1167	einander	4935
+1168	freiwillig	4932
+1169	strafen	4927
+1170	weiterhin	4925
+1171	Feld / feld	4923
+1172	lecker	4923
+1173	gering	4921
+1174	angenehm	4920
+1175	Artikel / artikel	4914
+1176	lohnen	4914
+1177	fröhlich	4912
+1178	Alkohol / alkohol	4903
+1179	Kleid / kleid	4897
+1180	Auszeichnen / auszeichnen	4893
+1181	Story / story	4886
+1182	Schlachten / schlachten	4882
+1183	Respektieren / respektieren	4881
+1184	Täuschen / täuschen	4877
+1185	praktisch	4874
+1186	Anhören / anhören	4872
+1187	Zwölf / zwölf	4869
+1188	Löschen / löschen	4868
+1189	Hemd / hemd	4867
+1190	benötigen	4866
+1191	knallen	4860
+1192	Magie / magie	4855
+1193	Priester / priester	4848
+1194	aussuchen	4841
+1195	Rechnen / rechnen	4841
+1196	summen	4828
+1197	Angelegenheit / angelegenheit	4820
+1198	Trottel / trottel	4819
+1199	Sichern / sichern	4819
+1200	illegal	4818
+1201	immerhin	4813
+1202	innerhalb	4801
+1203	golden	4798
+1204	Verlust / verlust	4796
+1205	Weib / weib	4793
+1206	Affe / affe	4789
+1207	Zugang / zugang	4788
+1208	zuletzt	4780
+1209	Narren / narren	4761
+1210	Sack / sack	4753
+1211	auffallen	4750
+1212	Prozent / prozent	4748
+1213	Trick / trick	4745
+1214	Harvey	4744
+1215	Gerücht / gerücht	4741
+1216	Freundschaft / freundschaft	4739
+1217	mutig	4731
+1218	Kündigen / kündigen	4727
+1219	garantieren	4725
+1220	Norden / norden	4711
+1221	möglicherweise	4709
+1222	medizinisch	4708
+1223	definitiv	4707
+1224	abends	4696
+1225	Bedenken / bedenken	4695
+1226	Rund / rund	4685
+1227	kreisen	4681
+1228	Schönheit / schönheit	4679
+1229	ebenfalls	4672
+1230	jederzeit	4662
+1231	Nähern / nähern	4656
+1232	anständig	4628
+1233	präsentieren	4627
+1234	Hoheit / hoheit	4622
+1235	Station / station	4610
+1236	gratulieren	4610
+1237	Bühne / bühne	4609
+1238	vorn	4601
+1239	Verräter / verräter	4600
+1240	Universum / universum	4600
+1241	sexy	4595
+1242	Versetzen / versetzen	4593
+1243	Erlaubnis / erlaubnis	4592
+1244	Lügner / lügner	4586
+1245	bereuen	4575
+1246	Crew / crew	4574
+1247	Marie	4572
+1248	Extra / extra	4572
+1249	stressen	4571
+1250	Real / real	4561
+1251	unterbrechen	4560
+1252	inzwischen	4557
+1253	West / west	4556
+1254	reizen	4549
+1255	Geduld / geduld	4537
+1256	kriminell	4536
+1257	USA	4525
+1258	Gerechtigkeit / gerechtigkeit	4524
+1259	Eingehen / eingehen	4511
+1260	Medizin / medizin	4502
+1261	Alarm / alarm	4496
+1262	Fan / fan	4483
+1263	Chaos / chaos	4482
+1264	werken	4481
+1265	Begrüßen / begrüßen	4478
+1266	Ding / ding	4451
+1267	hungrig	4449
+1268	Betreten / betreten	4433
+1269	gegenseitig	4419
+1270	Bedrohen / bedrohen	4411
+1271	Eindruck / eindruck	4406
+1272	Befürchten / befürchten	4404
+1273	tschüs	4402
+1274	angeblich	4397
+1275	wegnehmen	4393
+1276	Herrgott / herrgott	4388
+1277	eindeutig	4383
+1278	Zunge / zunge	4375
+1279	Genie / genie	4374
+1280	geistern	4370
+1281	Explosion / explosion	4363
+1282	Segnen / segnen	4360
+1283	ausreden	4354
+1284	Geburt / geburt	4353
+1285	Verteilen / verteilen	4352
+1286	Vermögen / vermögen	4342
+1287	Negativ / negativ	4341
+1288	Erschaffen / erschaffen	4337
+1289	explodieren	4331
+1290	taub	4324
+1291	schnauzen	4320
+1292	Ketten / ketten	4318
+1293	Feigling / feigling	4316
+1294	sexuell	4313
+1295	jedoch	4312
+1296	politisch	4312
+1297	ächzen	4306
+1298	prost	4302
+1299	vorbeikommen	4300
+1300	Unrecht / unrecht	4299
+1301	Aktivieren / aktivieren	4299
+1302	Verschwenden / verschwenden	4297
+1303	Brust / brust	4296
+1304	Westen / westen	4293
+1305	funken	4292
+1306	Täter / täter	4291
+1307	Scheck / scheck	4290
+1308	Positiv / positiv	4289
+1309	aufwachsen	4288
+1310	mitmachen	4284
+1311	Schwächen / schwächen	4277
+1312	Kilometer / kilometer	4271
+1313	Anführer / anführer	4269
+1314	loslassen	4269
+1315	Gift / gift	4264
+1316	ausdrücken	4260
+1317	Schuss / schuss	4259
+1318	Anne	4251
+1319	erstaunlich	4246
+1320	Erhöhen / erhöhen	4240
+1321	wertvoll	4239
+1322	Durchführen / durchführen	4235
+1323	Victor	4234
+1324	Uniform / uniform	4223
+1325	Pille / pille	4223
+1326	Cent / cent	4221
+1327	Mitte / mitte	4219
+1328	bedauern	4214
+1329	flüstern	4213
+1330	grasen	4212
+1331	chinesisch	4198
+1332	Mittagessen / mittagessen	4195
+1333	neugierig	4195
+1334	Maske / maske	4192
+1335	Minister / minister	4190
+1336	tapfer	4190
+1337	Ellen / ellen	4189
+1338	mauern	4189
+1339	Überwachen / überwachen	4189
+1340	täglich	4183
+1341	Spiegel / spiegel	4172
+1342	beißen	4169
+1343	tödlich	4163
+1344	Hütte / hütte	4160
+1345	Eröffnen / eröffnen	4160
+1346	Ersetzen / ersetzen	4153
+1347	Charlotte	4151
+1348	aussteigen	4150
+1349	platt	4150
+1350	anstatt	4149
+1351	Extrem / extrem	4149
+1352	weitergehen	4148
+1353	Champagner / champagner	4146
+1354	Leck / leck	4146
+1355	Huhn / huhn	4143
+1356	Spitzen / spitzen	4142
+1357	Locken / locken	4142
+1358	Pizza / pizza	4136
+1359	Mantel / mantel	4127
+1360	Annie	4126
+1361	verfluchen	4125
+1362	einfallen	4124
+1363	Berlin / berlin	4123
+1364	Geisel / geisel	4117
+1365	Zustimmen / zustimmen	4113
+1366	hinterher	4110
+1367	Krieger / krieger	4094
+1368	Sturm / sturm	4093
+1369	Patrick	4090
+1370	Kaiser / kaiser	4084
+1371	dahinter	4083
+1372	spanisch	4082
+1373	tippen	4080
+1374	Bewundern / bewundern	4079
+1375	schief	4075
+1376	Publikum / publikum	4071
+1377	bestens	4065
+1378	speziell	4064
+1379	herrschen	4053
+1380	wonach	4052
+1381	Geschmack / geschmack	4049
+1382	Süden / süden	4049
+1383	nachsehen	4048
+1384	Ober / ober	4041
+1385	dämlich	4022
+1386	Quelle / quelle	4019
+1387	Dutzend / dutzend	4013
+1388	typisch	4013
+1389	Virus / virus	4011
+1390	Fernseher / fernseher	4008
+1391	organisieren	4008
+1392	spazieren	4006
+1393	heutig	4005
+1394	Pilot / pilot	3988
+1395	sanft	3984
+1396	zaubern	3980
+1397	Bekämpfen / bekämpfen	3973
+1398	Weich / weich	3970
+1399	Taylor	3968
+1400	Figur / figur	3963
+1401	Pech / pech	3957
+1402	Bewaffnen / bewaffnen	3944
+1403	Inspektor / inspektor	3943
+1404	wiederkommen	3942
+1405	abhalten	3942
+1406	betragen	3942
+1407	Europa / europa	3937
+1408	geil	3937
+1409	Deutschland / deutschland	3935
+1410	verlaufen	3930
+1411	Tränen / tränen	3924
+1412	belügen	3918
+1413	Strecken / strecken	3914
+1414	Pflanzen / pflanzen	3910
+1415	Herstellen / herstellen	3903
+1416	Ereignis / ereignis	3897
+1417	CIA	3896
+1418	Entstehen / entstehen	3896
+1419	Affäre / affäre	3890
+1420	gleichzeitig	3886
+1421	umziehen	3880
+1422	festnehmen	3879
+1423	Betreiben / betreiben	3879
+1424	Kommando / kommando	3873
+1425	Sichten / sichten	3873
+1426	Bedienen / bedienen	3873
+1427	Pater / pater	3872
+1428	Befragen / befragen	3871
+1429	Menschheit / menschheit	3870
+1430	nass	3868
+1431	rechtzeitig	3863
+1432	kotzen	3858
+1433	Bereich / bereich	3853
+1434	viert	3853
+1435	schocken	3851
+1436	Wut / wut	3846
+1437	mitteilen	3842
+1438	Schlange / schlange	3841
+1439	herrlich	3841
+1440	Abschneiden / abschneiden	3840
+1441	Stil / stil	3839
+1442	Schrank / schrank	3835
+1443	Lippe / lippe	3832
+1444	Nieder / nieder	3831
+1445	Anteil / anteil	3829
+1446	hinweisen	3813
+1447	vereinen	3811
+1448	Mittag / mittag	3808
+1449	Anlegen / anlegen	3807
+1450	Kommandant / kommandant	3806
+1451	modern	3805
+1452	Dunkelheit / dunkelheit	3799
+1453	grausam	3794
+1454	hiermit	3792
+1455	reingehen	3790
+1456	Klinik / klinik	3788
+1457	Experiment / experiment	3786
+1458	Verkehren / verkehren	3784
+1459	verhören	3784
+1460	Mischen / mischen	3784
+1461	verschaffen	3781
+1462	verdächtig	3780
+1463	Linie / linie	3779
+1464	km	3775
+1465	Bart / bart	3771
+1466	Mittel / mittel	3770
+1467	Mexiko / mexiko	3770
+1468	Spannen / spannen	3770
+1469	genial	3766
+1470	Verhandeln / verhandeln	3753
+1471	Roman / roman	3751
+1472	fließen	3750
+1473	Auseinander / auseinander	3748
+1474	Beschuldigen / beschuldigen	3748
+1475	Albert	3743
+1476	Künstler / künstler	3739
+1477	fähig	3738
+1478	dramatisch	3737
+1479	genügen	3734
+1480	eilig	3729
+1481	Spion / spion	3719
+1482	knarren	3719
+1483	Sklave / sklave	3715
+1484	Brille / brille	3711
+1485	Kopie / kopie	3708
+1486	momentan	3692
+1487	Ewigkeit / ewigkeit	3691
+1488	Puppen / puppen	3690
+1489	clever	3686
+1490	nützlich	3686
+1491	vorgehen	3682
+1492	ausruhen	3679
+1493	Verbrecher / verbrecher	3673
+1494	per	3668
+1495	Stefan	3665
+1496	Abmachen / abmachen	3665
+1497	Ablenken / ablenken	3664
+1498	trauern	3660
+1499	Füttern / füttern	3659
+1500	Bürger / bürger	3656
+1501	Leiter / leiter	3656
+1502	spritzen	3646
+1503	einnehmen	3646
+1504	aussprechen	3642
+1505	Führer / führer	3641
+1506	Umdrehen / umdrehen	3635
+1507	flehen	3634
+1508	erschrecken	3632
+1509	Graf / graf	3630
+1510	Mitternacht / mitternacht	3627
+1511	Klo / klo	3626
+1512	ruinieren	3626
+1513	Jones	3624
+1514	Auslösen / auslösen	3624
+1515	Senator / senator	3623
+1516	Ergreifen / ergreifen	3622
+1517	eilen	3617
+1518	bescheuert	3617
+1519	köpfen	3617
+1520	Spenden / spenden	3617
+1521	wehren	3616
+1522	Beteiligen / beteiligen	3612
+1523	Reaktion / reaktion	3610
+1524	korrekt	3606
+1525	Verlegen / verlegen	3602
+1526	Flecken / flecken	3601
+1527	Trocken / trocken	3595
+1528	Löwe / löwe	3595
+1529	Hammer / hammer	3590
+1530	Internet / internet	3586
+1531	rächen	3583
+1532	verlieben	3581
+1533	Politik / politik	3580
+1534	klagen	3578
+1535	zurecht	3574
+1536	Vertreten / vertreten	3571
+1537	Kontaktieren / kontaktieren	3568
+1538	absagen	3565
+1539	Bursche / bursche	3563
+1540	Schnee / schnee	3557
+1541	zurücklassen	3552
+1542	piepen	3551
+1543	Antrag / antrag	3549
+1544	Krone / krone	3547
+1545	Terrorist / terrorist	3546
+1546	brüllen	3545
+1547	heftig	3539
+1548	soviel	3538
+1549	Ahnen / ahnen	3531
+1550	weiblich	3520
+1551	kapieren	3519
+1552	blond	3519
+1553	hacken	3519
+1554	Heimat / heimat	3517
+1555	Husten / husten	3509
+1556	zerbrechen	3497
+1557	bequem	3493
+1558	Kalifornien / kalifornien	3492
+1559	ertönen	3492
+1560	China / china	3489
+1561	widerlich	3488
+1562	heutzutage	3486
+1563	Gouverneur / gouverneur	3486
+1564	Aufheben / aufheben	3484
+1565	Rakete / rakete	3482
+1566	jubeln	3482
+1567	Harold	3479
+1568	Höhlen / höhlen	3472
+1569	Heil / heil	3470
+1570	verzichten	3468
+1571	Vermeiden / vermeiden	3466
+1572	Achter / achter	3462
+1573	Ei / ei	3459
+1574	Methode / methode	3459
+1575	Konto / konto	3457
+1576	Tunnel / tunnel	3456
+1577	Ursache / ursache	3455
+1578	unterliegen	3451
+1579	Weigern / weigern	3450
+1580	Beherrschen / beherrschen	3449
+1581	mitbringen	3444
+1582	beeindruckt	3443
+1583	aufgrund	3440
+1584	Realität / realität	3440
+1585	meistens	3437
+1586	Besitzer / besitzer	3437
+1587	Satz / satz	3437
+1588	Abenteuer / abenteuer	3436
+1589	Vision / vision	3436
+1590	Schädel / schädel	3435
+1591	langweilen	3435
+1592	knurren	3430
+1593	Identität / identität	3429
+1594	ordentlich	3427
+1595	international	3425
+1596	stattdessen	3421
+1597	regnen	3412
+1598	wehen	3406
+1599	großzügig	3404
+1600	Chip / chip	3404
+1601	Himmel / himmel	3403
+1602	Mitarbeiter / mitarbeiter	3397
+1603	Enttäuschen / enttäuschen	3396
+1604	krachen	3395
+1605	seilen	3393
+1606	Weisen / weisen	3391
+1607	April / april	3385
+1608	Verärgern / verärgern	3385
+1609	bezweifeln	3377
+1610	erben	3374
+1611	Generation / generation	3372
+1612	Serie / serie	3368
+1613	einziehen	3366
+1614	zurückgeben	3365
+1615	Farm / farm	3362
+1616	Gegner / gegner	3362
+1617	losgehen	3361
+1618	äußerst	3357
+1619	ärgern	3353
+1620	männlich	3351
+1621	Gesundheit / gesundheit	3349
+1622	Achten / achten	3348
+1623	Elend / elend	3347
+1624	Albtraum / albtraum	3345
+1625	Kreatur / kreatur	3345
+1626	Magen / magen	3344
+1627	Drängen / drängen	3342
+1628	spucken	3341
+1629	attraktiv	3330
+1630	emotional	3329
+1631	National / national	3329
+1632	Klient / klient	3326
+1633	Osten / osten	3325
+1634	Test / test	3317
+1635	Zentral / zentral	3316
+1636	albern	3315
+1637	wüst	3314
+1638	notwendig	3313
+1639	Jagd / jagd	3312
+1640	Fabrik / fabrik	3312
+1641	Fantasie / fantasie	3312
+1642	zurückbringen	3311
+1643	Wissenschaft / wissenschaft	3309
+1644	sicherlich	3307
+1645	Johnson	3307
+1646	Öffentlichkeit / öffentlichkeit	3306
+1647	Umlegen / umlegen	3305
+1648	Wellen / wellen	3305
+1649	Zeichnen / zeichnen	3303
+1650	Indianer / indianer	3301
+1651	Keks / keks	3301
+1652	Gefährden / gefährden	3300
+1653	lehnen	3297
+1654	Franzose / franzose	3294
+1655	Belästigen / belästigen	3293
+1656	Russe / russe	3290
+1657	platzen	3284
+1658	friedlich	3279
+1659	Lektion / lektion	3267
+1660	Dünn / dünn	3258
+1661	Stiften / stiften	3249
+1662	Eva	3248
+1663	Student / student	3246
+1664	magisch	3244
+1665	Verschieben / verschieben	3242
+1666	gnädig	3242
+1667	vorschlagen	3239
+1668	Training / training	3238
+1669	Ritter / ritter	3237
+1670	Viertel / viertel	3237
+1671	Klamotte / klamotte	3235
+1672	Dienst / dienst	3235
+1673	Aussetzen / aussetzen	3234
+1674	operieren	3234
+1675	Wissenschaftler / wissenschaftler	3231
+1676	durchgehen	3229
+1677	Hinweis / hinweis	3227
+1678	Gestatten / gestatten	3226
+1679	Verbreiten / verbreiten	3224
+1680	Versorgen / versorgen	3223
+1681	Not / not	3213
+1682	rauben	3213
+1683	Maus / maus	3208
+1684	irgendwer	3208
+1685	sinnlos	3205
+1686	Applaus / applaus	3204
+1687	Verabreden / verabreden	3201
+1688	stattfinden	3198
+1689	Beschweren / beschweren	3198
+1690	intelligent	3191
+1691	ehemalig	3190
+1692	elf	3186
+1693	Jäger / jäger	3186
+1694	Sand / sand	3183
+1695	Dummkopf / dummkopf	3181
+1696	Motiv / motiv	3171
+1697	brutal	3171
+1698	Vereinigen / vereinigen	3169
+1699	Ausführen / ausführen	3164
+1700	Manipulieren / manipulieren	3163
+1701	Nation / nation	3162
+1702	nützen	3161
+1703	Dokument / dokument	3160
+1704	Leidenschaft / leidenschaft	3159
+1705	meinetwegen	3156
+1706	schleichen	3155
+1707	Spieler / spieler	3150
+1708	Scheißkerl / scheißkerl	3149
+1709	Original / original	3147
+1710	stets	3145
+1711	pünktlich	3137
+1712	Afrika / afrika	3132
+1713	Basis / basis	3131
+1714	Flammen / flammen	3130
+1715	ticken	3130
+1716	Hafen / hafen	3125
+1717	Titel / titel	3124
+1718	diskutieren	3122
+1719	flott	3121
+1720	einsteigen	3117
+1721	Erholen / erholen	3117
+1722	winzig	3116
+1723	Sprengen / sprengen	3113
+1724	söhnen	3111
+1725	Schwachsinn / schwachsinn	3106
+1726	italienisch	3104
+1727	daneben	3101
+1728	Klaus	3099
+1729	Sophie	3096
+1730	Gabe / gabe	3095
+1731	Unglück / unglück	3090
+1732	Milliarde / milliarde	3088
+1733	zusammenarbeiten	3088
+1734	Kreuz / kreuz	3087
+1735	Verloben / verloben	3084
+1736	Mord / mord	3080
+1737	heimlich	3076
+1738	feststellen	3076
+1739	Studio / studio	3075
+1740	erneut	3073
+1741	köstlich	3070
+1742	ausschließen	3068
+1743	Geruch / geruch	3063
+1744	rosa	3062
+1745	Profi / profi	3060
+1746	Angeles / angeles	3053
+1747	Angela	3053
+1748	Gedächtnis / gedächtnis	3049
+1749	Technik / technik	3049
+1750	königlich	3049
+1751	ersparen	3046
+1752	Wirklichkeit / wirklichkeit	3045
+1753	Verkauf / verkauf	3045
+1754	sinken	3045
+1755	Käfig / käfig	3040
+1756	Lenken / lenken	3036
+1757	Joseph	3034
+1758	Junior / junior	3033
+1759	Sandwich / sandwich	3032
+1760	Penner / penner	3030
+1761	quälen	3030
+1762	eintreten	3028
+1763	Kilo / kilo	3017
+1764	Behörde / behörde	3015
+1765	außergewöhnlich	3014
+1766	bedanken	3012
+1767	knacken	3010
+1768	Gen / gen	3000
+1769	irgend	2994
+1770	Neffe / neffe	2994
+1771	Diener / diener	2991
+1772	Sport / sport	2987
+1773	Holm / holm	2987
+1774	Bestie / bestie	2984
+1775	nebenan	2981
+1776	Arbeiter / arbeiter	2980
+1777	Kostüm / kostüm	2980
+1778	Verbessern / verbessern	2980
+1779	hupen	2979
+1780	abziehen	2978
+1781	Bemühen / bemühen	2978
+1782	keuchen	2975
+1783	Staub / staub	2973
+1784	Pfarrer / pfarrer	2973
+1785	Fahrzeug / fahrzeug	2969
+1786	Lasten / lasten	2967
+1787	übersehen	2966
+1788	Korrektur / korrektur	2962
+1789	britisch	2959
+1790	scheren	2959
+1791	Militär / militär	2947
+1792	Ermitteln / ermitteln	2947
+1793	Meeting / meeting	2946
+1794	voran	2941
+1795	einbrechen	2940
+1796	Pflegen / pflegen	2937
+1797	Organisation / organisation	2933
+1798	servieren	2928
+1799	Experte / experte	2926
+1800	zweifeln	2926
+1801	gefreut	2925
+1802	Beeinflussen / beeinflussen	2925
+1803	Tina	2922
+1804	technisch	2918
+1805	Gedicht / gedicht	2917
+1806	Widerstand / widerstand	2916
+1807	Francisco / francisco	2915
+1808	Karl	2915
+1809	anschließen	2915
+1810	verderben	2914
+1811	engagieren	2914
+1812	Vertreiben / vertreiben	2913
+1813	Queen / queen	2904
+1814	außerirdisch	2904
+1815	Technologie / technologie	2903
+1816	plus	2897
+1817	kürzlich	2896
+1818	Konzert / konzert	2896
+1819	Rückkehr / rückkehr	2889
+1820	vollständig	2887
+1821	segeln	2883
+1822	Ausrechnen / ausrechnen	2880
+1823	Uni	2880
+1824	schluchzen	2879
+1825	Jean	2878
+1826	interviewen	2873
+1827	Zurückziehen / zurückziehen	2869
+1828	Kindheit / kindheit	2866
+1829	Manager / manager	2863
+1830	zustoßen	2860
+1831	Enthalten / enthalten	2857
+1832	daheim	2854
+1833	Stufen / stufen	2852
+1834	Palast / palast	2848
+1835	ungern	2847
+1836	japanisch	2847
+1837	zurückgehen	2846
+1838	Carol	2844
+1839	erstens	2843
+1840	Appetit / appetit	2843
+1841	Miami	2841
+1842	Laune / laune	2838
+1843	Alf	2837
+1844	beliebt	2836
+1845	Rasen / rasen	2834
+1846	SMS	2833
+1847	rätseln	2831
+1848	Bezeichnen / bezeichnen	2829
+1849	Italien / italien	2826
+1850	faul	2824
+1851	unsichtbar	2819
+1852	auflegen	2817
+1853	Rand / rand	2814
+1854	Roboter / roboter	2811
+1855	Zittern / zittern	2809
+1856	hinlegen	2808
+1857	auswählen	2808
+1858	zelten	2805
+1859	versehen	2804
+1860	Aufnahme / aufnahme	2801
+1861	Katastrophe / katastrophe	2801
+1862	hinsetzen	2799
+1863	verstorben	2798
+1864	Schaf / schaf	2794
+1865	ausdenken	2792
+1866	Schokolade / schokolade	2791
+1867	befreunden	2787
+1868	blitzen	2786
+1869	ex	2783
+1870	Chinese / chinese	2782
+1871	Garage / garage	2778
+1872	geschäftlich	2778
+1873	Stillen / stillen	2766
+1874	überstehen	2766
+1875	Ersticken / ersticken	2766
+1876	Haken / haken	2764
+1877	Erteilen / erteilen	2764
+1878	fünft	2762
+1879	Zombie / zombie	2761
+1880	begeben	2758
+1881	Veröffentlichen / veröffentlichen	2755
+1882	scheinbar	2753
+1883	Wandern / wandern	2753
+1884	Jugend / jugend	2751
+1885	Nina	2748
+1886	Flügel / flügel	2740
+1887	Christus / christus	2738
+1888	Symbol / symbol	2734
+1889	Auslöschen / auslöschen	2727
+1890	Revolution / revolution	2720
+1891	Bibel / bibel	2720
+1892	Klettern / klettern	2720
+1893	Reporter / reporter	2719
+1894	Hans	2718
+1895	Wolke / wolke	2717
+1896	aushalten	2715
+1897	Kerze / kerze	2713
+1898	wegwerfen	2713
+1899	Bevorzugen / bevorzugen	2713
+1900	gemütlich	2711
+1901	Universität / universität	2710
+1902	Innen / innen	2709
+1903	Königreich / königreich	2709
+1904	Clown / clown	2708
+1905	Tradition / tradition	2707
+1906	abbrechen	2706
+1907	Tropfen / tropfen	2705
+1908	weswegen	2704
+1909	gewaltig	2702
+1910	Felix	2700
+1911	eintreffen	2699
+1912	Jordan / jordan	2698
+1913	Verstoßen / verstoßen	2698
+1914	diamanten	2695
+1915	Übertragen / übertragen	2693
+1916	Bär / bär	2690
+1917	Euro / euro	2690
+1918	Gewähren / gewähren	2684
+1919	Paket / paket	2683
+1920	Bremsen / bremsen	2683
+1921	Boy / boy	2682
+1922	Flur / flur	2681
+1923	Paula	2676
+1924	krass	2676
+1925	Autor / autor	2674
+1926	brach	2673
+1927	Kommissar / kommissar	2671
+1928	Exzellenz / exzellenz	2668
+1929	Aufstellen / aufstellen	2667
+1930	womöglich	2662
+1931	Außen / außen	2662
+1932	Davis	2660
+1933	umkehren	2660
+1934	Phase / phase	2659
+1935	jammern	2659
+1936	Safe / safe	2658
+1937	Besucher / besucher	2656
+1938	Jacob	2655
+1939	Apfel / apfel	2653
+1940	Hubschrauber / hubschrauber	2652
+1941	aufspüren	2650
+1942	ölen	2648
+1943	wovor	2646
+1944	Ausrichten / ausrichten	2645
+1945	lärmen	2643
+1946	Spanien / spanien	2641
+1947	Humor / humor	2639
+1948	Aktion / aktion	2638
+1949	Oscar	2630
+1950	Schrecken / schrecken	2627
+1951	durchziehen	2626
+1952	anrichten	2626
+1953	Protokoll / protokoll	2623
+1954	ansprechen	2623
+1955	Hitler	2622
+1956	Steck / steck	2618
+1957	Aussicht / aussicht	2618
+1958	Wäsche / wäsche	2617
+1959	verhungern	2616
+1960	Glocke / glocke	2616
+1961	Prinzip / prinzip	2616
+1962	stiefeln	2613
+1963	korrigieren	2612
+1964	Spruch / spruch	2610
+1965	Kultur / kultur	2608
+1966	Bibliothek / bibliothek	2607
+1967	werten	2607
+1968	Barbara	2604
+1969	Beunruhigen / beunruhigen	2602
+1970	Entführen / entführen	2601
+1971	Sender / sender	2599
+1972	foltern	2599
+1973	höchstens	2596
+1974	darunter	2594
+1975	Zögern / zögern	2594
+1976	abhängen	2590
+1977	Brüsten / brüsten	2585
+1978	Verwunden / verwunden	2584
+1979	Betty	2582
+1980	Teddy / teddy	2581
+1981	Ideal / ideal	2581
+1982	Abschalten / abschalten	2579
+1983	Klemmen / klemmen	2578
+1984	Objekt / objekt	2576
+1985	Island / island	2575
+1986	jahrelang	2575
+1987	Hügel / hügel	2575
+1988	gerecht	2574
+1989	freilassen	2572
+1990	körperlich	2571
+1991	Munition / munition	2566
+1992	Anzeichen / anzeichen	2563
+1993	Gewicht / gewicht	2561
+1994	Lunge / lunge	2560
+1995	Verklagen / verklagen	2559
+1996	Scheitern / scheitern	2557
+1997	nutzlos	2554
+1998	kramen	2553
+1999	Amt / amt	2553
+2000	Mine / mine	2552
+2001	Aktiv / aktiv	2552
+2002	zunächst	2551
+2003	keinerlei	2551
+2004	abwarten	2545
+2005	Herausforderung / herausforderung	2545
+2006	umso	2543
+2007	Alibi / alibi	2543
+2008	Rezept / rezept	2540
+2009	verziehen	2539
+2010	Schichten / schichten	2537
+2011	Mai / mai	2536
+2012	Vorkommen / vorkommen	2532
+2013	fabelhaft	2531
+2014	Einbruch / einbruch	2527
+2015	zurückholen	2525
+2016	Wiegen / wiegen	2524
+2017	Narbe / narbe	2522
+2018	entgehen	2521
+2019	Botschafter / botschafter	2518
+2020	verschlossen	2518
+2021	Alexander	2515
+2022	Kompliment / kompliment	2515
+2023	zukünftig	2515
+2024	Blair	2514
+2025	kratzen	2514
+2026	mm	2512
+2027	Japan / japan	2509
+2028	Kleinigkeit / kleinigkeit	2509
+2029	Medium / medium	2509
+2030	Tempel / tempel	2508
+2031	Kleben / kleben	2508
+2032	abreisen	2505
+2033	Lokal / lokal	2504
+2034	Zacken / zacken	2501
+2035	Tagebuch / tagebuch	2501
+2036	eindringen	2499
+2037	professionell	2499
+2038	loben	2499
+2039	endgültig	2498
+2040	Fesseln / fesseln	2498
+2041	Elefant / elefant	2496
+2042	Infizieren / infizieren	2494
+2043	Erregen / erregen	2492
+2044	dreimal	2491
+2045	Drachen / drachen	2488
+2046	Erschöpfen / erschöpfen	2487
+2047	tricksen	2487
+2048	Enkel / enkel	2485
+2049	live	2482
+2050	Version / version	2481
+2051	Baron / baron	2480
+2052	Option / option	2479
+2053	düster	2476
+2054	Colt	2475
+2055	münzen	2475
+2056	Ablegen / ablegen	2472
+2057	zurückrufen	2471
+2058	ertrinken	2470
+2059	Zwilling / zwilling	2469
+2060	Personal / personal	2468
+2061	Therapie / therapie	2466
+2062	eklig	2466
+2063	Russland / russland	2465
+2064	Tal / tal	2465
+2065	Zone / zone	2464
+2066	Versammeln / versammeln	2463
+2067	klassisch	2462
+2068	Missverständnis / missverständnis	2461
+2069	Bewusstsein / bewusstsein	2460
+2070	Aschen / aschen	2458
+2071	hervorragen	2453
+2072	Fälschen / fälschen	2452
+2073	Teppich / teppich	2451
+2074	Santa / santa	2450
+2075	ablaufen	2449
+2076	Couch / couch	2446
+2077	Notiz / notiz	2446
+2078	glatt	2442
+2079	Symptom / symptom	2441
+2080	Assistent / assistent	2441
+2081	Sehnen / sehnen	2441
+2082	Erleichtern / erleichtern	2440
+2083	Passagier / passagier	2440
+2084	Ausdruck / ausdruck	2439
+2085	Pleite / pleite	2438
+2086	Knopf / knopf	2438
+2087	leuchten	2438
+2088	zusätzlich	2437
+2089	starren	2435
+2090	investieren	2434
+2091	pissen	2431
+2092	Edel / edel	2429
+2093	Verfahren / verfahren	2428
+2094	Rad / rad	2427
+2095	harmlos	2425
+2096	Herrschaft / herrschaft	2425
+2097	hilfreich	2424
+2098	quietschen	2422
+2099	Atem / atem	2420
+2100	deuten	2420
+2101	Kurt	2419
+2102	Apartment / apartment	2418
+2103	Konsequenz / konsequenz	2418
+2104	Zauberer / zauberer	2417
+2105	Kanal / kanal	2417
+2106	rutschen	2417
+2107	Leutnant / leutnant	2416
+2108	Dunkeln / dunkeln	2415
+2109	Papst / papst	2415
+2110	Verpflichten / verpflichten	2412
+2111	Partei / partei	2408
+2112	logisch	2408
+2113	Cowboy / cowboy	2407
+2114	Freak / freak	2406
+2115	Küste / küste	2405
+2116	eigenartig	2404
+2117	Gestalten / gestalten	2403
+2118	Einschließen / einschließen	2400
+2119	DNA	2394
+2120	Beseitigen / beseitigen	2394
+2121	Verwickeln / verwickeln	2393
+2122	Lincoln	2392
+2123	Kamerad / kamerad	2383
+2124	ausprobieren	2381
+2125	Sprung / sprung	2380
+2126	Faust / faust	2380
+2127	Ruhm / ruhm	2379
+2128	häufig	2377
+2129	Verhältnis / verhältnis	2376
+2130	Beschädigen / beschädigen	2376
+2131	Liebhaber / liebhaber	2374
+2132	Handschelle / handschelle	2371
+2133	Schleppen / schleppen	2370
+2134	Bande / bande	2368
+2135	höflich	2366
+2136	Witwe / witwe	2365
+2137	Lampen / lampen	2359
+2138	Erweisen / erweisen	2359
+2139	Christian	2358
+2140	Connor	2353
+2141	entschlossen	2353
+2142	Mandant / mandant	2351
+2143	Friedhof / friedhof	2350
+2144	Ansicht / ansicht	2348
+2145	erbärmlich	2348
+2146	unterzeichnen	2346
+2147	blocken	2344
+2148	Blockieren / blockieren	2343
+2149	Erobern / erobern	2343
+2150	Ankunft / ankunft	2340
+2151	Wade / wade	2340
+2152	Charakter / charakter	2340
+2153	abstehen	2337
+2154	Treffer / treffer	2336
+2155	Fürst / fürst	2336
+2156	kichern	2333
+2157	Zwerg / zwerg	2333
+2158	Religion / religion	2332
+2159	August / august	2330
+2160	Admiral / admiral	2330
+2161	einzigartig	2329
+2162	Absetzen / absetzen	2329
+2163	Segen / segen	2327
+2164	pervers	2323
+2165	Motel / motel	2320
+2166	Streifen / streifen	2320
+2167	Umarmen / umarmen	2318
+2168	Pirat / pirat	2316
+2169	Polen / polen	2316
+2170	Befördern / befördern	2315
+2171	Dummheit / dummheit	2312
+2172	anonym	2312
+2173	Kent / kent	2311
+2174	Kapitel / kapitel	2311
+2175	niedlich	2309
+2176	GUS	2308
+2177	schüchtern	2308
+2178	beuten	2307
+2179	hüten	2306
+2180	Durst / durst	2304
+2181	Laster / laster	2304
+2182	Sicherstellen / sicherstellen	2303
+2183	Verweigern / verweigern	2301
+2184	Irrtum / irrtum	2300
+2185	Zuschauer / zuschauer	2300
+2186	faszinieren	2298
+2187	tragisch	2298
+2188	Juli / juli	2297
+2189	Zünden / zünden	2296
+2190	Widmen / widmen	2294
+2191	allzu	2292
+2192	Hitze / hitze	2288
+2193	antreten	2288
+2194	TV	2287
+2195	Gloria	2286
+2196	Alfred	2284
+2197	zuständig	2283
+2198	kräftig	2282
+2199	Audrey	2280
+2200	Auflösen / auflösen	2279
+2201	Kämpfer / kämpfer	2277
+2202	Verehren / verehren	2276
+2203	Abscheiden / abscheiden	2275
+2204	Pfeil / pfeil	2271
+2205	Ausweg / ausweg	2268
+2206	hinweg	2268
+2207	Schmuck / schmuck	2268
+2208	Kandidat / kandidat	2268
+2209	branden	2267
+2210	Ferien / ferien	2261
+2211	Ausflug / ausflug	2261
+2212	ausrauben	2259
+2213	entgegen	2250
+2214	Schwingen / schwingen	2249
+2215	Zorn / zorn	2247
+2216	ausbrechen	2247
+2217	Geständnis / geständnis	2244
+2218	gründlich	2241
+2219	Alternativ / alternativ	2241
+2220	Strahlen / strahlen	2241
+2221	Ausnutzen / ausnutzen	2237
+2222	sozusagen	2235
+2223	Florida / florida	2233
+2224	Gewinn / gewinn	2228
+2225	doof	2227
+2226	Betten / betten	2225
+2227	Ausschalten / ausschalten	2224
+2228	aufbringen	2223
+2229	missbrauchen	2223
+2230	finanziell	2223
+2231	Einlassen / einlassen	2223
+2232	durchaus	2221
+2233	apropos	2219
+2234	Liz	2219
+2235	Anspruch / anspruch	2219
+2236	ansonsten	2218
+2237	Erfassen / erfassen	2217
+2238	Bedürfnis / bedürfnis	2217
+2239	Nichte / nichte	2215
+2240	herziehen	2215
+2241	Einmischen / einmischen	2214
+2242	charmant	2213
+2243	Anschlag / anschlag	2207
+2244	Hase / hase	2207
+2245	fies	2207
+2246	Paradies / paradies	2205
+2247	Herd / herd	2205
+2248	jenseits	2204
+2249	Diebstahl / diebstahl	2203
+2250	Instinkt / instinkt	2203
+2251	Erzeugen / erzeugen	2203
+2252	Online / online	2198
+2253	prügeln	2198
+2254	Rasse / rasse	2197
+2255	teilnehmen	2195
+2256	Ausliefern / ausliefern	2193
+2257	legal	2192
+2258	Aufhängen / aufhängen	2188
+2259	Michel	2187
+2260	aufmerksam	2187
+2261	zuschlagen	2187
+2262	Entwerfen / entwerfen	2187
+2263	Anblick / anblick	2185
+2264	bahnen	2185
+2265	Einrichten / einrichten	2182
+2266	grillen	2179
+2267	Fortschritt / fortschritt	2177
+2268	Trainer / trainer	2176
+2269	anwesend	2176
+2270	Diskussion / diskussion	2173
+2271	Tragödie / tragödie	2172
+2272	Verschweigen / verschweigen	2171
+2273	angestellt	2169
+2274	Aktivität / aktivität	2169
+2275	Hindern / hindern	2168
+2276	angeklagt	2167
+2277	Verschonen / verschonen	2167
+2278	verwandt	2166
+2279	vorgesetzt	2166
+2280	produzieren	2165
+2281	Tara / tara	2161
+2282	Sebastian	2160
+2283	Engländer / engländer	2159
+2284	gebissen	2158
+2285	rudern	2156
+2286	soeben	2155
+2287	gütig	2153
+2288	Gesang / gesang	2148
+2289	Sozial / sozial	2145
+2290	Beziehen / beziehen	2144
+2291	angeben	2144
+2292	überfahren	2143
+2293	Produkt / produkt	2142
+2294	Zaun / zaun	2140
+2295	Gewinner / gewinner	2139
+2296	Verständnis / verständnis	2139
+2297	Otto	2138
+2298	gehorchen	2137
+2299	toasten	2134
+2300	Frosch / frosch	2133
+2301	Magazin / magazin	2133
+2302	Mac	2132
+2303	ekelhaft	2132
+2304	vorlesen	2132
+2305	Verwechseln / verwechseln	2132
+2306	Ford	2130
+2307	Teenager / teenager	2129
+2308	Umgeben / umgeben	2129
+2309	Leinen / leinen	2128
+2310	frech	2127
+2311	Wächter / wächter	2125
+2312	Allgemein / allgemein	2125
+2313	Zirkus / zirkus	2122
+2314	zurzeit	2121
+2315	sacht	2120
+2316	Geschwindigkeit / geschwindigkeit	2119
+2317	Apparat / apparat	2119
+2318	Betrüger / betrüger	2118
+2319	Krise / krise	2118
+2320	aufziehen	2118
+2321	Kühl / kühl	2117
+2322	Märchen / märchen	2116
+2323	Single / single	2116
+2324	Wille / wille	2115
+2325	Beleidigen / beleidigen	2115
+2326	erleiden	2115
+2327	Biest / biest	2114
+2328	Mannschaft / mannschaft	2111
+2329	unterschiedlich	2111
+2330	Dennis	2110
+2331	Überreden / überreden	2110
+2332	Ziege / ziege	2109
+2333	riskant	2106
+2334	verbünden	2103
+2335	Biegen / biegen	2102
+2336	federn	2100
+2337	Eingreifen / eingreifen	2098
+2338	anstrengend	2097
+2339	Jersey / jersey	2096
+2340	Grob / grob	2096
+2341	bezüglich	2095
+2342	Bandit / bandit	2095
+2343	anfühlen	2093
+2344	Felsen / felsen	2088
+2345	Schütteln / schütteln	2088
+2346	anmachen	2088
+2347	staffeln	2087
+2348	ausfallen	2085
+2349	Kommentar / kommentar	2083
+2350	Ausnahme / ausnahme	2082
+2351	Regieren / regieren	2080
+2352	Timing / timing	2079
+2353	aufrichtig	2078
+2354	donnern	2078
+2355	Tempo / tempo	2077
+2356	hinkriegen	2076
+2357	kriechen	2075
+2358	niedrig	2075
+2359	Ente / ente	2074
+2360	Reservieren / reservieren	2072
+2361	sichergehen	2072
+2362	absurd	2071
+2363	Persönlichkeit / persönlichkeit	2069
+2364	Hallen / hallen	2069
+2365	kreischen	2069
+2366	Gerede / gerede	2068
+2367	Gemälde / gemälde	2068
+2368	Steak / steak	2066
+2369	Darstellen / darstellen	2066
+2370	Anwesenheit / anwesenheit	2065
+2371	geheimnisvoll	2063
+2372	Überwinden / überwinden	2062
+2373	mitspielen	2062
+2374	Daumen / daumen	2060
+2375	Testament / testament	2060
+2376	Übernachten / übernachten	2060
+2377	enorm	2060
+2378	Penis / penis	2056
+2379	Batterie / batterie	2056
+2380	Gangster / gangster	2053
+2381	wissenschaftlich	2053
+2382	Regisseur / regisseur	2052
+2383	Morris	2050
+2384	Etage / etage	2050
+2385	Koma / koma	2049
+2386	bewusstlos	2048
+2387	absichtlich	2045
+2388	sowie	2044
+2389	Hai / hai	2044
+2390	exakt	2041
+2391	Sirene / sirene	2038
+2392	Kartoffel / kartoffel	2037
+2393	Verlierer / verlierer	2035
+2394	schweben	2035
+2395	Lecken / lecken	2034
+2396	Nazi / nazi	2033
+2397	Akzent / akzent	2031
+2398	vorfahren	2031
+2399	Existenz / existenz	2030
+2400	ohnmächtig	2028
+2401	schlingen	2028
+2402	ernten	2025
+2403	beeindrucken	2024
+2404	Virginia / virginia	2021
+2405	Entsprechen / entsprechen	2020
+2406	Eimer / eimer	2018
+2407	unfair	2017
+2408	erfordern	2017
+2409	Wolf / wolf	2017
+2410	anheuern	2017
+2411	Esel / esel	2016
+2412	Stopfen / stopfen	2016
+2413	wärmen	2015
+2414	Krawatte / krawatte	2011
+2415	Belasten / belasten	2009
+2416	wesentlich	2008
+2417	Ozean / ozean	2006
+2418	Horn / horn	2006
+2419	weichen	2004
+2420	Herzinfarkt / herzinfarkt	2000
+2421	gebrochen	2000
+2422	Einschalten / einschalten	1999
+2423	September / september	1998
+2424	Anbringen / anbringen	1996
+2425	Noah	1995
+2426	beruflich	1995
+2427	löchern	1994
+2428	Info / info	1994
+2429	vorm	1992
+2430	Aufklären / aufklären	1992
+2431	aufsteigen	1992
+2432	lediglich	1989
+2433	Sydney / sydney	1989
+2434	Vereinbaren / vereinbaren	1986
+2435	Drama / drama	1985
+2436	Journalist / journalist	1985
+2437	Indien / indien	1984
+2438	Diana	1982
+2439	Bewachen / bewachen	1982
+2440	geistig	1981
+2441	Belegen / belegen	1976
+2442	Beauftragen / beauftragen	1975
+2443	Papi / papi	1974
+2444	ursprünglich	1974
+2445	Wettbewerb / wettbewerb	1973
+2446	Nicole	1972
+2447	Leugnen / leugnen	1972
+2448	duften	1971
+2449	Datei / datei	1971
+2450	einschlagen	1971
+2451	Mars / mars	1967
+2452	Dosen / dosen	1967
+2453	blutig	1967
+2454	Detektiv / detektiv	1966
+2455	Kippen / kippen	1966
+2456	Media / media	1965
+2457	thronen	1964
+2458	Christine	1964
+2459	Kloster / kloster	1964
+2460	Zivilisation / zivilisation	1964
+2461	Gelände / gelände	1963
+2462	besagen	1962
+2463	Schießerei / schießerei	1959
+2464	flirten	1959
+2465	Zentrum / zentrum	1958
+2466	Sorte / sorte	1958
+2467	Mahlzeit / mahlzeit	1957
+2468	Loyalität / loyalität	1956
+2469	Benjamin	1955
+2470	Kredit / kredit	1955
+2471	Dankeschön / dankeschön	1954
+2472	nageln	1954
+2473	Politiker / politiker	1953
+2474	Blödmann / blödmann	1952
+2475	Befolgen / befolgen	1952
+2476	letztendlich	1950
+2477	eventuell	1950
+2478	Studie / studie	1948
+2479	Whisky / whisky	1947
+2480	Gelächter / gelächter	1947
+2481	Gehalt / gehalt	1947
+2482	unerwartet	1946
+2483	Einspruch / einspruch	1945
+2484	Kaution / kaution	1941
+2485	Zurückhalten / zurückhalten	1941
+2486	umwerfen	1939
+2487	Frucht / frucht	1939
+2488	Kürzen / kürzen	1938
+2489	Salat / salat	1937
+2490	Spinner / spinner	1935
+2491	Juni / juni	1933
+2492	klinken	1933
+2493	Ralph	1930
+2494	befohlen	1930
+2495	Koordinate / koordinate	1929
+2496	stürmen	1927
+2497	Anpassen / anpassen	1926
+2498	Nahrung / nahrung	1925
+2499	Ofen / ofen	1925
+2500	mysteriös	1924
+2501	nebenbei	1921
+2502	Anton	1916
+2503	Quellen / quellen	1916
+2504	Zugriff / zugriff	1912
+2505	Scheiben / scheiben	1910
+2506	hinfahren	1908
+2507	Hühnchen / hühnchen	1907
+2508	Arten / arten	1906
+2509	räuspern	1905
+2510	Sofa / sofa	1904
+2511	Beurteilen / beurteilen	1904
+2512	Schnaps / schnaps	1900
+2513	Biene / biene	1900
+2514	Moskau / moskau	1898
+2515	fernhalten	1897
+2516	inspirieren	1896
+2517	religiös	1896
+2518	moralisch	1895
+2519	Praxis / praxis	1894
+2520	Psychiater / psychiater	1894
+2521	Priorität / priorität	1893
+2522	adoptieren	1892
+2523	Kummer / kummer	1891
+2524	Temperatur / temperatur	1891
+2525	Brett / brett	1890
+2526	Scheune / scheune	1889
+2527	Villa / villa	1889
+2528	stumm	1889
+2529	Kardinal / kardinal	1888
+2530	reizend	1887
+2531	arrangieren	1886
+2532	Getränk / getränk	1886
+2533	Informant / informant	1886
+2534	Tattoo / tattoo	1885
+2535	Heroin / heroin	1884
+2536	Homer	1883
+2537	vielmals	1880
+2538	Dschungel / dschungel	1878
+2539	Strategie / strategie	1877
+2540	Behindern / behindern	1873
+2541	Frisur / frisur	1872
+2542	Peggy	1870
+2543	Action / action	1870
+2544	Muskel / muskel	1869
+2545	militärisch	1868
+2546	analysieren	1867
+2547	untergehen	1865
+2548	Marine / marine	1862
+2549	Rebell / rebell	1862
+2550	Bedecken / bedecken	1862
+2551	Brillant / brillant	1861
+2552	Kissen / kissen	1858
+2553	Trost / trost	1855
+2554	umsehen	1854
+2555	Vieh / vieh	1853
+2556	gefesselt	1852
+2557	geschworen	1852
+2558	Nonne / nonne	1850
+2559	Beachten / beachten	1850
+2560	schwitzen	1849
+2561	Lkw	1847
+2562	borgen	1846
+2563	jugendlich	1846
+2564	nirgendwohin	1845
+2565	Gitarre / gitarre	1845
+2566	besoffen	1845
+2567	Vernunft / vernunft	1842
+2568	Niere / niere	1842
+2569	beichten	1841
+2570	aufschreiben	1840
+2571	aktuell	1839
+2572	Beschwerde / beschwerde	1835
+2573	Wodka / wodka	1833
+2574	Turm / turm	1830
+2575	Versager / versager	1830
+2576	Kenntnis / kenntnis	1830
+2577	bedrohlich	1830
+2578	starr	1830
+2579	Bach / bach	1827
+2580	Rauschen / rauschen	1827
+2581	Alpha / alpha	1824
+2582	Eigentum / eigentum	1824
+2583	austauschen	1824
+2584	zetteln	1822
+2585	aggressiv	1821
+2586	Franc	1821
+2587	hurra	1820
+2588	Abstellen / abstellen	1819
+2589	unterschätzen	1819
+2590	jüdisch	1819
+2591	nochmals	1817
+2592	widerstehen	1817
+2593	versauen	1816
+2594	Krieg / krieg	1814
+2595	schwänzen	1814
+2596	durchkommen	1812
+2597	regelmäßig	1811
+2598	Schwachkopf / schwachkopf	1808
+2599	klicken	1806
+2600	Beileid / beileid	1805
+2601	Unschuld / unschuld	1804
+2602	Lautsprecher / lautsprecher	1802
+2603	genügend	1800
+2604	Sensor / sensor	1796
+2605	feindlich	1795
+2606	buttern	1793
+2607	Nachbarschaft / nachbarschaft	1792
+2608	Data / data	1792
+2609	bewirken	1791
+2610	flüchten	1789
+2611	verdecken	1789
+2612	Ausleihen / ausleihen	1786
+2613	Schläger / schläger	1784
+2614	Zoo / zoo	1784
+2615	Zivilist / zivilist	1784
+2616	Sieger / sieger	1781
+2617	anmessen	1781
+2618	klatschen	1779
+2619	wegkommen	1779
+2620	Premierminister / premierminister	1778
+2621	Gürtel / gürtel	1777
+2622	Turner / turner	1777
+2623	wischen	1776
+2624	gewalttätig	1775
+2625	Bearbeiten / bearbeiten	1774
+2626	Bohne / bohne	1773
+2627	Episode / episode	1772
+2628	Set / set	1772
+2629	Rechtfertigen / rechtfertigen	1767
+2630	angesichts	1766
+2631	Trösten / trösten	1766
+2632	Element / element	1766
+2633	deinetwegen	1765
+2634	Weisheit / weisheit	1764
+2635	elegant	1764
+2636	betteln	1763
+2637	einmalig	1763
+2638	Stirn / stirn	1761
+2639	Analyse / analyse	1759
+2640	Ungeheuer / ungeheuer	1758
+2641	Atmosphäre / atmosphäre	1756
+2642	fortschreiten	1756
+2643	Alptraum / alptraum	1756
+2644	fürchterlich	1755
+2645	Finanzieren / finanzieren	1755
+2646	mangeln	1754
+2647	Japaner / japaner	1753
+2648	Nuss / nuss	1752
+2649	Leber / leber	1751
+2650	anzünden	1749
+2651	Kanada / kanada	1747
+2652	Blatt / blatt	1746
+2653	Galaxie / galaxie	1743
+2654	durchhalten	1741
+2655	Akt / akt	1740
+2656	Überschreiten / überschreiten	1740
+2657	Anwältin / anwältin	1739
+2658	Helm / helm	1738
+2659	Moral / moral	1737
+2660	geliebt	1737
+2661	feucht	1737
+2662	Klarstellen / klarstellen	1736
+2663	Oktober / oktober	1735
+2664	Melodie / melodie	1735
+2665	flaggen	1734
+2666	Opfer / opfer	1733
+2667	irgendwohin	1733
+2668	Brunnen / brunnen	1732
+2669	Mönch / mönch	1732
+2670	abreißen	1732
+2671	sämtlich	1731
+2672	Juwel / juwel	1731
+2673	Argument / argument	1731
+2674	naiv	1730
+2675	Ausland / ausland	1727
+2676	aufbrechen	1727
+2677	Christ / christ	1727
+2678	altmodisch	1727
+2679	abdrücken	1726
+2680	glotzen	1725
+2681	Genehmigen / genehmigen	1721
+2682	Chirurg / chirurg	1721
+2683	Iris / iris	1720
+2684	Neigen / neigen	1718
+2685	Jan	1717
+2686	plaudern	1715
+2687	Depp / depp	1715
+2688	kooperieren	1713
+2689	Saugen / saugen	1712
+2690	Ausbilden / ausbilden	1711
+2691	Nachname / nachname	1710
+2692	predigen	1710
+2693	Erstellen / erstellen	1710
+2694	künstlich	1709
+2695	obdachlos	1709
+2696	hergebracht	1708
+2697	Buchstabe / buchstabe	1708
+2698	just	1707
+2699	Service / service	1707
+2700	Schleifen / schleifen	1706
+2701	Flieger / flieger	1705
+2702	Mütze / mütze	1705
+2703	nördlich	1705
+2704	herunter	1703
+2705	Porno / porno	1703
+2706	Korb / korb	1702
+2707	andererseits	1700
+2708	Verkünden / verkünden	1699
+2709	Illusion / illusion	1698
+2710	Jury / jury	1697
+2711	Box / box	1697
+2712	Schublade / schublade	1695
+2713	Rohr / rohr	1694
+2714	Markieren / markieren	1694
+2715	Platzieren / platzieren	1693
+2716	Ermöglichen / ermöglichen	1693
+2717	Berater / berater	1692
+2718	Bezirk / bezirk	1692
+2719	widersprechen	1692
+2720	Registrieren / registrieren	1691
+2721	Instrument / instrument	1691
+2722	Aufbewahren / aufbewahren	1689
+2723	Zigarre / zigarre	1687
+2724	Fügen / fügen	1687
+2725	Baseball / baseball	1686
+2726	Ritual / ritual	1685
+2727	Tonne / tonne	1681
+2728	Kanzlei / kanzlei	1680
+2729	zufolge	1680
+2730	Bezug / bezug	1679
+2731	sauen	1678
+2732	geeignet	1676
+2733	empfindlich	1676
+2734	Hüfte / hüfte	1676
+2735	dazwischen	1674
+2736	pur	1674
+2737	wobei	1673
+2738	Zeremonie / zeremonie	1673
+2739	Emotion / emotion	1673
+2740	Kokain / kokain	1672
+2741	schubsen	1672
+2742	Gräfin / gräfin	1670
+2743	automatisch	1669
+2744	Qual / qual	1667
+2745	Bruno	1666
+2746	Pardon / pardon	1666
+2747	Genosse / genosse	1665
+2748	fuchsen	1664
+2749	Reiter / reiter	1664
+2750	entzückend	1664
+2751	nüchtern	1663
+2752	hilflos	1659
+2753	egoistisch	1658
+2754	fertigmachen	1658
+2755	gönnen	1658
+2756	flüchtig	1658
+2757	Schmieren / schmieren	1658
+2758	hierhin	1657
+2759	karren	1656
+2760	vergraben	1654
+2761	frieren	1654
+2762	Oper / oper	1653
+2763	sodass	1652
+2764	Organ / organ	1651
+2765	Gerät / gerät	1650
+2766	aufgehen	1649
+2767	büßen	1648
+2768	Gina	1647
+2769	Trip / trip	1647
+2770	Musiker / musiker	1646
+2771	hoffnungslos	1646
+2772	göttlich	1646
+2773	Adrian	1643
+2774	Pumpen / pumpen	1643
+2775	Agentur / agentur	1641
+2776	paranoid	1641
+2777	Maya / maya	1639
+2778	klarkommen	1639
+2779	kreuzen	1639
+2780	Begehren / begehren	1638
+2781	reinlassen	1635
+2782	Vietnam / vietnam	1633
+2783	vorübergehen	1632
+2784	einpacken	1632
+2785	Nacken / nacken	1631
+2786	anrühren	1631
+2787	Hobby / hobby	1630
+2788	unterdrücken	1628
+2789	Vergeuden / vergeuden	1627
+2790	Yang	1626
+2791	sensibel	1626
+2792	Orleans / orleans	1624
+2793	boxen	1624
+2794	westlich	1624
+2795	Nadel / nadel	1622
+2796	Rente / rente	1621
+2797	Sektor / sektor	1621
+2798	behilflich	1620
+2799	griechisch	1619
+2800	antik	1617
+2801	Höchst / höchst	1616
+2802	Telegramm / telegramm	1616
+2803	arabisch	1616
+2804	Ingenieur / ingenieur	1615
+2805	zart	1615
+2806	Festung / festung	1611
+2807	Allah	1611
+2808	Infektion / infektion	1611
+2809	Veranstalten / veranstalten	1610
+2810	genetisch	1610
+2811	verdorben	1609
+2812	gestohlen	1609
+2813	Datum / datum	1605
+2814	Marsch / marsch	1604
+2815	Skandal / skandal	1604
+2816	abgefahren	1603
+2817	Manier / manier	1602
+2818	verängstigt	1602
+2819	Anfall / anfall	1601
+2820	Top / top	1599
+2821	Kombination / kombination	1599
+2822	südlich	1598
+2823	Anwenden / anwenden	1598
+2824	Flach / flach	1597
+2825	Pop	1596
+2826	Mittler / mittler	1596
+2827	kostbar	1596
+2828	Adler / adler	1595
+2829	wertlos	1595
+2830	erstechen	1595
+2831	Halloween / halloween	1594
+2832	Willi	1594
+2833	quasi	1593
+2834	historisch	1593
+2835	hinunter	1592
+2836	bangen	1592
+2837	vorüber	1591
+2838	Metall / metall	1589
+2839	bemerkenswert	1589
+2840	hauptsächlich	1587
+2841	Schuppen / schuppen	1587
+2842	Busch / busch	1587
+2843	stolpern	1587
+2844	November / november	1586
+2845	Schlag / schlag	1584
+2846	Reinigen / reinigen	1581
+2847	rasieren	1581
+2848	zischen	1581
+2849	saufen	1580
+2850	Donald	1579
+2851	Abschaum / abschaum	1577
+2852	Häuptling / häuptling	1577
+2853	Hastings	1576
+2854	glänzen	1576
+2855	Süßigkeit / süßigkeit	1575
+2856	Lloyd	1574
+2857	Schrift / schrift	1573
+2858	Einholen / einholen	1573
+2859	andermal	1571
+2860	restlich	1570
+2861	Ernennen / ernennen	1569
+2862	Laptop / laptop	1567
+2863	Reichtum / reichtum	1567
+2864	Hinrichten / hinrichten	1566
+2865	Profil / profil	1565
+2866	auftreiben	1564
+2867	Verfügen / verfügen	1564
+2868	erlösen	1563
+2869	unfassbar	1562
+2870	lila	1560
+2871	weltweit	1560
+2872	fotografieren	1560
+2873	Dezember / dezember	1558
+2874	Transport / transport	1558
+2875	prächtig	1558
+2876	Anhänger / anhänger	1556
+2877	zukommen	1555
+2878	Perlen / perlen	1555
+2879	Kommunikation / kommunikation	1554
+2880	aufrecht	1551
+2881	Pablo	1549
+2882	Muschi / muschi	1548
+2883	Reiben / reiben	1548
+2884	Ersatz / ersatz	1547
+2885	biologisch	1547
+2886	Nest / nest	1546
+2887	Komplize / komplize	1546
+2888	Willy	1544
+2889	schnarchen	1544
+2890	wurzeln	1542
+2891	Produzent / produzent	1542
+2892	fit	1540
+2893	bumsen	1540
+2894	Komplex / komplex	1540
+2895	bedeutend	1538
+2896	Anlage / anlage	1537
+2897	Studium / studium	1536
+2898	Schmelzen / schmelzen	1532
+2899	Bond / bond	1530
+2900	kommunizieren	1530
+2901	stur	1530
+2902	bluffen	1530
+2903	Eli	1529
+2904	sowohl	1529
+2905	rumlaufen	1529
+2906	Geste / geste	1527
+2907	taufen	1527
+2908	arrogant	1526
+2909	Einzelheit / einzelheit	1525
+2910	Beantragen / beantragen	1524
+2911	eingefallen	1523
+2912	rausschmeißen	1523
+2913	Orden / orden	1522
+2914	Reichweite / reichweite	1520
+2915	Statue / statue	1520
+2916	kritisch	1520
+2917	Gabriel	1518
+2918	Satellit / satellit	1518
+2919	Burg / burg	1517
+2920	Tourist / tourist	1517
+2921	Schach / schach	1516
+2922	Kater / kater	1515
+2923	nachfragen	1515
+2924	Bewohner / bewohner	1514
+2925	transportieren	1514
+2926	schmuggeln	1514
+2927	heran	1513
+2928	anhängen	1513
+2929	Konkurrenz / konkurrenz	1512
+2930	Division / division	1511
+2931	herauskommen	1511
+2932	Pastor / pastor	1509
+2933	Kratzer / kratzer	1509
+2934	römisch	1509
+2935	hochgehen	1508
+2936	trommeln	1508
+2937	Draht / draht	1507
+2938	Intelligenz / intelligenz	1506
+2939	Mutti / mutti	1506
+2940	Rucksack / rucksack	1506
+2941	Wal / wal	1506
+2942	Häftling / häftling	1506
+2943	kreativ	1506
+2944	Bude / bude	1504
+2945	prostituieren	1503
+2946	anstarren	1503
+2947	Jacques	1502
+2948	Ausstellen / ausstellen	1501
+2949	himmlisch	1501
+2950	ängstlich	1500
+2951	aufsetzen	1500
+2952	anhaben	1499
+2953	Global / global	1497
+2954	verfügbar	1495
+2955	antreiben	1494
+2956	haften	1493
+2957	Erstatten / erstatten	1493
+2958	Ticket / ticket	1492
+2959	Nagel / nagel	1491
+2960	Satan / satan	1490
+2961	Räuber / räuber	1489
+2962	Fortsetzen / fortsetzen	1489
+2963	intensiv	1487
+2964	Beschleunigen / beschleunigen	1486
+2965	Käufer / käufer	1484
+2966	Abzug / abzug	1483
+2967	Aufführen / aufführen	1483
+2968	Kälte / kälte	1482
+2969	Programmieren / programmieren	1482
+2970	Schweden / schweden	1481
+2971	losen	1481
+2972	März / märz	1480
+2973	Hintergehen / hintergehen	1480
+2974	dar	1479
+2975	Römer / römer	1479
+2976	futtern	1479
+2977	speichern	1478
+2978	Mick	1477
+2979	Kennedy	1477
+2980	Anmelden / anmelden	1477
+2981	Anfangs / anfangs	1476
+2982	verprügeln	1476
+2983	Cola	1475
+2984	Autopsie / autopsie	1475
+2985	Kammer / kammer	1475
+2986	Republik / republik	1474
+2987	u	1474
+2988	Silber / silber	1474
+2989	durchgeknallt	1474
+2990	vorwerfen	1474
+2991	umschlagen	1473
+2992	vornehm	1473
+2993	Hinsicht / hinsicht	1472
+2994	ansetzen	1472
+2995	provozieren	1472
+2996	Marion	1471
+2997	Zeile / zeile	1470
+2998	Boris	1469
+2999	Lesbe / lesbe	1469
+3000	Entziehen / entziehen	1469
+3001	Benennen / benennen	1468
+3002	arbeitslos	1467
+3003	Zitieren / zitieren	1467
+3004	davonkommen	1466
+3005	Prophet / prophet	1465
+3006	Notieren / notieren	1465
+3007	Paaren / paaren	1464
+3008	Errichten / errichten	1464
+3009	Kondom / kondom	1463
+3010	Erwecken / erwecken	1463
+3011	winken	1463
+3012	überbringen	1462
+3013	Verdoppeln / verdoppeln	1462
+3014	Eid / eid	1461
+3015	Kabine / kabine	1461
+3016	Pfad / pfad	1460
+3017	Aktie / aktie	1460
+3018	Mafia / mafia	1459
+3019	rauslassen	1459
+3020	durchschneiden	1459
+3021	weiterleben	1456
+3022	inwiefern	1452
+3023	bocken	1452
+3024	Konflikt / konflikt	1452
+3025	angefasst	1451
+3026	Isolieren / isolieren	1450
+3027	Hugo	1448
+3028	Samurai / samurai	1447
+3029	Frequenz / frequenz	1447
+3030	simpel	1446
+3031	neidisch	1445
+3032	Konferenz / konferenz	1445
+3033	hervorragend	1444
+3034	Bewerben / bewerben	1443
+3035	Fotograf / fotograf	1441
+3036	unterm	1440
+3037	Status / status	1440
+3038	zweifellos	1440
+3039	rückwärts	1439
+3040	abfahren	1439
+3041	Gemeinschaft / gemeinschaft	1438
+3042	Block / block	1438
+3043	Flitterwochen / flitterwochen	1437
+3044	Merlin / merlin	1437
+3045	Autorität / autorität	1435
+3046	Dealer / dealer	1435
+3047	Zutritt / zutritt	1434
+3048	eiskalt	1434
+3049	Verbannen / verbannen	1434
+3050	Banane / banane	1433
+3051	Kommunist / kommunist	1432
+3052	Hinzufügen / hinzufügen	1432
+3053	Vortrag / vortrag	1431
+3054	übermorgen	1430
+3055	basieren	1430
+3056	beklagen	1429
+3057	allmächtig	1429
+3058	Schweiz / schweiz	1428
+3059	abstürzen	1428
+3060	Endlos / endlos	1428
+3061	Jahrzehnt / jahrzehnt	1428
+3062	Auswahl / auswahl	1427
+3063	mitgehen	1427
+3064	vermasseln	1427
+3065	vorstehen	1426
+3066	Verheimlichen / verheimlichen	1426
+3067	Italiener / italiener	1425
+3068	Moor / moor	1423
+3069	quitt	1422
+3070	würdig	1421
+3071	Diagnose / diagnose	1419
+3072	zumachen	1419
+3073	schmeicheln	1419
+3074	entsetzlich	1418
+3075	physisch	1418
+3076	Arnold	1417
+3077	Champion / champion	1417
+3078	einreichen	1417
+3079	Wickeln / wickeln	1416
+3080	Eigenschaft / eigenschaft	1415
+3081	Fee / fee	1414
+3082	Angesicht / angesicht	1413
+3083	zusammenhalten	1413
+3084	schmieden	1413
+3085	Verarbeiten / verarbeiten	1412
+3086	wegtreten	1411
+3087	verständlich	1410
+3088	Niederlage / niederlage	1410
+3089	vorgeben	1410
+3090	Summer / summer	1409
+3091	Würstchen / würstchen	1408
+3092	mittlerweile	1407
+3093	Kolonie / kolonie	1406
+3094	sechst	1405
+3095	Hahn / hahn	1404
+3096	blättern	1404
+3097	Kätzchen / kätzchen	1403
+3098	plagen	1403
+3099	Vermitteln / vermitteln	1402
+3100	Seattle / seattle	1401
+3101	aufwecken	1401
+3102	einbringen	1400
+3103	Anzahl / anzahl	1398
+3104	Standort / standort	1395
+3105	zurücktreten	1395
+3106	Kern / kern	1394
+3107	günstig	1394
+3108	Rico / rico	1393
+3109	Verfehlen / verfehlen	1393
+3110	Erweitern / erweitern	1392
+3111	Einsamkeit / einsamkeit	1391
+3112	Schirmen / schirmen	1391
+3113	beiseite	1390
+3114	bitter	1388
+3115	Spalten / spalten	1388
+3116	Vergiften / vergiften	1387
+3117	Beugen / beugen	1387
+3118	Khan	1386
+3119	schneidern	1385
+3120	mitfahren	1384
+3121	et	1383
+3122	Ernähren / ernähren	1383
+3123	marschieren	1382
+3124	intern	1382
+3125	Beschaffen / beschaffen	1381
+3126	Verheiraten / verheiraten	1381
+3127	Butler / butler	1380
+3128	taugen	1380
+3129	Saison / saison	1379
+3130	Andrea	1379
+3131	minus	1379
+3132	pflichten	1379
+3133	Gewohnheit / gewohnheit	1378
+3134	Kai / kai	1377
+3135	Schurke / schurke	1374
+3136	Drohne / drohne	1374
+3137	mexikanisch	1374
+3138	First / first	1373
+3139	Kaugummi / kaugummi	1373
+3140	Fotzen / fotzen	1373
+3141	schaufeln	1373
+3142	scannen	1372
+3143	Auslassen / auslassen	1372
+3144	Schräg / schräg	1371
+3145	Cathy	1370
+3146	Tomate / tomate	1370
+3147	Pilz / pilz	1370
+3148	Tafel / tafel	1369
+3149	Sandra	1368
+3150	Geschrei / geschrei	1368
+3151	knöpfen	1368
+3152	Betonen / betonen	1368
+3153	Kaninchen / kaninchen	1367
+3154	Orange / orange	1367
+3155	Herrscher / herrscher	1367
+3156	Deaktivieren / deaktivieren	1367
+3157	Berechnen / berechnen	1367
+3158	Tumor / tumor	1366
+3159	herausstellen	1366
+3160	Hongkong / hongkong	1365
+3161	bedürfen	1365
+3162	Benachrichtigen / benachrichtigen	1364
+3163	Nachkommen / nachkommen	1363
+3164	Yorker	1362
+3165	Klub / klub	1362
+3166	Ballon / ballon	1362
+3167	zurückbekommen	1361
+3168	Sanitäter / sanitäter	1360
+3169	Institut / institut	1359
+3170	ähneln	1359
+3171	Kurven / kurven	1358
+3172	Schmetterling / schmetterling	1358
+3173	hold	1358
+3174	zusagen	1357
+3175	gratis	1356
+3176	zufügen	1356
+3177	selbe	1355
+3178	fad	1355
+3179	Aufsuchen / aufsuchen	1354
+3180	lutschen	1353
+3181	ohnehin	1352
+3182	hüllen	1350
+3183	koksen	1349
+3184	abschießen	1349
+3185	UN	1348
+3186	Profit / profit	1348
+3187	Formel / formel	1346
+3188	hetzen	1345
+3189	Torte / torte	1343
+3190	Austausch / austausch	1343
+3191	auspacken	1343
+3192	Veranlassen / veranlassen	1343
+3193	Vertreter / vertreter	1342
+3194	Genick / genick	1340
+3195	Schinken / schinken	1340
+3196	Wien / wien	1340
+3197	Junkie / junkie	1340
+3198	einhalten	1339
+3199	derzeit	1338
+3200	Meiden / meiden	1336
+3201	Wärter / wärter	1335
+3202	Irak / irak	1334
+3203	wildern	1334
+3204	Beitrag / beitrag	1333
+3205	katholisch	1333
+3206	Januar / januar	1332
+3207	Kranken / kranken	1332
+3208	Eifersucht / eifersucht	1332
+3209	Beraten / beraten	1332
+3210	hüpfen	1331
+3211	vortäuschen	1331
+3212	Brite / brite	1330
+3213	mitbekommen	1329
+3214	Erlangen / erlangen	1329
+3215	Dallas / dallas	1328
+3216	Göttin / göttin	1328
+3217	dampfen	1328
+3218	Tuch / tuch	1328
+3219	Geschlecht / geschlecht	1327
+3220	wimmern	1327
+3221	talentiert	1327
+3222	streiken	1327
+3223	Allianz / allianz	1324
+3224	ausnehmen	1324
+3225	Henker / henker	1323
+3226	Wange / wange	1323
+3227	Schmidt	1322
+3228	Zerreißen / zerreißen	1322
+3229	ergehen	1322
+3230	Sun	1321
+3231	Israel / israel	1321
+3232	Pedro	1320
+3233	schmerzhaft	1320
+3234	Werwolf / werwolf	1319
+3235	Resultat / resultat	1318
+3236	heimkommen	1318
+3237	Adams / adams	1316
+3238	Gans / gans	1316
+3239	Abkommen / abkommen	1316
+3240	Flüchtling / flüchtling	1315
+3241	Frost / frost	1314
+3242	Hawaii / hawaii	1314
+3243	spontan	1314
+3244	Claude	1308
+3245	abscheulich	1307
+3246	auffliegen	1306
+3247	abhängig	1305
+3248	Disziplin / disziplin	1304
+3249	erzogen	1304
+3250	Harvard / harvard	1303
+3251	chemisch	1303
+3252	Charme / charme	1302
+3253	Dulden / dulden	1302
+3254	Edgar	1301
+3255	überdenken	1301
+3256	vollbringen	1301
+3257	Depression / depression	1301
+3258	Maurice	1299
+3259	zusammenbrechen	1299
+3260	fleißig	1297
+3261	Kamin / kamin	1296
+3262	Fischer / fischer	1296
+3263	Inhalt / inhalt	1296
+3264	Fell / fell	1295
+3265	Zorro	1294
+3266	reichlich	1294
+3267	Mode / mode	1293
+3268	Film / film	1293
+3269	Speck / speck	1292
+3270	Geschwister / geschwister	1292
+3271	wegfahren	1292
+3272	ansagen	1291
+3273	Saal / saal	1289
+3274	Wirtschaft / wirtschaft	1289
+3275	mehrmals	1288
+3276	Bischof / bischof	1287
+3277	ausweisen	1287
+3278	Seifen / seifen	1286
+3279	Anwesen / anwesen	1286
+3280	Verständigen / verständigen	1286
+3281	liebevoll	1286
+3282	Gefecht / gefecht	1285
+3283	Level / level	1283
+3284	Australien / australien	1283
+3285	schnallen	1283
+3286	Po / po	1281
+3287	Theo	1281
+3288	Gasse / gasse	1281
+3289	Senken / senken	1281
+3290	Eindringling / eindringling	1280
+3291	psychologisch	1280
+3292	killen	1278
+3293	EM	1277
+3294	Dosis / dosis	1277
+3295	süchtig	1277
+3296	lesbisch	1277
+3297	ducken	1277
+3298	somit	1276
+3299	schriftlich	1276
+3300	jucken	1275
+3301	elektronisch	1275
+3302	zueinander	1274
+3303	Melanie	1274
+3304	weitergeben	1274
+3305	einschließlich	1273
+3306	Finsternis / finsternis	1273
+3307	Sehnsucht / sehnsucht	1273
+3308	erraten	1271
+3309	Fahne / fahne	1271
+3310	Hit / hit	1271
+3311	umkreisen	1271
+3312	abknallen	1271
+3313	Transporter / transporter	1270
+3314	Stützen / stützen	1269
+3315	Anerkennen / anerkennen	1269
+3316	bechern	1268
+3317	sterblich	1268
+3318	Insekt / insekt	1266
+3319	hinauf	1265
+3320	Autogramm / autogramm	1265
+3321	giftig	1265
+3322	armselig	1265
+3323	Tokio / tokio	1264
+3324	anstehen	1264
+3325	Antonio	1262
+3326	zollen	1262
+3327	cm	1261
+3328	Marc	1261
+3329	angehörig	1261
+3330	Klammern / klammern	1260
+3331	Aufenthalt / aufenthalt	1259
+3332	stricken	1259
+3333	beitreten	1258
+3334	Truthahn / truthahn	1257
+3335	loyal	1257
+3336	Erpressen / erpressen	1256
+3337	Casino / casino	1256
+3338	Therapeut / therapeut	1256
+3339	Anordnen / anordnen	1255
+3340	Lars	1254
+3341	Honig / honig	1254
+3342	trocknen	1254
+3343	Belohnen / belohnen	1253
+3344	Knöchel / knöchel	1252
+3345	Reduzieren / reduzieren	1251
+3346	Doris	1250
+3347	Februar / februar	1250
+3348	Rippen / rippen	1250
+3349	Demütigen / demütigen	1249
+3350	Apollo	1248
+3351	Erforschen / erforschen	1248
+3352	Wandeln / wandeln	1248
+3353	Flüssigkeit / flüssigkeit	1247
+3354	Fälschung / fälschung	1246
+3355	Marge / marge	1245
+3356	Pfote / pfote	1244
+3357	Dimension / dimension	1244
+3358	Knoten / knoten	1243
+3359	kauen	1243
+3360	herumlaufen	1242
+3361	Gespenst / gespenst	1242
+3362	Ausfüllen / ausfüllen	1242
+3363	Psychopath / psychopath	1241
+3364	stundenlang	1240
+3365	Helikopter / helikopter	1239
+3366	herbringen	1239
+3367	Bräutigam / bräutigam	1238
+3368	insgesamt	1236
+3369	loslegen	1234
+3370	Kritik / kritik	1234
+3371	Cäsar	1233
+3372	örtlich	1233
+3373	Ivan	1231
+3374	Nachtisch / nachtisch	1231
+3375	Bereithalten / bereithalten	1231
+3376	Abraham	1231
+3377	überaus	1229
+3378	buchstäblich	1228
+3379	Sylvia	1228
+3380	durchstehen	1227
+3381	Klonen / klonen	1226
+3382	Afghanistan / afghanistan	1225
+3383	Schwager / schwager	1224
+3384	Region / region	1224
+3385	zuverlässig	1224
+3386	rammen	1224
+3387	Föderation / föderation	1223
+3388	Ägypten / ägypten	1223
+3389	Jet / jet	1223
+3390	Verspäten / verspäten	1223
+3391	Schwellen / schwellen	1223
+3392	Ermutigen / ermutigen	1223
+3393	erschienen	1222
+3394	Funktion / funktion	1222
+3395	tätig	1222
+3396	Nobel / nobel	1222
+3397	bestimmt	1220
+3398	Äußern / äußern	1220
+3399	wiederherstellen	1220
+3400	hervor	1219
+3401	Welpe / welpe	1219
+3402	Päckchen / päckchen	1218
+3403	Schüssel / schüssel	1218
+3404	unterbringen	1218
+3405	murmeln	1218
+3406	Händler / händler	1217
+3407	theoretisch	1215
+3408	Gebühren / gebühren	1215
+3409	Liter / liter	1214
+3410	Installieren / installieren	1214
+3411	beneiden	1213
+3412	Spitz / spitz	1213
+3413	Samuel	1212
+3414	lauern	1212
+3415	Gewerkschaft / gewerkschaft	1211
+3416	scheußlich	1211
+3417	wütend	1211
+3418	Tresor / tresor	1210
+3419	Salon / salon	1210
+3420	Knabe / knabe	1210
+3421	Revolver / revolver	1208
+3422	Regal / regal	1208
+3423	Shakespeare	1207
+3424	Schottland / schottland	1207
+3425	erbarmen	1207
+3426	Entführer / entführer	1206
+3427	überein	1205
+3428	kassieren	1205
+3429	Hindernis / hindernis	1203
+3430	Produktion / produktion	1201
+3431	füreinander	1201
+3432	schwindeln	1201
+3433	Aufteilen / aufteilen	1201
+3434	psychisch	1201
+3435	Beamten / beamten	1200
+3436	bereden	1199
+3437	Claudia	1199
+3438	würgen	1199
+3439	verfallen	1198
+3440	Kampagne / kampagne	1197
+3441	Massiv / massiv	1197
+3442	Anstrengen / anstrengen	1196
+3443	Einlegen / einlegen	1195
+3444	Schnecke / schnecke	1195
+3445	ausstehen	1194
+3446	Garde / garde	1192
+3447	Dankbarkeit / dankbarkeit	1191
+3448	Abheben / abheben	1191
+3449	klirren	1190
+3450	kappen	1190
+3451	Gebet / gebet	1189
+3452	Pommes / pommes	1188
+3453	östlich	1188
+3454	inklusive	1187
+3455	Dolch / dolch	1187
+3456	vergangen	1186
+3457	Finale / finale	1185
+3458	Schwangerschaft / schwangerschaft	1185
+3459	Stange / stange	1185
+3460	Adeln / adeln	1185
+3461	Astronaut / astronaut	1184
+3462	durchgedreht	1183
+3463	royal	1183
+3464	erschlagen	1183
+3465	vorläufig	1183
+3466	Axt / axt	1182
+3467	Kneipe / kneipe	1182
+3468	Kansas / kansas	1181
+3469	Marianne	1180
+3470	Ressource / ressource	1180
+3471	Logik / logik	1178
+3472	Konzept / konzept	1178
+3473	klappern	1178
+3474	Kassette / kassette	1177
+3475	aufeinander	1173
+3476	Schonen / schonen	1173
+3477	kopieren	1172
+3478	Saul	1171
+3479	Andenken / andenken	1171
+3480	sogenannt	1171
+3481	definieren	1171
+3482	Fluten / fluten	1170
+3483	finster	1170
+3484	Abhören / abhören	1169
+3485	jedermann	1167
+3486	frustrieren	1167
+3487	einjagen	1167
+3488	erstklassig	1167
+3489	Ego / ego	1166
+3490	Ausbruch / ausbruch	1166
+3491	auswendig	1165
+3492	Einschüchtern / einschüchtern	1165
+3493	sofortig	1165
+3494	Pfannkuchen / pfannkuchen	1164
+3495	Devon / devon	1163
+3496	Band / band	1163
+3497	durchbrechen	1163
+3498	Waise / waise	1163
+3499	Heidi	1162
+3500	sorgfältig	1162
+3501	Erschüttern / erschüttern	1162
+3502	Säubern / säubern	1162
+3503	Ehrlichkeit / ehrlichkeit	1161
+3504	hinbringen	1161
+3505	rückgängig	1160
+3506	Vergrößern / vergrößern	1158
+3507	traditionell	1158
+3508	hegen	1158
+3509	Auffinden / auffinden	1157
+3510	beinhalten	1157
+3511	durchdrehen	1157
+3512	profitieren	1156
+3513	rechtmäßig	1156
+3514	pusten	1155
+3515	Rekord / rekord	1154
+3516	erwachen	1154
+3517	Ordnen / ordnen	1154
+3518	rasch	1153
+3519	Cocktail / cocktail	1153
+3520	Abstimmen / abstimmen	1153
+3521	Herkunft / herkunft	1152
+3522	Annahme / annahme	1152
+3523	Gestank / gestank	1152
+3524	Vertrag / vertrag	1152
+3525	gläubig	1152
+3526	Einwohner / einwohner	1150
+3527	Gießen / gießen	1150
+3528	tagsüber	1149
+3529	Jeans / jeans	1149
+3530	Formular / formular	1149
+3531	Ausschau / ausschau	1148
+3532	grollen	1148
+3533	Heinrich	1147
+3534	abgehen	1147
+3535	Schnüffeln / schnüffeln	1147
+3536	Abwesenheit / abwesenheit	1146
+3537	Exemplar / exemplar	1146
+3538	recherchieren	1146
+3539	Heiligkeit / heiligkeit	1145
+3540	nachgehen	1145
+3541	Back / back	1144
+3542	anschreien	1144
+3543	Demokratie / demokratie	1143
+3544	stellvertretend	1143
+3545	Ausländer / ausländer	1142
+3546	Zurückzahlen / zurückzahlen	1142
+3547	Überqueren / überqueren	1141
+3548	geduldig	1140
+3549	Halluzination / halluzination	1140
+3550	wiehern	1140
+3551	Strass / strass	1138
+3552	Police / police	1137
+3553	schlicht	1136
+3554	IRA	1135
+3555	Marilyn	1134
+3556	Unterkunft / unterkunft	1134
+3557	Garderobe / garderobe	1133
+3558	Erlebnis / erlebnis	1133
+3559	voneinander	1132
+3560	Wirt / wirt	1132
+3561	Kasten / kasten	1132
+3562	kindisch	1132
+3563	übertreffen	1132
+3564	demnächst	1131
+3565	angucken	1131
+3566	geboten	1130
+3567	Spike / spike	1130
+3568	lausig	1130
+3569	allmählich	1129
+3570	benommen	1129
+3571	adieu	1129
+3572	Wiedergutmachen / wiedergutmachen	1129
+3573	Vermieten / vermieten	1129
+3574	preisen	1129
+3575	irisch	1129
+3576	Sherry / sherry	1128
+3577	Flittchen / flittchen	1128
+3578	Einleiten / einleiten	1128
+3579	beruhen	1127
+3580	Durchbruch / durchbruch	1126
+3581	gebacken	1126
+3582	Anweisen / anweisen	1125
+3583	nervig	1125
+3584	Sophia	1124
+3585	Chor / chor	1123
+3586	Sackgasse / sackgasse	1123
+3587	Album / album	1122
+3588	diskret	1121
+3589	streicheln	1121
+3590	Höhepunkt / höhepunkt	1120
+3591	Vergewaltigen / vergewaltigen	1120
+3592	einsehen	1120
+3593	Soße / soße	1119
+3594	Hamburger / hamburger	1118
+3595	Fähnrich / fähnrich	1117
+3596	Stapeln / stapeln	1117
+3597	Dynamit / dynamit	1116
+3598	Bruch / bruch	1116
+3599	Verschreiben / verschreiben	1116
+3600	uralt	1116
+3601	Elisabeth	1115
+3602	Perücke / perücke	1115
+3603	drunter	1114
+3604	Vagina / vagina	1114
+3605	kneifen	1114
+3606	gefoltert	1113
+3607	Investition / investition	1113
+3608	Beschlagnahmen / beschlagnahmen	1113
+3609	Festlegen / festlegen	1113
+3610	sentimental	1112
+3611	krähen	1112
+3612	staatlich	1112
+3613	Suite / suite	1111
+3614	Ludwig	1110
+3615	wurmen	1109
+3616	voreilig	1108
+3617	grinsen	1107
+3618	würfeln	1107
+3619	Gunst / gunst	1107
+3620	Galerie / galerie	1106
+3621	Website / website	1106
+3622	hinsehen	1106
+3623	Privileg / privileg	1106
+3624	visieren	1105
+3625	leidenschaftlich	1104
+3626	Maximal / maximal	1104
+3627	beuteln	1103
+3628	Veranda / veranda	1102
+3629	Sven	1101
+3630	infrage	1101
+3631	Lizenz / lizenz	1101
+3632	dastehen	1100
+3633	Sekt / sekt	1100
+3634	davonlaufen	1100
+3635	bestreiten	1099
+3636	umkommen	1098
+3637	glücklicherweise	1097
+3638	Verführen / verführen	1097
+3639	Attentat / attentat	1097
+3640	zuschauen	1097
+3641	überwältigen	1097
+3642	Enthüllen / enthüllen	1097
+3643	Ratschlag / ratschlag	1096
+3644	Offenbaren / offenbaren	1095
+3645	anvertrauen	1094
+3646	Tönen / tönen	1094
+3647	Regie / regie	1093
+3648	Anspannen / anspannen	1093
+3649	heikel	1093
+3650	primitiv	1093
+3651	allergisch	1092
+3652	Olive / olive	1092
+3653	Anführen / anführen	1092
+3654	Schweizer / schweizer	1091
+3655	Mexikaner / mexikaner	1091
+3656	Abweisen / abweisen	1091
+3657	exzellent	1091
+3658	Radar / radar	1090
+3659	Pension / pension	1089
+3660	Quittung / quittung	1088
+3661	Substanz / substanz	1088
+3662	Maler / maler	1087
+3663	Boxer / boxer	1087
+3664	heiter	1087
+3665	Detroit / detroit	1086
+3666	Arizona / arizona	1086
+3667	zerrissen	1085
+3668	Karton / karton	1085
+3669	Billigen / billigen	1084
+3670	verreisen	1084
+3671	Auszeit / auszeit	1083
+3672	Erkenntnis / erkenntnis	1082
+3673	keineswegs	1081
+3674	ertrunken	1081
+3675	Treffpunkt / treffpunkt	1081
+3676	Mathe	1080
+3677	Konzentration / konzentration	1080
+3678	vormachen	1080
+3679	AT	1079
+3680	Gerinnen / gerinnen	1079
+3681	beabsichtigen	1079
+3682	Sultan / sultan	1078
+3683	Roland	1077
+3684	Farmer / farmer	1077
+3685	wegschicken	1077
+3686	Lücke / lücke	1076
+3687	Ameise / ameise	1075
+3688	Nickerchen	1074
+3689	Buben / buben	1074
+3690	Dom / dom	1073
+3691	überflüssig	1073
+3692	hierbei	1072
+3693	Anfänger / anfänger	1071
+3694	Rhythmus / rhythmus	1071
+3695	Stipendium / stipendium	1071
+3696	Struktur / struktur	1071
+3697	siegeln	1070
+3698	Käfer / käfer	1070
+3699	Wurst / wurst	1070
+3700	Ähnlichkeit / ähnlichkeit	1070
+3701	Birne / birne	1070
+3702	steif	1069
+3703	befassen	1068
+3704	rummachen	1068
+3705	Aufzeichnen / aufzeichnen	1067
+3706	Venedig / venedig	1066
+3707	Georg	1066
+3708	Verzweifeln / verzweifeln	1066
+3709	kg	1065
+3710	schütten	1065
+3711	hiervon	1064
+3712	Vulkan / vulkan	1064
+3713	Lähmen / lähmen	1064
+3714	gleichfalls	1062
+3715	Trauma / trauma	1062
+3716	Prügel / prügel	1061
+3717	Spezialist / spezialist	1061
+3718	Angreifer / angreifer	1060
+3719	überweisen	1060
+3720	Oskar	1059
+3721	Senat / senat	1059
+3722	Ami	1059
+3723	Archiv / archiv	1057
+3724	Ader / ader	1057
+3725	vorerst	1056
+3726	Liga / liga	1056
+3727	zunehmen	1055
+3728	Shirley	1054
+3729	Generator / generator	1054
+3730	erwerben	1054
+3731	Moses	1053
+3732	Patrouille / patrouille	1053
+3733	Akademie / akademie	1052
+3734	Branche / branche	1052
+3735	Basketball / basketball	1050
+3736	staunen	1050
+3737	Geschöpf / geschöpf	1050
+3738	Ausgraben / ausgraben	1049
+3739	Aufdecken / aufdecken	1049
+3740	minderjährig	1049
+3741	Barkeeper / barkeeper	1048
+3742	Fritz	1048
+3743	Wallen / wallen	1047
+3744	Umgang / umgang	1047
+3745	Medaille / medaille	1047
+3746	brennend	1047
+3747	repräsentieren	1045
+3748	intim	1045
+3749	spionieren	1045
+3750	gutmachen	1044
+3751	Erkundigen / erkundigen	1044
+3752	Bass / bass	1043
+3753	lahm	1043
+3754	Wanze / wanze	1043
+3755	Dessert / dessert	1042
+3756	Pony / pony	1042
+3757	Matratze / matratze	1042
+3758	Tugend / tugend	1042
+3759	freigeben	1042
+3760	Kompanie / kompanie	1041
+3761	Einbrecher / einbrecher	1040
+3762	stehenbleiben	1040
+3763	Reagan	1040
+3764	Robinson	1040
+3765	Wrack / wrack	1040
+3766	Verkäufer / verkäufer	1038
+3767	realistisch	1038
+3768	Impuls / impuls	1038
+3769	vorziehen	1038
+3770	Bohren / bohren	1037
+3771	verschließen	1037
+3772	Invasion / invasion	1036
+3773	Herbert	1036
+3774	Spezialität / spezialität	1036
+3775	spirituell	1035
+3776	Rio / rio	1034
+3777	Ermittler / ermittler	1034
+3778	Isaac	1033
+3779	gierig	1033
+3780	spendieren	1033
+3781	qualifizieren	1032
+3782	hinkommen	1032
+3783	zuliebe	1031
+3784	gipfeln	1031
+3785	Tinte / tinte	1030
+3786	ausweichen	1030
+3787	nachgeben	1030
+3788	bösartig	1030
+3789	involvieren	1029
+3790	Kristall / kristall	1029
+3791	Effektiv / effektiv	1029
+3792	News / news	1028
+3793	Aspirin	1028
+3794	schuften	1028
+3795	Andre / andre	1027
+3796	Fördern / fördern	1027
+3797	Falke / falke	1026
+3798	waten	1025
+3799	Architekt / architekt	1025
+3800	beitragen	1025
+3801	Joy	1024
+3802	WHO	1024
+3803	Araber / araber	1024
+3804	Debatte / debatte	1024
+3805	Streben / streben	1024
+3806	blühen	1024
+3807	grässlich	1024
+3808	homosexuell	1024
+3809	Philadelphia / philadelphia	1022
+3810	Abgrund / abgrund	1022
+3811	Kalender / kalender	1021
+3812	Ärmel / ärmel	1021
+3813	Anliegen / anliegen	1021
+3814	Beschränken / beschränken	1020
+3815	töricht	1019
+3816	Friseur / friseur	1018
+3817	Effekt / effekt	1018
+3818	korrupt	1018
+3819	hinüber	1016
+3820	Zauberei / zauberei	1016
+3821	Kröte / kröte	1016
+3822	hocken	1016
+3823	Techniker / techniker	1015
+3824	Budget / budget	1015
+3825	lästig	1015
+3826	Delta / delta	1014
+3827	Diät / diät	1013
+3828	Ministerium / ministerium	1013
+3829	Einführen / einführen	1013
+3830	vorbeischauen	1012
+3831	Defekt / defekt	1012
+3832	Komitee / komitee	1011
+3833	Geier / geier	1009
+3834	Philosophie / philosophie	1009
+3835	fällig	1008
+3836	Scharfschütze / scharfschütze	1008
+3837	versäumen	1008
+3838	einheimisch	1007
+3839	wiedererkennen	1006
+3840	Aufladen / aufladen	1005
+3841	amüsant	1004
+3842	beistehen	1004
+3843	Parade / parade	1003
+3844	Ausüben / ausüben	1003
+3845	Altar / altar	1002
+3846	Alkoholiker / alkoholiker	1002
+3847	präzis	1002
+3848	kurieren	1002
+3849	kritisieren	1002
+3850	herausfordern	1002
+3851	Evakuieren / evakuieren	1000
+3852	Nachfolger / nachfolger	1000
+3853	Chauffeur / chauffeur	1000
+3854	Absatz / absatz	1000
+3855	Ironie / ironie	999
+3856	anderthalb	999
+3857	ihretwegen	998
+3858	Limonade / limonade	998
+3859	einstecken	998
+3860	Tequila / tequila	997
+3861	gemäß	997
+3862	DNS	996
+3863	ausfindig	996
+3864	Fledermaus / fledermaus	996
+3865	christlich	996
+3866	Motto / motto	995
+3867	Roh / roh	995
+3868	schwedisch	995
+3869	BH	994
+3870	misstrauisch	994
+3871	fortfahren	994
+3872	Vorsehen / vorsehen	994
+3873	klarmachen	994
+3874	Kapelle / kapelle	993
+3875	Geigen / geigen	993
+3876	bedauerlich	993
+3877	gebetet	992
+3878	Kinn / kinn	992
+3879	widerfahren	992
+3880	Chemikalie / chemikalie	991
+3881	Befriedigen / befriedigen	991
+3882	anfahren	990
+3883	schnattern	990
+3884	Verschlüsseln / verschlüsseln	990
+3885	Kuba / kuba	989
+3886	Bert	989
+3887	Ferse / ferse	989
+3888	Bund / bund	989
+3889	Klippe / klippe	989
+3890	vollenden	989
+3891	Comic / comic	988
+3892	dauerhaft	988
+3893	zäh	987
+3894	Luxus / luxus	986
+3895	vorsprechen	986
+3896	Schwung / schwung	985
+3897	Carlo	985
+3898	Jeep / jeep	985
+3899	einfangen	985
+3900	Grippe / grippe	984
+3901	Bonbon / bonbon	984
+3902	Kit / kit	983
+3903	Uhrzeit / uhrzeit	983
+3904	zurückschicken	982
+3905	ausrasten	981
+3906	Julius	980
+3907	Mythos / mythos	980
+3908	gigantisch	980
+3909	schimpfen	979
+3910	identisch	978
+3911	absuchen	978
+3912	Verachten / verachten	978
+3913	konkret	978
+3914	Drache / drache	977
+3915	Perspektive / perspektive	977
+3916	entscheidend	977
+3917	Plündern / plündern	977
+3918	schimmern	976
+3919	Frankenstein	975
+3920	Josef	974
+3921	unverzüglich	973
+3922	Bösewicht / bösewicht	973
+3923	Tablett / tablett	973
+3924	Durchsetzen / durchsetzen	973
+3925	Christina	972
+3926	Distanz / distanz	972
+3927	Ball / ball	972
+3928	indisch	972
+3929	Grieche / grieche	971
+3930	letztens	970
+3931	umhauen	970
+3932	Rendezvous / rendezvous	969
+3933	anstoßen	969
+3934	peitschen	969
+3935	Literatur / literatur	968
+3936	Falten / falten	968
+3937	Quer / quer	967
+3938	europäisch	967
+3939	Abwenden / abwenden	967
+3940	Zuhälter / zuhälter	966
+3941	zutiefst	966
+3942	wimmeln	965
+3943	hinreißen	964
+3944	Wurf / wurf	963
+3945	Inspiration / inspiration	963
+3946	Ohio / ohio	963
+3947	Gewahrsam / gewahrsam	962
+3948	einatmen	962
+3949	sinnvoll	962
+3950	Parfüm / parfüm	961
+3951	Einfrieren / einfrieren	961
+3952	ausländisch	961
+3953	hauchen	960
+3954	unbewaffnet	960
+3955	teuflisch	960
+3956	Taktik / taktik	959
+3957	Müller / müller	958
+3958	Routine / routine	958
+3959	Zerren / zerren	957
+3960	Irland / irland	955
+3961	fortgehen	955
+3962	schneien	955
+3963	Rudel / rudel	953
+3964	Amateur / amateur	953
+3965	Zitrone / zitrone	952
+3966	Anstecken / anstecken	952
+3967	Vati / vati	951
+3968	Blüte / blüte	951
+3969	Sprecher / sprecher	950
+3970	Chemie / chemie	950
+3971	verbrauchen	949
+3972	geradezu	948
+3973	Investor / investor	948
+3974	dahinten	947
+3975	Abel	947
+3976	Ausgabe / ausgabe	947
+3977	Gorilla / gorilla	947
+3978	Matrose / matrose	947
+3979	Gramm / gramm	946
+3980	Laken / laken	946
+3981	Buddha / buddha	946
+3982	sofern	945
+3983	Lebewesen / lebewesen	944
+3984	Lösegeld / lösegeld	944
+3985	Pub / pub	944
+3986	Kapseln / kapseln	943
+3987	Millionär / millionär	943
+3988	Kuppeln / kuppeln	942
+3989	Jakob	942
+3990	Einstein	942
+3991	Provinz / provinz	942
+3992	hinzu	941
+3993	wegbringen	941
+3994	silbern	941
+3995	ehrenwert	941
+3996	Piepsen / piepsen	940
+3997	Trauzeuge / trauzeuge	940
+3998	Speisen / speisen	940
+3999	Digital / digital	940
+4000	Babylon / babylon	939
+4001	Brasilien / brasilien	939
+4002	bitteschön	939
+4003	Alters / alters	939
+4004	türkisch	939
+4005	Quarantäne / quarantäne	938
+4006	Gestapo	937
+4007	kurzfristig	937
+4008	Überholen / überholen	937
+4009	Halleluja	936
+4010	Konfrontieren / konfrontieren	936
+4011	Abliefern / abliefern	935
+4012	Sänger / sänger	934
+4013	Elias	934
+4014	Rathaus / rathaus	934
+4015	Semester / semester	934
+4016	sonderbar	934
+4017	rasten	934
+4018	Edith	933
+4019	Wanne / wanne	933
+4020	eingebildet	933
+4021	verrecken	932
+4022	fachen	931
+4023	jämmerlich	931
+4024	Kragen / kragen	930
+4025	Mercedes	930
+4026	mitkriegen	930
+4027	satteln	928
+4028	Schlamm / schlamm	927
+4029	Made / made	927
+4030	kitzeln	927
+4031	Klassiker / klassiker	926
+4032	Mechaniker / mechaniker	926
+4033	Wurm / wurm	926
+4034	wirbeln	926
+4035	Begräbnis / begräbnis	925
+4036	meinerseits	925
+4037	Center / center	925
+4038	Aufwärmen / aufwärmen	925
+4039	aufschlitzen	924
+4040	zugleich	923
+4041	Schöpfer / schöpfer	923
+4042	Wecker / wecker	922
+4043	Grimm	922
+4044	Hypothek / hypothek	922
+4045	Lobby / lobby	921
+4046	losfahren	921
+4047	aufreißen	921
+4048	Orgasmus / orgasmus	920
+4049	wackeln	920
+4050	übernatürlich	920
+4051	Campus / campus	919
+4052	Hospital / hospital	919
+4053	Aufsicht / aufsicht	918
+4054	Hündchen / hündchen	918
+4055	Erziehen / erziehen	918
+4056	Renovieren / renovieren	918
+4057	Sünder / sünder	916
+4058	erbitten	916
+4059	Massage / massage	915
+4060	eisern	915
+4061	wodurch	914
+4062	umher	914
+4063	Portal / portal	914
+4064	auskommen	914
+4065	Armut / armut	913
+4066	Einwand / einwand	913
+4067	dreifach	912
+4068	Krüppel / krüppel	911
+4069	Verstärken / verstärken	911
+4070	Bannen / bannen	911
+4071	eintragen	911
+4072	Hummer / hummer	910
+4073	stieren	910
+4074	zurückgebracht	909
+4075	hysterisch	909
+4076	chi	908
+4077	Blondine / blondine	908
+4078	Einweihen / einweihen	908
+4079	furzen	908
+4080	zudem	907
+4081	Sturz / sturz	907
+4082	untertauchen	907
+4083	Bunt / bunt	907
+4084	Tänzer / tänzer	906
+4085	lauschen	906
+4086	Verschicken / verschicken	905
+4087	Sprichwort / sprichwort	904
+4088	hierfür	904
+4089	immerzu	904
+4090	Schweißen / schweißen	904
+4091	Erzielen / erzielen	904
+4092	Schnurrbart / schnurrbart	903
+4093	Brötchen / brötchen	903
+4094	Dekan / dekan	903
+4095	Griechenland / griechenland	903
+4096	Portion / portion	903
+4097	ankern	902
+4098	Massen / massen	902
+4099	Abfall / abfall	902
+4100	Ankündigen / ankündigen	902
+4101	taktisch	902
+4102	Flüssig / flüssig	902
+4103	weiterhelfen	901
+4104	einreden	901
+4105	Korea / korea	900
+4106	Wildnis / wildnis	900
+4107	Bonus / bonus	900
+4108	Schlamassel / schlamassel	899
+4109	miauen	899
+4110	Mittags / mittags	898
+4111	außerordentlich	898
+4112	Schlägerei / schlägerei	897
+4113	Heer / heer	896
+4114	zurückbleiben	895
+4115	Tennis / tennis	894
+4116	seither	894
+4117	reimen	893
+4118	Eminenz / eminenz	891
+4119	München / münchen	891
+4120	missverstehen	891
+4121	Bestechen / bestechen	890
+4122	steigern	890
+4123	Geschirr / geschirr	889
+4124	Spanier / spanier	889
+4125	übermitteln	889
+4126	Bon / bon	888
+4127	Auszahlen / auszahlen	887
+4128	Gewebe / gewebe	885
+4129	Barbie	885
+4130	horchen	885
+4131	vorhanden	885
+4132	kaltblütig	885
+4133	Abschlachten / abschlachten	885
+4134	Poker / poker	884
+4135	Mühle / mühle	884
+4136	Höschen / höschen	883
+4137	Sonja	883
+4138	unzählig	883
+4139	Anbetracht / anbetracht	882
+4140	Hamburg / hamburg	881
+4141	farbig	881
+4142	Insasse / insasse	880
+4143	Heften / heften	880
+4144	Limo / limo	879
+4145	niederschlagen	879
+4146	brummen	879
+4147	Ausbreiten / ausbreiten	879
+4148	turteln	878
+4149	Beheben / beheben	878
+4150	vorführen	878
+4151	Pan	877
+4152	Weiden / weiden	876
+4153	Hecken / hecken	876
+4154	Auferstehen / auferstehen	875
+4155	hinterhältig	875
+4156	Menschlichkeit / menschlichkeit	874
+4157	piken	874
+4158	Immobilie / immobilie	874
+4159	erforderlich	874
+4160	Initiative / initiative	873
+4161	Anfordern / anfordern	873
+4162	pflücken	873
+4163	pulvern	872
+4164	Macht / macht	872
+4165	Verabreichen / verabreichen	872
+4166	protestieren	872
+4167	Nachmittags / nachmittags	871
+4168	Lebewohl / lebewohl	871
+4169	Züchten / züchten	871
+4170	Einschätzen / einschätzen	871
+4171	Wahrnehmen / wahrnehmen	871
+4172	Vorwand / vorwand	870
+4173	durstig	870
+4174	Mitteln / mitteln	870
+4175	aufkreuzen	870
+4176	Relativ / relativ	869
+4177	Massaker / massaker	869
+4178	boomen	869
+4179	Damm / damm	869
+4180	imitieren	868
+4181	keinesfalls	867
+4182	bislang	867
+4183	Retter / retter	867
+4184	Nil / nil	867
+4185	Verwöhnen / verwöhnen	866
+4186	wegziehen	866
+4187	Sonde / sonde	865
+4188	polnisch	865
+4189	Pullover / pullover	864
+4190	spitzeln	864
+4191	blamieren	864
+4192	Parasit / parasit	864
+4193	Duell / duell	863
+4194	munter	863
+4195	fix	863
+4196	Realisieren / realisieren	863
+4197	schäbig	863
+4198	Würdigen / würdigen	862
+4199	Torpedo / torpedo	862
+4200	Mobil / mobil	862
+4201	Kanzler / kanzler	860
+4202	sahnen	860
+4203	radikal	860
+4204	Schlitten / schlitten	859
+4205	vorgestern	858
+4206	Neger / neger	858
+4207	Muschel / muschel	858
+4208	Sitte / sitte	858
+4209	mindeste	857
+4210	Egon	857
+4211	Zutat / zutat	857
+4212	rothaarig	857
+4213	Verlängern / verlängern	857
+4214	kaiserlich	857
+4215	Kränken / kränken	857
+4216	Zucken / zucken	857
+4217	Vitamin / vitamin	856
+4218	dumpf	856
+4219	Wahrscheinlichkeit / wahrscheinlichkeit	855
+4220	worin	855
+4221	Stadion / stadion	855
+4222	Komödie / komödie	855
+4223	Serum / serum	855
+4224	Schleudern / schleudern	855
+4225	unwohl	854
+4226	Materie / materie	854
+4227	mithalten	854
+4228	Eignen / eignen	854
+4229	Trophäe / trophäe	853
+4230	geerbt	852
+4231	Glanz / glanz	852
+4232	Fähre / fähre	852
+4233	Aufsatz / aufsatz	852
+4234	höllisch	852
+4235	jährlich	852
+4236	toben	852
+4237	Holland / holland	851
+4238	Eigentümer / eigentümer	851
+4239	Entschärfen / entschärfen	851
+4240	betrinken	850
+4241	Imperium / imperium	849
+4242	Anomalie / anomalie	849
+4243	hämmern	849
+4244	Tobias	847
+4245	Anstalt / anstalt	847
+4246	Strang / strang	847
+4247	Facebook	846
+4248	Ursprung / ursprung	846
+4249	innerlich	845
+4250	Madrid / madrid	845
+4251	Abgeordneter / abgeordneter	845
+4252	übergehen	845
+4253	niesen	845
+4254	Auktion / auktion	844
+4255	Partie / partie	844
+4256	bevorstehen	844
+4257	neutral	844
+4258	Christi / christi	843
+4259	Niveau / niveau	843
+4260	Friede / friede	843
+4261	Mathematik / mathematik	843
+4262	aufschneiden	843
+4263	Verdrängen / verdrängen	843
+4264	NASA	842
+4265	Scanner / scanner	842
+4266	afrikanisch	842
+4267	Arbeitgeber / arbeitgeber	841
+4268	herholen	841
+4269	ekeln	841
+4270	weihen	841
+4271	Ingrid	840
+4272	zahlreich	840
+4273	Strömen / strömen	840
+4274	Vertuschen / vertuschen	839
+4275	Laser / laser	839
+4276	Bug / bug	839
+4277	verflixt	838
+4278	selig	838
+4279	Horizont / horizont	837
+4280	Sofia / sofia	837
+4281	zärtlich	837
+4282	Umzug / umzug	836
+4283	Page / page	836
+4284	ehrgeizig	836
+4285	Patriot / patriot	836
+4286	Fracht / fracht	835
+4287	Zeugnis / zeugnis	835
+4288	Senior / senior	834
+4289	vorspielen	834
+4290	Krokodil / krokodil	834
+4291	zusammenkommen	834
+4292	Calvin	833
+4293	versehentlich	833
+4294	Phänomen / phänomen	833
+4295	Psychologe / psychologe	833
+4296	Recherche / recherche	833
+4297	erwiesen	832
+4298	Software / software	832
+4299	geahnt	831
+4300	Design / design	831
+4301	Stabilisieren / stabilisieren	831
+4302	schummeln	831
+4303	Zuflucht / zuflucht	830
+4304	Union / union	830
+4305	Vetter / vetter	829
+4306	geradebiegen	829
+4307	vorhersagen	829
+4308	Plastik / plastik	828
+4309	hereinkommen	828
+4310	ledern	827
+4311	schmutzen	827
+4312	Söldner / söldner	827
+4313	durchsagen	826
+4314	Pinguin / pinguin	826
+4315	Flora / flora	825
+4316	Stiefvater / stiefvater	825
+4317	Artefakt / artefakt	825
+4318	Attentäter / attentäter	823
+4319	Phantasie / phantasie	823
+4320	Kontinent / kontinent	823
+4321	unmittelbar	823
+4322	NSA	822
+4323	Werner	822
+4324	abgefeuert	822
+4325	Luther	822
+4326	Attacke / attacke	822
+4327	verlogen	822
+4328	Entschlüsseln / entschlüsseln	821
+4329	Alarmieren / alarmieren	821
+4330	abspielen	821
+4331	Ehrgeiz / ehrgeiz	820
+4332	Gruß / gruß	820
+4333	Exklusiv / exklusiv	820
+4334	Hacker / hacker	819
+4335	Hingabe / hingabe	818
+4336	Eule / eule	818
+4337	intakt	817
+4338	Poesie / poesie	817
+4339	Vernachlässigen / vernachlässigen	817
+4340	Yen	816
+4341	Gleichen / gleichen	816
+4342	II	815
+4343	kitten	815
+4344	zusammenleben	815
+4345	Reserve / reserve	815
+4346	ohrfeigen	815
+4347	lebenslänglich	814
+4348	Abriegeln / abriegeln	814
+4349	zauberhaft	814
+4350	Deckel / deckel	813
+4351	Frechheit / frechheit	813
+4352	rechtlich	813
+4353	Container / container	812
+4354	Stamm / stamm	812
+4355	vorgefallen	811
+4356	Leichnam / leichnam	811
+4357	Prototyp / prototyp	811
+4358	Marionette / marionette	810
+4359	bekennen	809
+4360	Ausschlag / ausschlag	808
+4361	fünfzehn	808
+4362	Aufruhr / aufruhr	808
+4363	Bezeugen / bezeugen	808
+4364	machtlos	808
+4365	Angewohnheit / angewohnheit	808
+4366	Standard / standard	808
+4367	gebraten	808
+4368	krallen	807
+4369	Komplikation / komplikation	806
+4370	Rind / rind	806
+4371	auslachen	805
+4372	Justiz / justiz	804
+4373	auffällig	804
+4374	krumm	804
+4375	Regiment / regiment	803
+4376	Sektion / sektion	803
+4377	Teilnehmer / teilnehmer	801
+4378	Sound / sound	801
+4379	aussterben	801
+4380	faxen	801
+4381	Potenzial / potenzial	800
+4382	sympathisch	800
+4383	Beeinträchtigen / beeinträchtigen	800
+4384	Vers / vers	800
+4385	Maestro	799
+4386	gieren	799
+4387	insbesondere	799
+4388	Metapher / metapher	799
+4389	Erzähler / erzähler	798
+4390	GPS	798
+4391	Vase / vase	798
+4392	Auskunft / auskunft	798
+4393	einfahren	798
+4394	lebenslang	798
+4395	Eintauschen / eintauschen	797
+4396	Teich / teich	796
+4397	entsetzen	796
+4398	schminken	796
+4399	zusammenstellen	795
+4400	hinziehen	794
+4401	schlank	794
+4402	erhoffen	794
+4403	DAX	793
+4404	förmlich	793
+4405	gefroren	792
+4406	absteigen	792
+4407	fünfzig	791
+4408	auserwählen	790
+4409	vielmehr	789
+4410	nahen	788
+4411	Telefonat / telefonat	788
+4412	Berücksichtigen / berücksichtigen	788
+4413	auskennen	788
+4414	Umwelt / umwelt	787
+4415	Axel	787
+4416	teilweise	787
+4417	diplomatisch	786
+4418	Orbit / orbit	785
+4419	Internat / internat	785
+4420	Schloss / schloss	785
+4421	Quark / quark	785
+4422	Beschwören / beschwören	785
+4423	Lüften / lüften	785
+4424	Prediger / prediger	784
+4425	Sessel / sessel	784
+4426	Anita	783
+4427	auftragen	783
+4428	Missachten / missachten	783
+4429	derartig	783
+4430	Jaffa / jaffa	782
+4431	Helfer / helfer	782
+4432	Zitat / zitat	782
+4433	zurückverfolgen	782
+4434	liebenswert	782
+4435	Tarzan	781
+4436	Verrotten / verrotten	781
+4437	Inszenieren / inszenieren	781
+4438	Jens	780
+4439	Salut / salut	780
+4440	Begleichen / begleichen	779
+4441	psychiatrisch	779
+4442	Yvonne	778
+4443	Pärchen / pärchen	778
+4444	Elektrizität / elektrizität	778
+4445	Legion / legion	778
+4446	Busen / busen	777
+4447	Schleier / schleier	777
+4448	durchatmen	777
+4449	Hirsch / hirsch	777
+4450	Übergabe / übergabe	776
+4451	monatelang	776
+4452	ritzen	776
+4453	belassen	775
+4454	Latein / latein	775
+4455	Kategorie / kategorie	775
+4456	Kraut / kraut	775
+4457	Plakat / plakat	775
+4458	vorlegen	774
+4459	künftig	774
+4460	Arena / arena	773
+4461	Ballett / ballett	773
+4462	Luder / luder	773
+4463	Zivil / zivil	773
+4464	CD	772
+4465	Forscher / forscher	772
+4466	Pakt / pakt	771
+4467	derart	771
+4468	Protest / protest	771
+4469	Köter / köter	770
+4470	Seuche / seuche	770
+4471	Individuum / individuum	770
+4472	Mississippi / mississippi	769
+4473	nieten	769
+4474	verschenken	769
+4475	Aspekt / aspekt	769
+4476	brandneu	769
+4477	Besen / besen	768
+4478	Erfrieren / erfrieren	768
+4479	grunzen	768
+4480	intellektuell	767
+4481	Orchester / orchester	766
+4482	Senf / senf	766
+4483	Erneuern / erneuern	766
+4484	Papagei / papagei	765
+4485	mehrfach	765
+4486	Schwiegersohn / schwiegersohn	764
+4487	Hörer / hörer	764
+4488	Finanz / finanz	764
+4489	Verteidiger / verteidiger	764
+4490	hinstellen	764
+4491	Rupert	763
+4492	Bea	763
+4493	hindurch	763
+4494	Vorsitzende / vorsitzende	763
+4495	Höflichkeit / höflichkeit	763
+4496	faszinierend	763
+4497	Voraussetzen / voraussetzen	762
+4498	Sabine	762
+4499	Expedition / expedition	762
+4500	originell	762
+4501	Tyrann / tyrann	762
+4502	Gurken / gurken	762
+4503	kaputtmachen	762
+4504	Parlament / parlament	761
+4505	Demonstration / demonstration	761
+4506	meckern	761
+4507	UFO	761
+4508	Katharina	760
+4509	Titelseite / titelseite	760
+4510	Umweg / umweg	760
+4511	zurechtkommen	760
+4512	letztlich	759
+4513	Partnerschaft / partnerschaft	759
+4514	Kaliber / kaliber	759
+4515	zurücknehmen	759
+4516	Lumpen / lumpen	759
+4517	nachlassen	759
+4518	tagelang	758
+4519	Begleiter / begleiter	758
+4520	Vorliegen / vorliegen	758
+4521	hingehören	758
+4522	Apokalypse / apokalypse	757
+4523	Montgomery	757
+4524	Schwindler / schwindler	757
+4525	Romantik / romantik	757
+4526	Terror / terror	757
+4527	stottern	757
+4528	nachweisen	756
+4529	zweigen	756
+4530	Edmund	755
+4531	hinhören	755
+4532	Morphium / morphium	754
+4533	Tool / tool	754
+4534	geboren	754
+4535	exotisch	754
+4536	Bote / bote	753
+4537	Kooperation / kooperation	753
+4538	Dialog / dialog	753
+4539	Kiefer / kiefer	752
+4540	Klugscheißer / klugscheißer	752
+4541	mild	752
+4542	Polieren / polieren	752
+4543	Waffel / waffel	751
+4544	absitzen	751
+4545	Pyramide / pyramide	750
+4546	Vorgehensweise / vorgehensweise	749
+4547	Spender / spender	749
+4548	Antibiotikum / antibiotikum	749
+4549	Beschimpfen / beschimpfen	749
+4550	rasiert	748
+4551	Venus / venus	748
+4552	Misstrauen / misstrauen	748
+4553	Braut / braut	748
+4554	lebhaft	748
+4555	Scham / scham	747
+4556	Ausstatten / ausstatten	747
+4557	Kasino / kasino	747
+4558	Ablauf / ablauf	747
+4559	wiederfinden	747
+4560	Bodyguard / bodyguard	747
+4561	Gretchen	746
+4562	reingefallen	746
+4563	surren	746
+4564	entnehmen	746
+4565	kühn	746
+4566	Magier / magier	745
+4567	Management / management	745
+4568	oberflächlich	745
+4569	vorbeigehen	745
+4570	ausgleichen	745
+4571	Physik / physik	744
+4572	weiterfahren	743
+4573	Tipp / tipp	743
+4574	Phantom / phantom	743
+4575	Pyjama / pyjama	743
+4576	Motivieren / motivieren	743
+4577	Trompeten / trompeten	743
+4578	Plätzchen / plätzchen	742
+4579	Korruption / korruption	742
+4580	Grube / grube	742
+4581	unterstehen	742
+4582	irrelevant	741
+4583	ironisch	741
+4584	herab	741
+4585	Friedrich	741
+4586	Mücke / mücke	741
+4587	abkaufen	741
+4588	Desaster / desaster	740
+4589	wachsam	740
+4590	startklar	740
+4591	Lira / lira	740
+4592	Umsetzen / umsetzen	740
+4593	anhand	739
+4594	Auslöser / auslöser	739
+4595	Atlantis / atlantis	739
+4596	Entzug / entzug	739
+4597	Server / server	739
+4598	Leibwächter / leibwächter	739
+4599	Smoking / smoking	739
+4600	Thor / thor	738
+4601	erschrocken	738
+4602	Seide / seide	738
+4603	Favorit / favorit	738
+4604	googeln	738
+4605	Entlasten / entlasten	738
+4606	Leinwand / leinwand	737
+4607	Zuteilen / zuteilen	737
+4608	überfordern	737
+4609	Überarbeiten / überarbeiten	737
+4610	hinhalten	737
+4611	Präsentation / präsentation	736
+4612	Häuschen / häuschen	736
+4613	Razzia / razzia	736
+4614	phantastisch	736
+4615	tüchtig	736
+4616	Blei / blei	735
+4617	sägen	735
+4618	legendär	735
+4619	Aufprall / aufprall	734
+4620	aneinander	734
+4621	Speer / speer	734
+4622	trollen	734
+4623	Brocken / brocken	734
+4624	aufschlagen	734
+4625	Sonntags / sonntags	733
+4626	Roosevelt	733
+4627	großziehen	733
+4628	Roden / roden	732
+4629	Madonna	732
+4630	Pudding / pudding	732
+4631	Mikrofon / mikrofon	732
+4632	Hormon / hormon	732
+4633	Lieferant / lieferant	732
+4634	zwecklos	731
+4635	Langeweile / langeweile	731
+4636	relevant	731
+4637	Berechtigen / berechtigen	731
+4638	Tarnen / tarnen	731
+4639	Rudi	730
+4640	Tabak / tabak	730
+4641	Kodex / kodex	729
+4642	Südamerika / südamerika	729
+4643	zusammensetzen	729
+4644	Verantworten / verantworten	728
+4645	ausschließlich	728
+4646	Marihuana / marihuana	727
+4647	Eingeweide / eingeweide	727
+4648	ultimativ	727
+4649	nachschauen	727
+4650	draufgehen	727
+4651	Formulieren / formulieren	727
+4652	Sklaverei / sklaverei	726
+4653	instabil	726
+4654	abschleppen	726
+4655	Markus	725
+4656	Sterling / sterling	725
+4657	Olga	725
+4658	Verlegenheit / verlegenheit	725
+4659	Erwägen / erwägen	725
+4660	Metro	724
+4661	wiederum	724
+4662	Bereitschaft / bereitschaft	724
+4663	Börse / börse	724
+4664	DVD	723
+4665	Serviette / serviette	723
+4666	Leopard / leopard	723
+4667	Feldwebel / feldwebel	722
+4668	Beethoven	722
+4669	Manuskript / manuskript	722
+4670	zugreifen	722
+4671	Durchdringen / durchdringen	722
+4672	Tango / tango	721
+4673	respektlos	721
+4674	Hengst / hengst	721
+4675	Seminar / seminar	721
+4676	Entzücken / entzücken	721
+4677	bekloppt	721
+4678	daraufhin	720
+4679	weggefahren	720
+4680	Psychologie / psychologie	720
+4681	Triumph / triumph	720
+4682	demonstrieren	720
+4683	überziehen	720
+4684	Abdecken / abdecken	720
+4685	Revolutionär / revolutionär	720
+4686	Lanze / lanze	719
+4687	Wilhelm	718
+4688	dürr	718
+4689	schlüpfen	718
+4690	Sekretär / sekretär	717
+4691	Rebellion / rebellion	717
+4692	Karin	717
+4693	Erwidern / erwidern	717
+4694	Absturz / absturz	716
+4695	Toto / toto	715
+4696	Kavallerie / kavallerie	715
+4697	allerseits	715
+4698	Territorium / territorium	715
+4699	passend	715
+4700	Beifall / beifall	714
+4701	Krug / krug	714
+4702	Erlassen / erlassen	714
+4703	Pennsylvania / pennsylvania	713
+4704	raffiniert	713
+4705	zurückfahren	713
+4706	Pate / pate	713
+4707	schockieren	713
+4708	Befestigen / befestigen	713
+4709	ausgezeichnet	713
+4710	Beschützer / beschützer	712
+4711	Truhe / truhe	712
+4712	Korridor / korridor	712
+4713	Schlucht / schlucht	711
+4714	verwöhnt	711
+4715	Bekanntschaft / bekanntschaft	711
+4716	Rekrut / rekrut	711
+4717	durchschnittlich	711
+4718	Komiker / komiker	710
+4719	Pfanne / pfanne	710
+4720	Meyer	710
+4721	einspringen	710
+4722	Obhut / obhut	709
+4723	Hydra / hydra	709
+4724	unterstellen	709
+4725	mixen	709
+4726	improvisieren	708
+4727	aufrufen	708
+4728	Entwurf / entwurf	707
+4729	Eliminieren / eliminieren	707
+4730	mithilfe	707
+4731	Latte / latte	707
+4732	anschnallen	707
+4733	Auffordern / auffordern	707
+4734	spuken	707
+4735	vag	706
+4736	chaotisch	706
+4737	Organismus / organismus	706
+4738	Beanspruchen / beanspruchen	706
+4739	Solo / solo	705
+4740	Integrität / integrität	705
+4741	erlöschen	705
+4742	Ohnmacht / ohnmacht	704
+4743	Image / image	704
+4744	unheilvoll	704
+4745	Zerlegen / zerlegen	704
+4746	hineinziehen	704
+4747	feierlich	704
+4748	inmitten	703
+4749	ausnahmsweise	703
+4750	Silvester / silvester	703
+4751	Verkleiden / verkleiden	703
+4752	dreißig	702
+4753	Bordell / bordell	702
+4754	abwerfen	702
+4755	Kartell / kartell	701
+4756	ausreichen	701
+4757	Strumpf / strumpf	701
+4758	Verfassen / verfassen	701
+4759	Kuckuck / kuckuck	700
+4760	jeweils	700
+4761	Unabhängigkeit / unabhängigkeit	700
+4762	Eintrag / eintrag	700
+4763	Hotdog / hotdog	700
+4764	Unfug / unfug	699
+4765	Business / business	697
+4766	Alaska / alaska	697
+4767	Männchen / männchen	697
+4768	Bewältigen / bewältigen	697
+4769	Antiquität / antiquität	697
+4770	gewaltsam	697
+4771	Kommission / kommission	696
+4772	gedemütigt	696
+4773	Mehrheit / mehrheit	696
+4774	Schweinerei / schweinerei	696
+4775	verborgen	696
+4776	miserabel	696
+4777	Hinführen / hinführen	696
+4778	Sortieren / sortieren	696
+4779	mystisch	696
+4780	Ski / ski	695
+4781	rücksichtslos	695
+4782	Geschütz / geschütz	695
+4783	geisteskrank	695
+4784	durchsehen	695
+4785	Verehrer / verehrer	694
+4786	gegeneinander	694
+4787	Vermächtnis / vermächtnis	694
+4788	Bengel / bengel	694
+4789	Quoten / quoten	694
+4790	Kapital / kapital	693
+4791	Flöten / flöten	693
+4792	zulegen	693
+4793	überführen	693
+4794	Hamlet	692
+4795	Base / base	692
+4796	ehrenhaft	692
+4797	Baracke / baracke	692
+4798	mental	692
+4799	Alias / alias	691
+4800	spaßig	691
+4801	Kürbis / kürbis	691
+4802	Zerschlagen / zerschlagen	690
+4803	Marseille / marseille	690
+4804	ärztlich	690
+4805	abschlagen	690
+4806	Beben / beben	690
+4807	Abladen / abladen	690
+4808	potenziell	690
+4809	Kopenhagen / kopenhagen	689
+4810	Zar / zar	689
+4811	Säufer / säufer	688
+4812	Mieter / mieter	688
+4813	Kakao / kakao	687
+4814	glühen	687
+4815	Thailand / thailand	686
+4816	Behälter / behälter	686
+4817	Beck	686
+4818	kicken	686
+4819	Bezwingen / bezwingen	686
+4820	wochenlang	685
+4821	Granat / granat	685
+4822	Morgengrauen / morgengrauen	685
+4823	erwürgen	685
+4824	Karotte / karotte	685
+4825	Unheil / unheil	684
+4826	Notizbuch / notizbuch	684
+4827	herb	683
+4828	Cognac / cognac	683
+4829	Logbuch / logbuch	683
+4830	Korn / korn	683
+4831	Evolution / evolution	682
+4832	erfreuen	682
+4833	Visum / visum	682
+4834	Zügeln / zügeln	682
+4835	Tasten / tasten	682
+4836	künstlerisch	682
+4837	Gratulation / gratulation	681
+4838	Marmelade / marmelade	681
+4839	Becken / becken	681
+4840	Eden / eden	681
+4841	hingegen	681
+4842	unversehrt	681
+4843	Rektor / rektor	680
+4844	Verdrehen / verdrehen	680
+4845	Winchester	679
+4846	abkriegen	679
+4847	Statistik / statistik	679
+4848	ärgerlich	678
+4849	Diskretion / diskretion	678
+4850	Armstrong	678
+4851	poltern	678
+4852	Tick / tick	678
+4853	Haupt / haupt	678
+4854	juristisch	678
+4855	Pascha / pascha	677
+4856	idiotisch	676
+4857	spätestens	675
+4858	Barbar / barbar	675
+4859	Abflug / abflug	674
+4860	Nuklear / nuklear	674
+4861	Newton	673
+4862	verkraften	673
+4863	Fels / fels	672
+4864	Lindern / lindern	672
+4865	sowjetisch	672
+4866	Pflaster / pflaster	671
+4867	anklopfen	671
+4868	Spekulation / spekulation	671
+4869	dringend	671
+4870	Verlocken / verlocken	670
+4871	Interpol / interpol	670
+4872	Großbritannien / großbritannien	670
+4873	fauchen	670
+4874	zerfallen	670
+4875	unterirdisch	670
+4876	deprimieren	669
+4877	Schwägerin / schwägerin	668
+4878	Sauerei / sauerei	668
+4879	inoffiziell	668
+4880	knallhart	668
+4881	Bull	667
+4882	Aids / aids	667
+4883	Johann	667
+4884	Istanbul / istanbul	667
+4885	joggen	667
+4886	depressiv	667
+4887	effizient	667
+4888	organisch	667
+4889	Brei / brei	666
+4890	Faden / faden	666
+4891	Unannehmlichkeit / unannehmlichkeit	666
+4892	aufgebrochen	665
+4893	aufwühlen	665
+4894	Abtreten / abtreten	665
+4895	allererste	665
+4896	Umfeld / umfeld	664
+4897	grauenvoll	664
+4898	Schwängern / schwängern	664
+4899	Bescheren / bescheren	664
+4900	Wägen / wägen	664
+4901	Schwiegermutter / schwiegermutter	663
+4902	Läufer / läufer	663
+4903	alliieren	663
+4904	durchschauen	663
+4905	Nord / nord	662
+4906	Jupiter / jupiter	662
+4907	Befugnis / befugnis	662
+4908	Nachteil / nachteil	662
+4909	Österreich / österreich	661
+4910	Einkommen / einkommen	661
+4911	Andeuten / andeuten	661
+4912	Helene	661
+4913	Anschein / anschein	661
+4914	zwitschern	661
+4915	gefällig	660
+4916	Park / park	660
+4917	Kelch / kelch	660
+4918	Bewerten / bewerten	660
+4919	hartnäckig	659
+4920	Meisterschaft / meisterschaft	659
+4921	gewissermaßen	658
+4922	gleichgültig	657
+4923	Gefangenschaft / gefangenschaft	657
+4924	Elfe / elfe	657
+4925	Bloßstellen / bloßstellen	657
+4926	Samt / samt	656
+4927	hinbekommen	656
+4928	Adoption / adoption	656
+4929	hinterm	656
+4930	widersetzen	656
+4931	bedeutungslos	656
+4932	Palme / palme	656
+4933	Immunität / immunität	655
+4934	Spot / spot	655
+4935	surfen	655
+4936	aushelfen	655
+4937	panisch	655
+4938	Umleiten / umleiten	655
+4939	Hermann	654
+4940	weitaus	654
+4941	Reaktor / reaktor	654
+4942	attackieren	654
+4943	herausholen	654
+4944	nachholen	653
+4945	Formalität / formalität	653
+4946	seriös	653
+4947	Schwiegervater / schwiegervater	652
+4948	Leser / leser	652
+4949	Klischee / klischee	652
+4950	Kompass / kompass	651
+4951	Yoga / yoga	651
+4952	Kaviar / kaviar	651
+4953	Blog / blog	651
+4954	Verpacken / verpacken	651
+4955	Spatz / spatz	651
+4956	Norwegen / norwegen	650
+4957	Iran / iran	650
+4958	Hebel / hebel	650
+4959	Urin / urin	650
+4960	Lachs / lachs	650
+4961	Vatikan / vatikan	650
+4962	Dasein / dasein	650
+4963	türmen	650
+4964	belieben	650
+4965	begrenzt	649
+4966	neiden	649
+4967	Tabu / tabu	649
+4968	Romanze / romanze	649
+4969	Halunke / halunke	649
+4970	praktizieren	649
+4971	Blenden / blenden	649
+4972	einsammeln	649
+4973	Dänemark / dänemark	648
+4974	Grausamkeit / grausamkeit	648
+4975	Waffenstillstand / waffenstillstand	647
+4976	Grab / grab	647
+4977	Lebensunterhalt / lebensunterhalt	646
+4978	hintereinander	646
+4979	verschlagen	646
+4980	Außenseiter / außenseiter	645
+4981	Reifen / reifen	645
+4982	bizarr	645
+4983	gereinigt	644
+4984	großgezogen	644
+4985	Cafeteria / cafeteria	644
+4986	Differenz / differenz	644
+4987	preisgeben	644
+4988	Dorn / dorn	644
+4989	höchstpersönlich	643
+4990	Anrufer / anrufer	643
+4991	Bankrott / bankrott	643
+4992	zerbrechlich	643
+4993	Schenkel / schenkel	643
+4994	weiterziehen	643
+4995	zornig	642
+4996	Untertan / untertan	642
+4997	Einkauf / einkauf	642
+4998	Ketchup / ketchup	641
+4999	zoomen	641
+5000	Angeber / angeber	640
+5001	mahlen	640
+5002	Rabe / rabe	640
+5003	grundlos	639
+5004	Simulation / simulation	639
+5005	fromm	639
+5006	höchstwahrscheinlich	638
+5007	Interview / interview	638
+5008	Vermieter / vermieter	638
+5009	ausrutschen	638
+5010	Verringern / verringern	638
+5011	gegenwärtig	638
+5012	zugrunde	637
+5013	verbocken	637
+5014	Einlösen / einlösen	637
+5015	verspüren	637
+5016	Schilling / schilling	636
+5017	abfangen	636
+5018	kidnappen	636
+5019	knutschen	636
+5020	Einweisen / einweisen	636
+5021	Dracula	635
+5022	Jura / jura	635
+5023	Witzbold / witzbold	635
+5024	schwindlig	634
+5025	hingebracht	634
+5026	überstürzen	634
+5027	Labyrinth / labyrinth	634
+5028	währenddessen	634
+5029	lautlos	634
+5030	büffeln	634
+5031	Verzögern / verzögern	634
+5032	ausspionieren	634
+5033	Zweier / zweier	633
+5034	Emil	633
+5035	Psychiatrie / psychiatrie	632
+5036	überschnappen	632
+5037	Heuchler / heuchler	632
+5038	Jerusalem / jerusalem	632
+5039	Immun / immun	632
+5040	Temperament / temperament	632
+5041	Boulevard / boulevard	632
+5042	Umhang / umhang	632
+5043	Wähler / wähler	632
+5044	Absichern / absichern	632
+5045	wohlhabend	632
+5046	Galgen / galgen	631
+5047	Hubert	631
+5048	Gummi / gummi	631
+5049	hinnehmen	630
+5050	Bessern / bessern	630
+5051	Kirsche / kirsche	630
+5052	Verlangsamen / verlangsamen	630
+5053	Cisco	629
+5054	Einberufen / einberufen	629
+5055	Zeus	629
+5056	zusammenschlagen	629
+5057	entlarven	629
+5058	Schöpfen / schöpfen	629
+5059	Cruz / cruz	628
+5060	Austragen / austragen	628
+5061	Adrenalin / adrenalin	627
+5062	Fernando	627
+5063	vielversprechend	627
+5064	neugeboren	627
+5065	Porsche	626
+5066	umgedreht	626
+5067	Konversation / konversation	626
+5068	Traurigkeit / traurigkeit	626
+5069	Automat / automat	626
+5070	ablassen	626
+5071	Ming	625
+5072	Mark / mark	625
+5073	Irrenhaus / irrenhaus	625
+5074	sündigen	625
+5075	Musical / musical	625
+5076	tierisch	625
+5077	winseln	625
+5078	Kobold / kobold	625
+5079	Stationieren / stationieren	624
+5080	ausfahren	624
+5081	Musketier / musketier	624
+5082	Darlehen / darlehen	623
+5083	Erbse / erbse	623
+5084	Sushi / sushi	622
+5085	Auster / auster	622
+5086	Geschwätz / geschwätz	621
+5087	Faktor / faktor	621
+5088	Ast / ast	620
+5089	Lappen / lappen	620
+5090	Horde / horde	620
+5091	überreichen	620
+5092	Cookie / cookie	620
+5093	Katholik / katholik	620
+5094	schwärmen	620
+5095	Überfall / überfall	619
+5096	Einliefern / einliefern	618
+5097	Melone / melone	618
+5098	abblasen	618
+5099	Säule / säule	618
+5100	geehrt	618
+5101	ausdrücklich	617
+5102	Gewissheit / gewissheit	617
+5103	Klarheit / klarheit	617
+5104	glaubwürdig	617
+5105	Aushandeln / aushandeln	617
+5106	asiatisch	617
+5107	Abdruck / abdruck	616
+5108	gelaunt	616
+5109	zuversichtlich	616
+5110	gewillt	616
+5111	Abgang / abgang	615
+5112	tauen	615
+5113	Heide / heide	615
+5114	schrill	615
+5115	imstande	614
+5116	wahrhaftig	614
+5117	Besessenheit / besessenheit	614
+5118	Besteigen / besteigen	614
+5119	erotisch	614
+5120	spulen	614
+5121	Stiefmutter / stiefmutter	613
+5122	Hellseher / hellseher	613
+5123	Delphin / delphin	613
+5124	Visitenkarte / visitenkarte	613
+5125	nähren	613
+5126	belangen	613
+5127	Beatrice	612
+5128	lynchen	612
+5129	Dolly	611
+5130	Knox	611
+5131	Kritiker / kritiker	611
+5132	tratschen	611
+5133	Horror / horror	609
+5134	spurlos	609
+5135	abbekommen	609
+5136	Wagner	609
+5137	grauenhaft	609
+5138	Memo / memo	609
+5139	Referenz / referenz	609
+5140	mechanisch	609
+5141	Mentor / mentor	608
+5142	Blues / blues	608
+5143	zivilisieren	608
+5144	Spind / spind	607
+5145	Definition / definition	607
+5146	Unordnung / unordnung	607
+5147	mittendrin	607
+5148	optimistisch	607
+5149	Vergewaltiger / vergewaltiger	607
+5150	Mikro / mikro	607
+5151	verbrochen	607
+5152	Delfin / delfin	607
+5153	Tapferkeit / tapferkeit	606
+5154	Komet / komet	606
+5155	Einigen / einigen	605
+5156	Einfall / einfall	605
+5157	eingestehen	605
+5158	abfeuern	604
+5159	schlampig	604
+5160	Souvenir / souvenir	604
+5161	Zünder / zünder	603
+5162	Schneewittchen	603
+5163	Pariser / pariser	603
+5164	Widerspruch / widerspruch	603
+5165	Erniedrigen / erniedrigen	603
+5166	überreagieren	602
+5167	Anfertigen / anfertigen	602
+5168	absprechen	601
+5169	Rückgrat / rückgrat	600
+5170	Knoblauch / knoblauch	600
+5171	Countdown / countdown	600
+5172	sausen	600
+5173	Slip / slip	600
+5174	erklingen	600
+5175	kreieren	600
+5176	Bettler / bettler	599
+5177	Zeh / zeh	599
+5178	Freud / freud	599
+5179	Bakterie / bakterie	599
+5180	Scheich / scheich	599
+5181	vorsätzlich	599
+5182	lieblich	599
+5183	radioaktiv	599
+5184	dreizehn	598
+5185	Anflug / anflug	598
+5186	Pope / pope	598
+5187	Portemonnaie / portemonnaie	598
+5188	Ansatz / ansatz	598
+5189	berüchtigt	598
+5190	Maxwell	597
+5191	Porträt / porträt	597
+5192	Panther / panther	597
+5193	Theodor	597
+5194	Arterie / arterie	597
+5195	Betreuen / betreuen	597
+5196	geschweige	596
+5197	vorenthalten	596
+5198	Fass / fass	596
+5199	blinzeln	596
+5200	Gewässer / gewässer	596
+5201	aufschließen	596
+5202	Intensivstation / intensivstation	595
+5203	objektiv	595
+5204	Zebra / zebra	595
+5205	Absperren / absperren	595
+5206	furchtlos	595
+5207	saftig	595
+5208	handvoll	594
+5209	pfeffern	594
+5210	Stadium / stadium	594
+5211	Unsterblichkeit / unsterblichkeit	594
+5212	agieren	594
+5213	gleiten	594
+5214	Erbauen / erbauen	593
+5215	gesellschaftlich	593
+5216	Western / western	592
+5217	Buße / buße	592
+5218	Rivale / rivale	592
+5219	freisetzen	592
+5220	buhen	591
+5221	Fassade / fassade	591
+5222	Blut / blut	591
+5223	vibrieren	591
+5224	schnauben	591
+5225	Rock / rock	591
+5226	anfragen	590
+5227	Monika	590
+5228	Republikaner / republikaner	590
+5229	Mustang / mustang	590
+5230	Hybrid / hybrid	590
+5231	Mozart	589
+5232	lokalisieren	589
+5233	erheblich	589
+5234	Moslem / moslem	589
+5235	Harmonie / harmonie	588
+5236	Alexandra	588
+5237	Jacqueline	588
+5238	Hüter / hüter	588
+5239	Viper / viper	588
+5240	Verblüffen / verblüffen	588
+5241	Schmücken / schmücken	588
+5242	häuslich	588
+5243	Arrest / arrest	587
+5244	Oxford / oxford	587
+5245	Praktikum / praktikum	587
+5246	Märtyrer / märtyrer	587
+5247	Wahnvorstellung / wahnvorstellung	587
+5248	Laterne / laterne	587
+5249	zurückschlagen	587
+5250	Metzger / metzger	586
+5251	Marlene	586
+5252	Philipp	586
+5253	schniefen	586
+5254	Institution / institution	586
+5255	Fitzgerald	585
+5256	UNO	585
+5257	Strauss	585
+5258	aufsehen	585
+5259	kandidieren	585
+5260	verbluten	585
+5261	Moos / moos	585
+5262	Begrenzen / begrenzen	585
+5263	Schwarm / schwarm	584
+5264	geflüchtet	584
+5265	Poet / poet	584
+5266	musikalisch	584
+5267	Susanne	583
+5268	Bäckerei / bäckerei	583
+5269	Gefäß / gefäß	583
+5270	hinschicken	583
+5271	nahezu	582
+5272	geistlich	582
+5273	Gehorsam / gehorsam	581
+5274	Sportler / sportler	581
+5275	Becker	581
+5276	Abschreiben / abschreiben	581
+5277	Saga / saga	580
+5278	Eichen / eichen	580
+5279	abstreiten	580
+5280	Kulisse / kulisse	580
+5281	Philosoph / philosoph	580
+5282	vollziehen	580
+5283	Kobra / kobra	579
+5284	Linus	579
+5285	Willens / willens	579
+5286	Argentinien / argentinien	579
+5287	Abbiegen / abbiegen	579
+5288	abwischen	579
+5289	Vorsichtsmaßnahme / vorsichtsmaßnahme	579
+5290	vorig	579
+5291	Sprit / sprit	578
+5292	Aufmuntern / aufmuntern	578
+5293	abwaschen	578
+5294	Ansprache / ansprache	577
+5295	eingefangen	577
+5296	scheppern	577
+5297	spektakulär	577
+5298	Brenner / brenner	576
+5299	Run / run	576
+5300	zweieinhalb	576
+5301	Abzeichen / abzeichen	576
+5302	Engagement / engagement	575
+5303	Harlem / harlem	575
+5304	Gründer / gründer	575
+5305	Industrie / industrie	575
+5306	Heiligabend / heiligabend	575
+5307	Kamel / kamel	575
+5308	heimzahlen	575
+5309	Ren	574
+5310	rumpeln	574
+5311	Schwachstelle / schwachstelle	574
+5312	Hippie / hippie	574
+5313	Whirlpool / whirlpool	573
+5314	andernfalls	573
+5315	sonderlich	573
+5316	Einhorn / einhorn	573
+5317	herzlos	573
+5318	Prag / prag	572
+5319	Auftraggeber / auftraggeber	571
+5320	Oregon / oregon	571
+5321	Churchill	570
+5322	Traube / traube	570
+5323	umstimmen	570
+5324	Ersuchen / ersuchen	570
+5325	KGB	569
+5326	Bündnis / bündnis	569
+5327	zusammenziehen	569
+5328	Kühlen / kühlen	569
+5329	Ostern / ostern	568
+5330	Exil / exil	568
+5331	Ära / ära	568
+5332	einstürzen	568
+5333	demokratisch	568
+5334	anderswo	567
+5335	seinetwegen	567
+5336	Genf / genf	567
+5337	besiegeln	567
+5338	Fotografie / fotografie	567
+5339	heimsuchen	567
+5340	Gemach / gemach	567
+5341	irgendjemandem	566
+5342	Komma / komma	566
+5343	Skelett / skelett	566
+5344	hochziehen	566
+5345	Skulptur / skulptur	566
+5346	Gären / gären	566
+5347	erliegen	566
+5348	abwehren	566
+5349	sonnig	566
+5350	stillhalten	565
+5351	Freundlichkeit / freundlichkeit	565
+5352	Konsul / konsul	565
+5353	Dante	565
+5354	unerhört	565
+5355	Bomber / bomber	565
+5356	Prostitution / prostitution	565
+5357	Ferrari	565
+5358	leiblich	565
+5359	Nadine	564
+5360	Indiz / indiz	564
+5361	trachten	564
+5362	prahlen	564
+5363	Diamant / diamant	563
+5364	Poster / poster	563
+5365	herbei	563
+5366	Fund / fund	563
+5367	Bikini / bikini	563
+5368	permanent	563
+5369	festnageln	563
+5370	Dirk	562
+5371	Fläschchen / fläschchen	562
+5372	Lupe / lupe	562
+5373	Stanford / stanford	562
+5374	Klima / klima	562
+5375	einflussreich	562
+5376	angesehen	562
+5377	verschlafen	561
+5378	Indiana / indiana	561
+5379	inakzeptabel	561
+5380	Bryan	561
+5381	Clinton	561
+5382	knechten	561
+5383	derzeitig	561
+5384	Magnet / magnet	561
+5385	Louisiana / louisiana	560
+5386	schmoren	560
+5387	Büchse / büchse	560
+5388	ertappen	560
+5389	unvermeidlich	560
+5390	Pharao / pharao	560
+5391	vorschreiben	560
+5392	Verwalten / verwalten	560
+5393	Bücherei / bücherei	559
+5394	Fusion / fusion	559
+5395	überblicken	559
+5396	Nippel / nippel	559
+5397	Tornado / tornado	559
+5398	Hologramm / hologramm	559
+5399	Reflex / reflex	559
+5400	Frachter / frachter	558
+5401	Spezialisieren / spezialisieren	558
+5402	Innere / innere	558
+5403	Chirurgie / chirurgie	558
+5404	Festival / festival	558
+5405	hinwegkommen	558
+5406	Prägen / prägen	558
+5407	mörderisch	558
+5408	Beat / beat	557
+5409	zugehen	557
+5410	dazugehören	557
+5411	kulturell	557
+5412	Florenz / florenz	556
+5413	irritieren	556
+5414	aufholen	556
+5415	visuell	556
+5416	hervorrufen	556
+5417	Nachschub / nachschub	555
+5418	wider	555
+5419	liebenswürdig	555
+5420	Säuern / säuern	554
+5421	Call / call	554
+5422	Besorgnis / besorgnis	554
+5423	Schacht / schacht	554
+5424	hiesig	554
+5425	ausräumen	554
+5426	Färben / färben	554
+5427	Aufruf / aufruf	553
+5428	Sauce / sauce	553
+5429	Lift / lift	553
+5430	guttun	553
+5431	wegschaffen	553
+5432	Vorder / vorder	553
+5433	vorzeitig	553
+5434	verschwunden	553
+5435	eineinhalb	552
+5436	verbracht	552
+5437	Intuition / intuition	552
+5438	Terrorismus / terrorismus	552
+5439	Masche / masche	552
+5440	Gewand / gewand	552
+5441	Sequenz / sequenz	552
+5442	erfreulich	552
+5443	Veteran / veteran	552
+5444	stürmisch	552
+5445	verlässlich	552
+5446	Samson	551
+5447	Wachtmeister / wachtmeister	551
+5448	blank	551
+5449	Verbeugen / verbeugen	551
+5450	Anzapfen / anzapfen	551
+5451	Staubsauger / staubsauger	550
+5452	umfallen	550
+5453	vorsingen	550
+5454	Forschen / forschen	550
+5455	geblasen	549
+5456	Stalin	549
+5457	Jahrgang / jahrgang	549
+5458	Konzern / konzern	549
+5459	Hebamme / hebamme	548
+5460	Punk / punk	548
+5461	gesellen	548
+5462	Gutachten / gutachten	547
+5463	Pfleger / pfleger	547
+5464	dermaßen	547
+5465	Steil / steil	547
+5466	unterziehen	547
+5467	Bankier / bankier	546
+5468	schränken	546
+5469	zusammenhängen	546
+5470	Buenos / buenos	545
+5471	Medaillon / medaillon	545
+5472	Pascal / pascal	545
+5473	Kahn / kahn	545
+5474	schaukeln	545
+5475	Verlesen / verlesen	545
+5476	Wichsen / wichsen	545
+5477	Erfinder / erfinder	544
+5478	unbesiegbar	544
+5479	Horst / horst	544
+5480	beinah	544
+5481	Erika	544
+5482	rassistisch	544
+5483	Ventil / ventil	544
+5484	Röhren / röhren	544
+5485	Versenken / versenken	543
+5486	Portieren / portieren	543
+5487	Beobachter / beobachter	543
+5488	Beerdigen / beerdigen	543
+5489	Zeug / zeug	543
+5490	Berühmtheit / berühmtheit	543
+5491	strategisch	543
+5492	Parfum / parfum	542
+5493	Blackout / blackout	542
+5494	Cadillac	541
+5495	Spiel / spiel	541
+5496	Joker / joker	541
+5497	Belgien / belgien	541
+5498	Hypnose / hypnose	541
+5499	Parallel / parallel	541
+5500	Menü / menü	540
+5501	vordringen	540
+5502	heldenhaft	540
+5503	Glatze / glatze	539
+5504	vergeblich	539
+5505	ausverkaufen	538
+5506	viermal	538
+5507	Migräne / migräne	538
+5508	Memphis / memphis	538
+5509	Amnesie / amnesie	538
+5510	Empfänger / empfänger	538
+5511	Ungar / ungar	538
+5512	Unterwerfen / unterwerfen	538
+5513	Schrumpfen / schrumpfen	538
+5514	Heinz	537
+5515	Hexerei / hexerei	537
+5516	Asien / asien	537
+5517	ICE	537
+5518	überlaufen	537
+5519	Pfirsich / pfirsich	537
+5520	Kundschaft / kundschaft	536
+5521	entfliehen	536
+5522	bestohlen	535
+5523	Makler / makler	535
+5524	Hohl / hohl	535
+5525	Dämpfen / dämpfen	535
+5526	Schnur / schnur	534
+5527	Kommandeur / kommandeur	534
+5528	weiterleiten	534
+5529	Copyright / copyright	533
+5530	Ursula	533
+5531	durchdacht	533
+5532	Shorts / shorts	533
+5533	Dora	533
+5534	teilhaben	533
+5535	Watt / watt	533
+5536	skrupellos	533
+5537	ausgebucht	532
+5538	Irrsinn / irrsinn	532
+5539	unterhalb	532
+5540	Jackett / jackett	532
+5541	Ständer / ständer	532
+5542	Lot / lot	532
+5543	Jungfer / jungfer	532
+5544	flicken	532
+5545	Rolf	531
+5546	hingefallen	531
+5547	kesseln	531
+5548	Kentucky / kentucky	531
+5549	Nevada / nevada	531
+5550	Illinois / illinois	531
+5551	Ersparnis / ersparnis	531
+5552	ausschlafen	531
+5553	geleiten	531
+5554	Heimweh / heimweh	530
+5555	Franco	530
+5556	bürden	530
+5557	Aufkommen / aufkommen	530
+5558	abbauen	530
+5559	Fetzen / fetzen	529
+5560	Brüssel / brüssel	529
+5561	Sabrina	529
+5562	Verleger / verleger	529
+5563	grandios	529
+5564	Anhaltspunkt / anhaltspunkt	529
+5565	wohlauf	528
+5566	Verwirklichen / verwirklichen	528
+5567	Einschränken / einschränken	528
+5568	Periode / periode	527
+5569	Beschatten / beschatten	527
+5570	Stalker / stalker	527
+5571	verbittert	527
+5572	Kapuze / kapuze	527
+5573	Mumie / mumie	527
+5574	Filtern / filtern	526
+5575	Werben / werben	526
+5576	Ausspielen / ausspielen	526
+5577	Stecker / stecker	525
+5578	Türkei / türkei	525
+5579	Gebieter / gebieter	525
+5580	Soda / soda	525
+5581	einsatzbereit	525
+5582	Pfennig / pfennig	525
+5583	durchlaufen	525
+5584	Kanten / kanten	525
+5585	zurückgewinnen	525
+5586	umbauen	525
+5587	Sabotage / sabotage	524
+5588	Konsulat / konsulat	524
+5589	nimmer	524
+5590	tausendmal	524
+5591	traben	524
+5592	Bündeln / bündeln	524
+5593	plädieren	524
+5594	kombinieren	524
+5595	herrichten	524
+5596	erhaben	524
+5597	Auffüllen / auffüllen	523
+5598	Diplomat / diplomat	523
+5599	Aushändigen / aushändigen	523
+5600	Flyer / flyer	522
+5601	Gelübde / gelübde	522
+5602	Notwendigkeit / notwendigkeit	522
+5603	Walzer / walzer	522
+5604	überspringen	522
+5605	stillstehen	522
+5606	Krabben / krabben	522
+5607	Fürsorge / fürsorge	521
+5608	Inspektion / inspektion	521
+5609	Amulett / amulett	521
+5610	neuerdings	521
+5611	vergossen	521
+5612	wörtlich	521
+5613	Port / port	521
+5614	Neuling / neuling	521
+5615	bestehlen	521
+5616	landesweit	521
+5617	Turnen / turnen	521
+5618	Kadett / kadett	520
+5619	scheuen	520
+5620	Katz / katz	519
+5621	sprachlos	519
+5622	versohlen	519
+5623	melken	519
+5624	Niederlassen / niederlassen	519
+5625	spotten	519
+5626	entflohen	519
+5627	Manuela	518
+5628	Joghurt / joghurt	518
+5629	Biologie / biologie	518
+5630	Ellbogen / ellbogen	518
+5631	kuscheln	518
+5632	sticken	518
+5633	Antenne / antenne	518
+5634	zerquetschen	518
+5635	knistern	518
+5636	zutrauen	518
+5637	bürgen	518
+5638	Windel / windel	517
+5639	Dock / dock	516
+5640	Freisprechen / freisprechen	516
+5641	Prämie / prämie	516
+5642	vortragen	516
+5643	Bagdad / bagdad	515
+5644	Scherbe / scherbe	515
+5645	Mieze / mieze	515
+5646	Massieren / massieren	515
+5647	Landsmann / landsmann	515
+5648	Gemüt / gemüt	515
+5649	Rübe / rübe	515
+5650	liberal	515
+5651	Weilchen / weilchen	514
+5652	Ruck / ruck	514
+5653	Konvoi / konvoi	514
+5654	Erfrischen / erfrischen	514
+5655	abbringen	514
+5656	irdisch	514
+5657	Umfassen / umfassen	514
+5658	Betäuben / betäuben	513
+5659	Frankfurt / frankfurt	513
+5660	Coup / coup	513
+5661	Kaff / kaff	513
+5662	herausbekommen	513
+5663	austrinken	513
+5664	anlassen	513
+5665	klinisch	513
+5666	angemessen	513
+5667	haarig	513
+5668	Manöver / manöver	512
+5669	Getreide / getreide	512
+5670	Ganove / ganove	512
+5671	anspruchsvoll	512
+5672	bedrängen	512
+5673	ahoi	511
+5674	Skipper / skipper	511
+5675	Logo / logo	511
+5676	revanchieren	511
+5677	Begeistern / begeistern	511
+5678	express	510
+5679	stempeln	510
+5680	Anheben / anheben	510
+5681	Injektion / injektion	510
+5682	Patron / patron	510
+5683	Picasso	509
+5684	unwiderstehlich	509
+5685	Schwächling / schwächling	509
+5686	vorherig	509
+5687	bestochen	508
+5688	Arche / arche	508
+5689	Elite / elite	508
+5690	Subjekt / subjekt	508
+5691	Totschlag / totschlag	508
+5692	entwischen	507
+5693	Altern / altern	507
+5694	cremen	506
+5695	Fährte / fährte	506
+5696	Breiten / breiten	506
+5697	Pastete / pastete	506
+5698	divers	506
+5699	kahl	506
+5700	Abkühlen / abkühlen	506
+5701	konstant	506
+5702	Motten / motten	506
+5703	Kamm / kamm	505
+5704	Miliz / miliz	505
+5705	Gladiator / gladiator	505
+5706	Quetschen / quetschen	505
+5707	Zürich / zürich	504
+5708	Freigabe / freigabe	504
+5709	abfackeln	504
+5710	Springer / springer	503
+5711	Skript / skript	503
+5712	circa	503
+5713	hochkommen	503
+5714	säen	503
+5715	Adolf	502
+5716	Motivation / motivation	502
+5717	abwesend	502
+5718	Pisser / pisser	502
+5719	selbstsüchtig	502
+5720	Auftritt / auftritt	502
+5721	vortreten	502
+5722	Bereinigen / bereinigen	502
+5723	dröhnen	502
+5724	Ausrotten / ausrotten	502
+5725	Unverschämtheit / unverschämtheit	501
+5726	Plattform / plattform	501
+5727	Kripo	501
+5728	nachsichtig	501
+5729	Pokal / pokal	501
+5730	Skorpion / skorpion	501
+5731	Lakai / lakai	501
+5732	Küken / küken	500
+5733	Yacht / yacht	500
+5734	Kutscher / kutscher	500
+5735	Olaf	500
+5736	Spieß / spieß	500
+5737	Helga	500
+5738	geschmacklos	500
+5739	Schrotflinte / schrotflinte	500
+5740	Mus / mus	500
+5741	auffressen	500
+5742	gesetzlich	500
+5743	einwickeln	500
+5744	Entschließen / entschließen	500
+5745	kneten	499
+5746	demnach	499
+5747	leichtsinnig	499
+5748	zufälligerweise	499
+5749	befallen	499
+5750	Aufrechterhalten / aufrechterhalten	499
+5751	Aufseher / aufseher	498
+5752	Darwin	498
+5753	bewundernswert	498
+5754	verabscheuen	498
+5755	Streuen / streuen	498
+5756	Mähen / mähen	498
+5757	weiterkommen	498
+5758	Gesindel / gesindel	497
+5759	Astrid	497
+5760	wählerisch	497
+5761	best	497
+5762	Beihilfe / beihilfe	497
+5763	Unkraut / unkraut	497
+5764	Kaplan / kaplan	496
+5765	ms	496
+5766	Auslegen / auslegen	496
+5767	durchgebrannt	495
+5768	Paranoia / paranoia	495
+5769	AI	495
+5770	erstmals	495
+5771	Traktor / traktor	495
+5772	auffahren	495
+5773	Titan / titan	495
+5774	verschollen	495
+5775	Aggression / aggression	495
+5776	Vene / vene	495
+5777	Ablösen / ablösen	495
+5778	potentiell	495
+5779	barmherzig	495
+5780	verübeln	494
+5781	irgendwoher	494
+5782	Vormund / vormund	494
+5783	jaulen	494
+5784	Asteroid / asteroid	494
+5785	ausschneiden	494
+5786	brauchbar	494
+5787	abgefangen	493
+5788	wienern	493
+5789	Gemahl / gemahl	493
+5790	Appartement / appartement	493
+5791	wiedergeben	493
+5792	Rassist / rassist	493
+5793	Protein / protein	493
+5794	entfachen	493
+5795	chirurgisch	493
+5796	abtrünnig	493
+5797	via	492
+5798	Deal / deal	492
+5799	atemberaubend	492
+5800	eingeboren	492
+5801	sportlich	492
+5802	Gruft / gruft	491
+5803	Perfektion / perfektion	491
+5804	haufenweise	491
+5805	Einsicht / einsicht	491
+5806	Fakultät / fakultät	490
+5807	Mops / mops	490
+5808	überfällig	490
+5809	Luzifer	490
+5810	genannt	490
+5811	Faschist / faschist	490
+5812	Implantat / implantat	490
+5813	dänisch	490
+5814	Verwalter / verwalter	489
+5815	Banner / banner	489
+5816	Potential / potential	489
+5817	Playboy / playboy	489
+5818	Linsen / linsen	489
+5819	Part / part	488
+5820	Kantine / kantine	488
+5821	Verdauen / verdauen	488
+5822	gültig	488
+5823	Aufheitern / aufheitern	488
+5824	Erkunden / erkunden	487
+5825	verwundbar	487
+5826	Almosen / almosen	487
+5827	vergnügt	487
+5828	abgebrannt	487
+5829	McDonald	487
+5830	Einblick / einblick	487
+5831	Vertagen / vertagen	487
+5832	ehrwürdig	487
+5833	Penthouse / penthouse	486
+5834	Montreal / montreal	486
+5835	Beladen / beladen	486
+5836	sabotieren	486
+5837	hergeben	486
+5838	makellos	486
+5839	nächtlich	486
+5840	schleusen	486
+5841	konservativ	486
+5842	Ferdinand	485
+5843	pilgern	485
+5844	Autorisieren / autorisieren	485
+5845	überschätzen	485
+5846	Begierde / begierde	485
+5847	Homeland / homeland	484
+5848	Barcelona / barcelona	483
+5849	Wachstum / wachstum	483
+5850	Zufriedenheit / zufriedenheit	483
+5851	Bowling / bowling	483
+5852	anschlagen	483
+5853	Französin / französin	483
+5854	Sympathie / sympathie	483
+5855	Stunt / stunt	483
+5856	Krümmen / krümmen	483
+5857	Bescheidenheit / bescheidenheit	482
+5858	Jesu	482
+5859	Orangen / orangen	482
+5860	Weizen / weizen	482
+5861	dreist	482
+5862	übersteigen	482
+5863	abschicken	482
+5864	Spiegeln / spiegeln	482
+5865	Transaktion / transaktion	482
+5866	Skizze / skizze	482
+5867	wahrhaft	481
+5868	Skalpell / skalpell	481
+5869	Abmarsch / abmarsch	481
+5870	krächzen	481
+5871	grundlegend	481
+5872	Tournee / tournee	480
+5873	Asyl / asyl	480
+5874	ausatmen	480
+5875	Siedler / siedler	480
+5876	Mutation / mutation	480
+5877	strikt	480
+5878	Möwe / möwe	480
+5879	zutreffen	480
+5880	Atelier / atelier	479
+5881	Rafael	479
+5882	Notar / notar	479
+5883	rumliegen	479
+5884	Normen / normen	479
+5885	Vergießen / vergießen	479
+5886	Däne / däne	479
+5887	Konkurrent / konkurrent	479
+5888	Bürsten / bürsten	479
+5889	Cheeseburger / cheeseburger	478
+5890	ade	478
+5891	Harald	478
+5892	Urkunden / urkunden	478
+5893	Verwehren / verwehren	478
+5894	Umstellen / umstellen	478
+5895	vierzig	477
+5896	Abseits / abseits	477
+5897	Szenario / szenario	477
+5898	Haube / haube	477
+5899	Röntgen / röntgen	477
+5900	rhythmisch	477
+5901	dokumentieren	477
+5902	Signieren / signieren	477
+5903	hunderttausend	477
+5904	Eskorte / eskorte	476
+5905	Fehl / fehl	476
+5906	Balken / balken	476
+5907	Cheerleader / cheerleader	476
+5908	PC	476
+5909	Acker / acker	476
+5910	zusammenreißen	476
+5911	Takt / takt	476
+5912	Pasta / pasta	476
+5913	kugelsicher	476
+5914	beträchtlich	476
+5915	unverletzt	475
+5916	stinksauer	475
+5917	Ehrengast / ehrengast	475
+5918	monatlich	475
+5919	wöchentlich	475
+5920	Akku / akku	474
+5921	Inder / inder	474
+5922	hinab	474
+5923	subtil	474
+5924	abschütteln	474
+5925	nachvollziehen	473
+5926	Alltag / alltag	473
+5927	gebadet	473
+5928	einwandfrei	473
+5929	Alabama / alabama	473
+5930	Kolumbien / kolumbien	473
+5931	Mandel / mandel	473
+5932	Handhaben / handhaben	473
+5933	fruchtbar	473
+5934	koreanisch	473
+5935	Initiieren / initiieren	473
+5936	Verschlechtern / verschlechtern	472
+5937	Omelett / omelett	472
+5938	ansteigen	472
+5939	Turbo / turbo	471
+5940	bedauerlicherweise	471
+5941	Gaul / gaul	471
+5942	gestrig	471
+5943	Empören / empören	471
+5944	losschicken	471
+5945	abstatten	471
+5946	Alligator / alligator	471
+5947	vermerken	471
+5948	größtenteils	470
+5949	stattgeben	470
+5950	Reißverschluss / reißverschluss	470
+5951	Entschlossenheit / entschlossenheit	470
+5952	Glied / glied	470
+5953	Tribut / tribut	470
+5954	wühlen	470
+5955	freudig	470
+5956	Kolumne / kolumne	469
+5957	kitschig	469
+5958	Tätigkeit / tätigkeit	469
+5959	Ausarbeiten / ausarbeiten	469
+5960	Vorgänger / vorgänger	468
+5961	heimgehen	468
+5962	Vorspeise / vorspeise	468
+5963	behüten	468
+5964	schmollen	468
+5965	Frist / frist	467
+5966	Südafrika / südafrika	467
+5967	Brigitte	467
+5968	Widerrede / widerrede	467
+5969	Übernahme / übernahme	467
+5970	Quadrant / quadrant	467
+5971	Distanzieren / distanzieren	467
+5972	Interpretieren / interpretieren	467
+5973	Fortführen / fortführen	467
+5974	Hoden / hoden	466
+5975	aufdringlich	466
+5976	abstoßend	466
+5977	Bataillon / bataillon	466
+5978	Diabetes / diabetes	465
+5979	nachsitzen	465
+5980	nebeneinander	465
+5981	Sammler / sammler	465
+5982	BMW	465
+5983	hypothetisch	465
+5984	Hirte / hirte	465
+5985	Trüben / trüben	465
+5986	Reh / reh	464
+5987	Präsenz / präsenz	464
+5988	vice	464
+5989	Diplom / diplom	464
+5990	festsitzen	464
+5991	mager	464
+5992	lahmen	464
+5993	Eingrenzen / eingrenzen	464
+5994	riesengroß	464
+5995	zurichten	463
+5996	Leopold	463
+5997	Cover / cover	463
+5998	aufgeblasen	463
+5999	durchreisen	462
+6000	Massachusetts / massachusetts	462
