@@ -51,6 +51,12 @@ def main():
                 p = Path("audio") / v / f"{kind}{i}.mp3"
                 if not p.exists():
                     todo.append((p, voice, text))
+    if limit <= 0:  # scenki nagrywamy tylko przy pełnym uruchomieniu
+        for n, text in enumerate(json.loads(Path("tools/scenki.json").read_text(encoding="utf-8")), 1):
+            for v, voice in VOICES.items():
+                p = Path("audio") / v / f"sc{n}.mp3"
+                if not p.exists():
+                    todo.append((p, voice, text))
     print(f"Słów: {len(ids)}, plików do nagrania: {len(todo)}, znaków: {sum(len(t) for *_, t in todo)}", flush=True)
     if os.environ.get("DRY"):
         return
