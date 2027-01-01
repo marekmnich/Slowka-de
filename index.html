@@ -63,8 +63,8 @@ button.wide{min-height:56px;align-self:stretch}
 .bar{height:8px;border-radius:4px;background:var(--track);margin-bottom:2px}.bar div{height:8px;border-radius:4px;background:var(--main)}
 .c{flex:1 0 auto;background:#fff;border-radius:26px;box-shadow:var(--sh);padding:26px 22px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;text-align:center}
 .dock{display:flex;justify-content:center;align-items:center;gap:18px}.dock .big{width:76px;height:76px;min-height:76px;border-radius:38px;background:var(--main);color:#fff;padding:0;display:flex;align-items:center;justify-content:center}
-.grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.grades button{min-height:62px;padding:0;font:700 15px Pop,system-ui,sans-serif;box-shadow:none}
-#g1{background:#FDE7E4;color:#9C2A20}#g2{background:#FFF1CC;color:#765300}#g3{background:#DDF5E8;color:#0E6B42}
+.grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.grades button{min-height:62px;padding:0;font:700 15px Pop,system-ui,sans-serif;color:#fff;text-shadow:0 1px 3px #0000004D}
+#g1{background:linear-gradient(125deg,#FF8A7E,#F4548F 50%,#C94FD0);box-shadow:0 8px 16px #E8457A55}#g2{background:linear-gradient(125deg,#FF6A45,#FB9A2C 50%,#E4C81E);box-shadow:0 8px 16px #F5922A55}#g3{background:linear-gradient(125deg,#5BDD8A,#1FB58F 50%,#2F7FD0);box-shadow:0 8px 16px #27A88455}
 .der{--k:#1D55B0;--kb:#E1EAFB}.die{--k:#C02F62;--kb:#FCE4EC}.das{--k:#17734A;--kb:#D8F0E0}
 .chip{padding:4px 14px;border-radius:12px;background:var(--kb);color:var(--k);font:700 13px Pop,system-ui,sans-serif}
 .w{font-size:36px;line-height:1.15;overflow-wrap:anywhere}.de{color:var(--k,var(--fg))}.pl{font-size:24px;line-height:1.2}.s{font-size:19px}
@@ -3441,7 +3441,7 @@ const by=k=>opt(OPT.find(o=>o[0]===k));
 el(`${hd('Ustawienia','',true)}<div class="card"><label class="lab" for="nm">Twoje imię</label><input id="nm" type="text" maxlength="20" autocomplete="off" value="${esc(who())}">${seg('Głos',[['','Na zmianę'],['m','Męski'],['f','Damski']].map(([v,t],i)=>btn('v'+i,cur===v,t)).join(''))}${by('auto')}</div>
 <div class="card">${by('nc')}${by('nm')}${by('max')}</div>
 <div class="card"><p class="lab">Postęp</p><button class="wide" id="ex">Kopiuj postęp</button><button class="wide" id="im">Wklej postęp</button><p class="m">Skopiuj i zachowaj np. w notatkach. Przyda się przy zmianie telefonu.</p></div>
-<p class="m" id="off">${offline}</p><p class="m">Głosy: ElevenLabs. Wersja 33.</p>`,2);
+<p class="m" id="off">${offline}</p><p class="m">Głosy: ElevenLabs. Wersja 34.</p>`,2);
 ['','m','f'].forEach((v,i)=>on('v'+i,()=>{S.v=v;save();const y=scrollY;settings();scrollTo(0,y);voice=v||'m';say('s1',D.find(x=>x[0]===1)[4])}));OPT.forEach(([k,t,v])=>v.forEach(([val],i)=>on('o_'+k+i,()=>{S[k]=val;save();const y=scrollY;settings();scrollTo(0,y)})));document.getElementById('nm').oninput=e=>{S.name=e.target.value.trim();save()};on('ex',exportP);on('im',importP);on('h',home)}
 function exportP(){const t=JSON.stringify(S);el(`${hd('Twój postęp','',true)}<p class="m" id="info">Kopiuję…</p><textarea id="box" readonly>${t}</textarea>`);on('h',settings);
 const box=document.getElementById('box'),info=document.getElementById('info'),no=()=>{box.select();info.textContent='Zaznacz cały tekst i skopiuj ręcznie.'};
